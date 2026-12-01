@@ -1,3 +1,5 @@
 .desloppify/
 __pycache__/
 scorecard.png
+sync/source-hashes.json
+sync/research/
