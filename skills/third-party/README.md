@@ -3,21 +3,21 @@
 This page lists the upstream skills referenced by this collection. Two kinds
 live here, always clearly labeled:
 
-- **Link-only skills** - upstream skills referenced by URL only; no content is
-  copied here. Their licenses and provenance stay with the upstream owners.
-  The curated table below (purpose and license) and the direct upstream link
-  list cover these link-only references.
-- **Bundled third-party skills** - none. All third-party skills are link-only.
+* **Link-only skills** - upstream skills referenced by URL only; no content is
+copied here. Their licenses and provenance stay with the upstream owners.
+The curated table below (purpose and license) and the direct upstream link
+list cover these link-only references.
+* **Bundled third-party skills** - none. All third-party skills are link-only.
 
 The catalog's complete list of external link-only skills is generated at
-[`docs/CATEGORY\_INDEX.md`](../../docs/CATEGORY_INDEX.md).
+[`docs/CATEGORY\\\_INDEX.md`](../../docs/CATEGORY_INDEX.md).
 
 <!-- counts:start -->
 
-| What | Count | Where |
-|------|------:|-------|
-| External link-only skills | 251 | referenced by URL; no content copied |
-| Bundled third-party skills | 0 | none |
+|What|Count|Where|
+|-|-:|-|
+|External link-only skills|251|referenced by URL; no content copied|
+|Bundled third-party skills|0|none|
 
 <!-- counts:end -->
 
@@ -68,6 +68,7 @@ only from their upstream repositories. See `docs/security/SECURITY-REGISTER.md`.
 |`robot-simulation`|-|Robot and world descriptions - URDF, SRDF and MJCF - for ROS, MoveIt and MuJoCo|MIT|[link](https://github.com/earthtojake/text-to-cad/blob/main/skills/robot-simulation/SKILL.md)|
 |`sendcutsend`|-|Preflight DXF and STEP files against SendCutSend's ordering guide|MIT|[link](https://github.com/earthtojake/text-to-cad/blob/main/skills/sendcutsend/SKILL.md)|
 |`safe-anything`|-|Vulnerability, leaked-secret, config, dependency and AI agent setup scan with a fix per finding|MIT|[link](https://github.com/erkamyaman/safe-anything/blob/main/skills/safe-anything/SKILL.md)|
+
 
 
 The alias column preserves the names used by earlier catalog references; the
@@ -336,4 +337,5 @@ confirmed through the raw URLs.
 |-|-|
 |`safe-anything`|[link](https://github.com/erkamyaman/safe-anything/blob/main/skills/safe-anything/SKILL.md)|
 
-> Security skill for the `safe-anything` CLI, installed from crates.io, the GitHub release binary or `npx`. It is also an MCP server (`safe-anything mcp`) with the `scan` and `list_rules` tools.
+> Security skill for the `safe-anything` CLI, installed from crates.io, the GitHub release binary or `npx`. It is also an MCP server (`safe-anything mcp`) with the `scan` and `list\_rules` tools.
+

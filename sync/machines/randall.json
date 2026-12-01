@@ -930,12 +930,12 @@
     {
       "name": "prism",
       "root": "opencode",
-      "authorship": "original",
+      "authorship": "unknown",
       "source": {
-        "type": "repo",
-        "repo": "DracieVajko/Dracievajko-SkillsSet",
-        "ref": "master",
-        "path": "skills/original/prism"
+        "type": "unresolved",
+        "repo": null,
+        "ref": null,
+        "path": null
       },
       "author": "DracieVajko",
       "license": "MIT",

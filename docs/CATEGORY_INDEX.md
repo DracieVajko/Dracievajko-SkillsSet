@@ -10,43 +10,43 @@ bundled third-party skills are tracked under skills/third-party/. Link availabil
 
 Authoritative source per section:
 
-| Section | Authoritative source |
-|---------|----------------------|
-| Original local skills | `skills/original/**/SKILL.md` |
-| External skills (links only) | `catalog/links/skill-links.txt` + `pinned-links.txt` |
-| External descriptions (optional) | `catalog/items.json` |
+|Section|Authoritative source|
+|-|-|
+|Original local skills|`skills/original/\*\*/SKILL.md`|
+|External skills (links only)|`catalog/links/skill-links.txt` + `pinned-links.txt`|
+|External descriptions (optional)|`catalog/items.json`|
 
 ## Original Local Skills
 
 Discovered under `skills/original/`.
 
-| Skill | Category | Version | What it is for | Path |
-|-------|----------|---------|----------------|------|
-| `agent-operating-rules` | custom | 1.2.0 | Apply the user's project operating rules: evidence-first work, root-cause fixes, consent-gated git, coverage checklists and test discipline. | [SKILL.md](../skills/original/agent-operating-rules/SKILL.md) |
-| `beyond-vibe-coding-autonomous-development` | development | 1.0.0 | Practical skill for AI-era software development based on Addy Osmani's 'Beyond Vibe Coding' — intent-driven workflows, prompt engineering, the 70% problem, code review/refinement, AI prototyping, autonomous agents, and production-ready AI-assisted engineering. | [SKILL.md](../skills/original/beyond-vibe-coding-autonomous-development/SKILL.md) |
-| `book-to-skill` | knowledge | 1.0.0 | Convert a book or article into a reusable skill using AI and web data. | [SKILL.md](../skills/original/book-to-skill/SKILL.md) |
-| `create-individual-calendar-events-from-earnings-dates-list` | productivity | 1.0.0 | Create individual calendar events from an earnings dates list, one event per ticker with company name and reminder. | [SKILL.md](../skills/original/create-individual-calendar-events-from-earnings-dates-list/SKILL.md) |
-| `detailed-source-rewrite-guide` | documents | 1.0.0 | Rewrite a source document (e.g., article, research paper) into a structured, step-by-step guide using AI. | [SKILL.md](../skills/original/detailed-source-rewrite-guide/SKILL.md) |
-| `document-editing-general` | development | 1.0.0 | General-purpose skill for creating, reading, editing and managing documents (markdown, text, code, etc.) in an editor panel. | [SKILL.md](../skills/original/document-editing-general/SKILL.md) |
-| `ds-note-formatter` | productivity | 1.0.0 | Format content for Synology DS Note / Note Station so it pastes cleanly and preserves structure, readability and checklist usability. | [SKILL.md](../skills/original/ds-note-formatter/SKILL.md) |
-| `enable-wake-on-lan-and-auto-shutdown-on-network-loss-for-ras` | engineering-3d | 1.0.0 | Enable Wake-on-LAN and auto-shutdown on network loss for Raspberry Pi. | [SKILL.md](../skills/original/enable-wake-on-lan-and-auto-shutdown-on-network-loss-for-ras/SKILL.md) |
-| `fix-inconclusive-skills` | development | 1.0.0 | Identify and fix skills marked as inconclusive due to missing tools or other issues. | [SKILL.md](../skills/original/fix-inconclusive-skills/SKILL.md) |
-| `focus-my-energy` | productivity | 1.0.0 | Use when the user asks what to work on next, wants to prioritize or sequence tasks by energy or mental bandwidth, feels tired, fried, or overwhelmed, or wants to set up an energy profile. Classifies tasks from their prompt or connected Workspace apps by cognitive demand and recommends one clear action matched to their state. Do NOT trigger for calendar booking, medical advice, meeting briefs (use prep-for-meetings), decision panels (use get-more-perspectives), or drafting (use match-my-writing-style). | [SKILL.md](../skills/original/focus-my-energy/SKILL.md) |
-| `frontend-design-resources` | design | 1.0.0 | Use when building or refining React UI: animated components/backgrounds from React Bits, or 12k+ shadcn/Tailwind components, templates and themes from 21st.dev. | [SKILL.md](../skills/original/frontend-design-resources/SKILL.md) |
-| `generate-findings-report-from-pipeline-logs` | development | 1.0.0 | Verify that all expected sections and data are present in generated files by comparing logs and output artifacts, and summarize discrepancies. | [SKILL.md](../skills/original/generate-findings-report-from-pipeline-logs/SKILL.md) |
-| `generate-fresh-ideas` | thinking-frameworks | 1.0.0 | Use when the user wants fresh content ideas, creative concepts, or new angles by remixing or repurposing articles, posts, briefs, transcripts, notes, or Google Docs. Generates 5 distinct angles (Contrarian, Personal Story, Data/Evidence, Playbook, What They Missed) rather than summarizing or rephrasing. Do NOT trigger for plain summaries, drafting in the user's voice (use match-my-writing-style), decision panels (use get-more-perspectives), or meeting briefs (use prep-for-meetings). | [SKILL.md](../skills/original/generate-fresh-ideas/SKILL.md) |
-| `get-more-perspectives` | thinking-frameworks | 1.0.0 | Use when the user wants multiple expert perspectives on a decision, strategy, or dilemma, is stuck between options, or wants to customize an advisory panel. Stress-tests choices across 5 lenses (Operator, Skeptic, Visionary, Customer, Finance) with a vote split and synthesized verdict rather than generic pros and cons. Do NOT trigger for factual Q&A, content remixes (use generate-fresh-ideas), meeting briefs (use prep-for-meetings), or task triage (use focus-my-energy). | [SKILL.md](../skills/original/get-more-perspectives/SKILL.md) |
-| `github-code-documentation` | development | 1.0.0 | Skill for creating detailed descriptions and high-quality README.md files for scripts and programs intended for GitHub upload, push and commit. Includes coding and 'vibe-coding' rules to maximize efficiency and minimize errors. | [SKILL.md](../skills/original/github-code-documentation/SKILL.md) |
-| `match-my-writing-style` | writing-docs | 1.0.0 | Use when the user asks to draft, reply to, or rewrite emails, messages, posts, memos, or docs in their voice, or to build or update their writing style profile. Infers tone, greetings, sign-offs, and channel registers from sent Gmail and Google Docs so drafts sound like them rather than generic AI prose, even without a style prompt. Do NOT trigger for factual Q&A, code, translation, other personas, content remixes (use generate-fresh-ideas), or meeting briefs (use prep-for-meetings). | [SKILL.md](../skills/original/match-my-writing-style/SKILL.md) |
-| `pen-testing` | custom | 1.0.0 | Guide authorized penetration testing from scoping through recon, scanning, controlled testing and reporting. Refuses targets without written approval. | [SKILL.md](../skills/original/pen-testing/SKILL.md) |
-| `prep-for-meetings` | productivity | 1.0.0 | Use when the user asks to prep for an upcoming meeting, call, or 1:1, or wants to know what they owe or need to know before walking in. Scans connected Calendar, Gmail, Docs, and Tasks for mentions of the user to build a 30-second glance card and TL;DR brief (Must Do, Must Know, Watch Out). Do NOT trigger when an active plugin meeting skill is available in the turn (use plugin:prepare-for-meetings, plugin:meeting-context-builder, or plugin:meeting-prep instead), or for booking calendar events, energy-based task triage (use focus-my-energy), voice-matched drafting (use match-my-writing-style), or decision panels (use get-more-perspectives). | [SKILL.md](../skills/original/prep-for-meetings/SKILL.md) |
-| `prism` | custom | 1.0.0 | Operate Prism, a local offline OpenAI-compatible AI server on PC (pc/) and Android (android/). Use for starting/stopping/verifying the server, image generation, edits, inpaint, outpaint, colorize, restore, upscale, OCR, caption, VLM chat, transcription, TTS, realtime ASR, FFmpeg, batch jobs, model downloads, secrets and client setup. Covers endpoints, model IDs, env vars, honest-503 fallbacks and ADB testing. Trigger on Prism, port 8101 or 'is the server running'. | [SKILL.md](../skills/original/prism/SKILL.md) |
-| `repository-hygiene` | development | 1.0.0 | Use when cleaning a repository, preparing a commit, or removing temporary files, generated artifacts or ad-hoc fix scripts. | [SKILL.md](../skills/original/repository-hygiene/SKILL.md) |
-| `testing-skills` | testing | 1.0.0 | Test skills that enforce discipline, compliance and verification using pressure scenarios and rationalization tables. | [SKILL.md](../skills/original/testing-skills/SKILL.md) |
-| `ticktick-tasks` | productivity | 1.1.0 | Manage TickTick tasks, projects, tags, habits, comments and focus through a connected MCP server. | [SKILL.md](../skills/original/ticktick-tasks/SKILL.md) |
-| `universal-listing-template` | productivity | 1.0.0 | Generate structured lists (TODO lists, inventory, tables) using AI and file operations. | [SKILL.md](../skills/original/universal-listing-template/SKILL.md) |
-| `write-research-projects` | writing-docs | 2.3.0 | Use for deep research, bachelor-style academic writing, source verification, hardware/software design and build, presentations, and multi-AI workflows. | [SKILL.md](../skills/original/write-research-projects/SKILL.md) |
-| `yfinance-ai` | investing | 3.0.4 | World-class AI-powered Yahoo Finance integration: 56+ tools for stocks, crypto, forex, commodities and ETFs. | [SKILL.md](../skills/original/yfinance-ai/SKILL.md) |
+|Skill|Category|Version|What it is for|Path|
+|-|-|-|-|-|
+|`agent-operating-rules`|custom|1.2.0|Apply the user's project operating rules: evidence-first work, root-cause fixes, consent-gated git, coverage checklists and test discipline.|[SKILL.md](../skills/original/agent-operating-rules/SKILL.md)|
+|`beyond-vibe-coding-autonomous-development`|development|1.0.0|Practical skill for AI-era software development based on Addy Osmani's 'Beyond Vibe Coding' — intent-driven workflows, prompt engineering, the 70% problem, code review/refinement, AI prototyping, autonomous agents, and production-ready AI-assisted engineering.|[SKILL.md](../skills/original/beyond-vibe-coding-autonomous-development/SKILL.md)|
+|`book-to-skill`|knowledge|1.0.0|Convert a book or article into a reusable skill using AI and web data.|[SKILL.md](../skills/original/book-to-skill/SKILL.md)|
+|`create-individual-calendar-events-from-earnings-dates-list`|productivity|1.0.0|Create individual calendar events from an earnings dates list, one event per ticker with company name and reminder.|[SKILL.md](../skills/original/create-individual-calendar-events-from-earnings-dates-list/SKILL.md)|
+|`detailed-source-rewrite-guide`|documents|1.0.0|Rewrite a source document (e.g., article, research paper) into a structured, step-by-step guide using AI.|[SKILL.md](../skills/original/detailed-source-rewrite-guide/SKILL.md)|
+|`document-editing-general`|development|1.0.0|General-purpose skill for creating, reading, editing and managing documents (markdown, text, code, etc.) in an editor panel.|[SKILL.md](../skills/original/document-editing-general/SKILL.md)|
+|`ds-note-formatter`|productivity|1.0.0|Format content for Synology DS Note / Note Station so it pastes cleanly and preserves structure, readability and checklist usability.|[SKILL.md](../skills/original/ds-note-formatter/SKILL.md)|
+|`enable-wake-on-lan-and-auto-shutdown-on-network-loss-for-ras`|engineering-3d|1.0.0|Enable Wake-on-LAN and auto-shutdown on network loss for Raspberry Pi.|[SKILL.md](../skills/original/enable-wake-on-lan-and-auto-shutdown-on-network-loss-for-ras/SKILL.md)|
+|`fix-inconclusive-skills`|development|1.0.0|Identify and fix skills marked as inconclusive due to missing tools or other issues.|[SKILL.md](../skills/original/fix-inconclusive-skills/SKILL.md)|
+|`focus-my-energy`|productivity|1.0.0|Use when the user asks what to work on next, wants to prioritize or sequence tasks by energy or mental bandwidth, feels tired, fried, or overwhelmed, or wants to set up an energy profile. Classifies tasks from their prompt or connected Workspace apps by cognitive demand and recommends one clear action matched to their state. Do NOT trigger for calendar booking, medical advice, meeting briefs (use prep-for-meetings), decision panels (use get-more-perspectives), or drafting (use match-my-writing-style).|[SKILL.md](../skills/original/focus-my-energy/SKILL.md)|
+|`frontend-design-resources`|design|1.0.0|Use when building or refining React UI: animated components/backgrounds from React Bits, or 12k+ shadcn/Tailwind components, templates and themes from 21st.dev.|[SKILL.md](../skills/original/frontend-design-resources/SKILL.md)|
+|`generate-findings-report-from-pipeline-logs`|development|1.0.0|Verify that all expected sections and data are present in generated files by comparing logs and output artifacts, and summarize discrepancies.|[SKILL.md](../skills/original/generate-findings-report-from-pipeline-logs/SKILL.md)|
+|`generate-fresh-ideas`|thinking-frameworks|1.0.0|Use when the user wants fresh content ideas, creative concepts, or new angles by remixing or repurposing articles, posts, briefs, transcripts, notes, or Google Docs. Generates 5 distinct angles (Contrarian, Personal Story, Data/Evidence, Playbook, What They Missed) rather than summarizing or rephrasing. Do NOT trigger for plain summaries, drafting in the user's voice (use match-my-writing-style), decision panels (use get-more-perspectives), or meeting briefs (use prep-for-meetings).|[SKILL.md](../skills/original/generate-fresh-ideas/SKILL.md)|
+|`get-more-perspectives`|thinking-frameworks|1.0.0|Use when the user wants multiple expert perspectives on a decision, strategy, or dilemma, is stuck between options, or wants to customize an advisory panel. Stress-tests choices across 5 lenses (Operator, Skeptic, Visionary, Customer, Finance) with a vote split and synthesized verdict rather than generic pros and cons. Do NOT trigger for factual Q\&A, content remixes (use generate-fresh-ideas), meeting briefs (use prep-for-meetings), or task triage (use focus-my-energy).|[SKILL.md](../skills/original/get-more-perspectives/SKILL.md)|
+|`github-code-documentation`|development|1.0.0|Skill for creating detailed descriptions and high-quality README.md files for scripts and programs intended for GitHub upload, push and commit. Includes coding and 'vibe-coding' rules to maximize efficiency and minimize errors.|[SKILL.md](../skills/original/github-code-documentation/SKILL.md)|
+|`match-my-writing-style`|writing-docs|1.0.0|Use when the user asks to draft, reply to, or rewrite emails, messages, posts, memos, or docs in their voice, or to build or update their writing style profile. Infers tone, greetings, sign-offs, and channel registers from sent Gmail and Google Docs so drafts sound like them rather than generic AI prose, even without a style prompt. Do NOT trigger for factual Q\&A, code, translation, other personas, content remixes (use generate-fresh-ideas), or meeting briefs (use prep-for-meetings).|[SKILL.md](../skills/original/match-my-writing-style/SKILL.md)|
+|`pen-testing`|custom|1.0.0|Guide authorized penetration testing from scoping through recon, scanning, controlled testing and reporting. Refuses targets without written approval.|[SKILL.md](../skills/original/pen-testing/SKILL.md)|
+|`prep-for-meetings`|productivity|1.0.0|Use when the user asks to prep for an upcoming meeting, call, or 1:1, or wants to know what they owe or need to know before walking in. Scans connected Calendar, Gmail, Docs, and Tasks for mentions of the user to build a 30-second glance card and TL;DR brief (Must Do, Must Know, Watch Out). Do NOT trigger when an active plugin meeting skill is available in the turn (use plugin:prepare-for-meetings, plugin:meeting-context-builder, or plugin:meeting-prep instead), or for booking calendar events, energy-based task triage (use focus-my-energy), voice-matched drafting (use match-my-writing-style), or decision panels (use get-more-perspectives).|[SKILL.md](../skills/original/prep-for-meetings/SKILL.md)|
+|`prism`|custom|1.0.0|Operate Prism, a local offline OpenAI-compatible AI server on PC (pc/) and Android (android/). Use for starting/stopping/verifying the server, image generation, edits, inpaint, outpaint, colorize, restore, upscale, OCR, caption, VLM chat, transcription, TTS, realtime ASR, FFmpeg, batch jobs, model downloads, secrets and client setup. Covers endpoints, model IDs, env vars, honest-503 fallbacks and ADB testing. Trigger on Prism, port 8101 or 'is the server running'.|[SKILL.md](../skills/original/prism/SKILL.md)|
+|`repository-hygiene`|development|1.0.0|Use when cleaning a repository, preparing a commit, or removing temporary files, generated artifacts or ad-hoc fix scripts.|[SKILL.md](../skills/original/repository-hygiene/SKILL.md)|
+|`testing-skills`|testing|1.0.0|Test skills that enforce discipline, compliance and verification using pressure scenarios and rationalization tables.|[SKILL.md](../skills/original/testing-skills/SKILL.md)|
+|`ticktick-tasks`|productivity|1.1.0|Manage TickTick tasks, projects, tags, habits, comments and focus through a connected MCP server.|[SKILL.md](../skills/original/ticktick-tasks/SKILL.md)|
+|`universal-listing-template`|productivity|1.0.0|Generate structured lists (TODO lists, inventory, tables) using AI and file operations.|[SKILL.md](../skills/original/universal-listing-template/SKILL.md)|
+|`write-research-projects`|writing-docs|2.3.0|Use for deep research, bachelor-style academic writing, source verification, hardware/software design and build, presentations, and multi-AI workflows.|[SKILL.md](../skills/original/write-research-projects/SKILL.md)|
+|`yfinance-ai`|investing|3.0.4|World-class AI-powered Yahoo Finance integration: 56+ tools for stocks, crypto, forex, commodities and ETFs.|[SKILL.md](../skills/original/yfinance-ai/SKILL.md)|
 
 ## External Skills (Links Only)
 
@@ -58,426 +58,427 @@ Total: **245** references.
 
 ### Agents365-ai/drawio-skill (1)
 
-- [`drawio-skill`](https://raw.githubusercontent.com/Agents365-ai/drawio-skill/main/skills/drawio-skill/SKILL.md) — Create and edit draw.io/diagrams.net diagrams as editable `.drawio` files. Covers architecture, UML/ERD/sequence, BPMN, network, and swimlane views authored from a description or converted from code, IaC, SQL, and API schemas, plus sync, query, test, review, export, and publish of existing diagrams. Use when the user asks for draw.io/diagrams.net or an editable diagram; prefer Mermaid/PlantUML when diagrams-as-code is enough.
+* [`drawio-skill`](https://raw.githubusercontent.com/Agents365-ai/drawio-skill/main/skills/drawio-skill/SKILL.md) — Create and edit draw.io/diagrams.net diagrams as editable `.drawio` files. Covers architecture, UML/ERD/sequence, BPMN, network, and swimlane views authored from a description or converted from code, IaC, SQL, and API schemas, plus sync, query, test, review, export, and publish of existing diagrams. Use when the user asks for draw.io/diagrams.net or an editable diagram; prefer Mermaid/PlantUML when diagrams-as-code is enough.
 
 ### DietrichGebert/ponytail (1)
 
-- [`ponytail`](https://raw.githubusercontent.com/DietrichGebert/ponytail/main/skills/ponytail/SKILL.md)
+* [`ponytail`](https://raw.githubusercontent.com/DietrichGebert/ponytail/main/skills/ponytail/SKILL.md)
 
 ### FNOSP/fnos-dsh (1)
 
-- [`browser-automation`](https://raw.githubusercontent.com/FNOSP/fnos-dsh/main/plugins/dsh-midscene-plugin/skills/browser-automation/SKILL.md)
+* [`browser-automation`](https://raw.githubusercontent.com/FNOSP/fnos-dsh/main/plugins/dsh-midscene-plugin/skills/browser-automation/SKILL.md)
 
 ### GenAI-Community-VITB/master-prompters (2)
 
-- [`applying-themes`](https://raw.githubusercontent.com/GenAI-Community-VITB/master-prompters/main/.agents/skills/applying-themes/SKILL.md)
-- [`building-mcp-servers`](https://raw.githubusercontent.com/GenAI-Community-VITB/master-prompters/main/.agents/skills/building-mcp-servers/SKILL.md)
+* [`applying-themes`](https://raw.githubusercontent.com/GenAI-Community-VITB/master-prompters/main/.agents/skills/applying-themes/SKILL.md)
+* [`building-mcp-servers`](https://raw.githubusercontent.com/GenAI-Community-VITB/master-prompters/main/.agents/skills/building-mcp-servers/SKILL.md)
 
 ### Graphify-Labs/graphify (1)
 
-- [`graphify`](https://raw.githubusercontent.com/Graphify-Labs/graphify/v8/graphify/skill.md)
+* [`graphify`](https://raw.githubusercontent.com/Graphify-Labs/graphify/v8/graphify/skill.md)
 
 ### HenokCodez/Motion-Studio (1)
 
-- [`workflow4-editor-v1`](https://raw.githubusercontent.com/HenokCodez/Motion-Studio/main/.agents/skills/workflow4-editor-v1/SKILL.md)
+* [`workflow4-editor-v1`](https://raw.githubusercontent.com/HenokCodez/Motion-Studio/main/.agents/skills/workflow4-editor-v1/SKILL.md)
 
 ### Jakeschincariol/day-trader-skill (11)
 
-- [`trader-alerts`](https://raw.githubusercontent.com/Jakeschincariol/day-trader-skill/3d0f4ef6986f4984b7c6bd46f7ff4f87744c3abd/trader-alerts/SKILL.md) — Price Alerts. Rings once when a price, stop, target or the NYSE opening bell hits.
-- [`trader-analyst`](https://raw.githubusercontent.com/Jakeschincariol/day-trader-skill/3d0f4ef6986f4984b7c6bd46f7ff4f87744c3abd/trader-analyst/SKILL.md) — Earnings Analyst. Reads SEC EDGAR XBRL facts and 8-K earnings releases and summarizes quarter-over-quarter changes.
-- [`trader-broker`](https://raw.githubusercontent.com/Jakeschincariol/day-trader-skill/3d0f4ef6986f4984b7c6bd46f7ff4f87744c3abd/trader-broker/SKILL.md) — Order Executor. Sends approved orders to Alpaca or Interactive Brokers, paper trading by default and only after explicit confirmation.
-- [`trader-budget`](https://raw.githubusercontent.com/Jakeschincariol/day-trader-skill/3d0f4ef6986f4984b7c6bd46f7ff4f87744c3abd/trader-budget/SKILL.md) — Budget Manager. Sizes positions to budget and max loss per trade and writes one bracket order.
-- [`trader-entry`](https://raw.githubusercontent.com/Jakeschincariol/day-trader-skill/3d0f4ef6986f4984b7c6bd46f7ff4f87744c3abd/trader-entry/SKILL.md) — Entry Timer. Watches a setup bar by bar and signals the first completed close above the opening range or a given level.
-- [`trader-exit`](https://raw.githubusercontent.com/Jakeschincariol/day-trader-skill/3d0f4ef6986f4984b7c6bd46f7ff4f87744c3abd/trader-exit/SKILL.md) — Exit Planner. Sets the stop and target before entry and writes the trade plan for the rest of the workflow.
-- [`trader-news`](https://raw.githubusercontent.com/Jakeschincariol/day-trader-skill/3d0f4ef6986f4984b7c6bd46f7ff4f87744c3abd/trader-news/SKILL.md) — News Monitor. Tracks breaking news on watchlist stocks, SEC 8-K filings and the day's move, tagged and in New York time.
-- [`trader-pelosi`](https://raw.githubusercontent.com/Jakeschincariol/day-trader-skill/3d0f4ef6986f4984b7c6bd46f7ff4f87744c3abd/trader-pelosi/SKILL.md) — Pelosi Tracker. Reads House Clerk PTR filings and turns congressional stock-trade disclosures into rows and alerts.
-- [`trader-risk`](https://raw.githubusercontent.com/Jakeschincariol/day-trader-skill/3d0f4ef6986f4984b7c6bd46f7ff4f87744c3abd/trader-risk/SKILL.md) — Risk Manager. Checks every order against account and trade limits and prints PASS or BLOCK before it can reach the broker.
-- [`trader-scanner`](https://raw.githubusercontent.com/Jakeschincariol/day-trader-skill/3d0f4ef6986f4984b7c6bd46f7ff4f87744c3abd/trader-scanner/SKILL.md) — Chart Scanner. Scans thousands of charts for opening-range breakouts, flags and oversold bounces, and writes a watchlist.
-- [`trader-timemachine`](https://raw.githubusercontent.com/Jakeschincariol/day-trader-skill/3d0f4ef6986f4984b7c6bd46f7ff4f87744c3abd/trader-timemachine/SKILL.md) — Time Machine. Replays the rest of the session 10,000 times plus every past occurrence of the setup to estimate the odds.
+* [`trader-alerts`](https://raw.githubusercontent.com/Jakeschincariol/day-trader-skill/3d0f4ef6986f4984b7c6bd46f7ff4f87744c3abd/trader-alerts/SKILL.md) — Price Alerts. Rings once when a price, stop, target or the NYSE opening bell hits.
+* [`trader-analyst`](https://raw.githubusercontent.com/Jakeschincariol/day-trader-skill/3d0f4ef6986f4984b7c6bd46f7ff4f87744c3abd/trader-analyst/SKILL.md) — Earnings Analyst. Reads SEC EDGAR XBRL facts and 8-K earnings releases and summarizes quarter-over-quarter changes.
+* [`trader-broker`](https://raw.githubusercontent.com/Jakeschincariol/day-trader-skill/3d0f4ef6986f4984b7c6bd46f7ff4f87744c3abd/trader-broker/SKILL.md) — Order Executor. Sends approved orders to Alpaca or Interactive Brokers, paper trading by default and only after explicit confirmation.
+* [`trader-budget`](https://raw.githubusercontent.com/Jakeschincariol/day-trader-skill/3d0f4ef6986f4984b7c6bd46f7ff4f87744c3abd/trader-budget/SKILL.md) — Budget Manager. Sizes positions to budget and max loss per trade and writes one bracket order.
+* [`trader-entry`](https://raw.githubusercontent.com/Jakeschincariol/day-trader-skill/3d0f4ef6986f4984b7c6bd46f7ff4f87744c3abd/trader-entry/SKILL.md) — Entry Timer. Watches a setup bar by bar and signals the first completed close above the opening range or a given level.
+* [`trader-exit`](https://raw.githubusercontent.com/Jakeschincariol/day-trader-skill/3d0f4ef6986f4984b7c6bd46f7ff4f87744c3abd/trader-exit/SKILL.md) — Exit Planner. Sets the stop and target before entry and writes the trade plan for the rest of the workflow.
+* [`trader-news`](https://raw.githubusercontent.com/Jakeschincariol/day-trader-skill/3d0f4ef6986f4984b7c6bd46f7ff4f87744c3abd/trader-news/SKILL.md) — News Monitor. Tracks breaking news on watchlist stocks, SEC 8-K filings and the day's move, tagged and in New York time.
+* [`trader-pelosi`](https://raw.githubusercontent.com/Jakeschincariol/day-trader-skill/3d0f4ef6986f4984b7c6bd46f7ff4f87744c3abd/trader-pelosi/SKILL.md) — Pelosi Tracker. Reads House Clerk PTR filings and turns congressional stock-trade disclosures into rows and alerts.
+* [`trader-risk`](https://raw.githubusercontent.com/Jakeschincariol/day-trader-skill/3d0f4ef6986f4984b7c6bd46f7ff4f87744c3abd/trader-risk/SKILL.md) — Risk Manager. Checks every order against account and trade limits and prints PASS or BLOCK before it can reach the broker.
+* [`trader-scanner`](https://raw.githubusercontent.com/Jakeschincariol/day-trader-skill/3d0f4ef6986f4984b7c6bd46f7ff4f87744c3abd/trader-scanner/SKILL.md) — Chart Scanner. Scans thousands of charts for opening-range breakouts, flags and oversold bounces, and writes a watchlist.
+* [`trader-timemachine`](https://raw.githubusercontent.com/Jakeschincariol/day-trader-skill/3d0f4ef6986f4984b7c6bd46f7ff4f87744c3abd/trader-timemachine/SKILL.md) — Time Machine. Replays the rest of the session 10,000 times plus every past occurrence of the setup to estimate the odds.
 
 ### Jakubantalik/transitions.dev (3)
 
-- [`transitions-dev`](https://raw.githubusercontent.com/Jakubantalik/transitions.dev/main/skills/transitions-dev/SKILL.md)
-- [`transitions-polish`](https://raw.githubusercontent.com/Jakubantalik/transitions.dev/main/skills/transitions-polish/SKILL.md)
-- [`transitions-ui-generation`](https://raw.githubusercontent.com/Jakubantalik/transitions.dev/main/skills/transitions-ui-generation/SKILL.md)
+* [`transitions-dev`](https://raw.githubusercontent.com/Jakubantalik/transitions.dev/main/skills/transitions-dev/SKILL.md)
+* [`transitions-polish`](https://raw.githubusercontent.com/Jakubantalik/transitions.dev/main/skills/transitions-polish/SKILL.md)
+* [`transitions-ui-generation`](https://raw.githubusercontent.com/Jakubantalik/transitions.dev/main/skills/transitions-ui-generation/SKILL.md)
 
 ### JamesShi96/project-butler (1)
 
-- [`main`](https://raw.githubusercontent.com/JamesShi96/project-butler/main/SKILL.md)
+* [`main`](https://raw.githubusercontent.com/JamesShi96/project-butler/main/SKILL.md)
 
 ### Jeffallan/claude-skills (12)
 
-- [`code-documenter`](https://raw.githubusercontent.com/Jeffallan/claude-skills/02b05028ba6c93f7aed45314b15c0dd5abead9d6/skills/code-documenter/SKILL.md) — Generates, formats, and validates technical documentation — including docstrings, OpenAPI/Swagger specs, JSDoc annotations, doc portals, and user guides. Use when adding docstrings to functions or classes, creating API documentation, building documentation sites, or writing tutorials and user guides. Invoke for OpenAPI/Swagger specs, JSDoc, doc portals, getting started guides.
-- [`embedded-systems`](https://raw.githubusercontent.com/Jeffallan/claude-skills/main/skills/embedded-systems/SKILL.md)
-- [`fastapi-expert`](https://raw.githubusercontent.com/Jeffallan/claude-skills/main/skills/fastapi-expert/SKILL.md)
-- [`fine-tuning-expert`](https://raw.githubusercontent.com/Jeffallan/claude-skills/02b05028ba6c93f7aed45314b15c0dd5abead9d6/skills/fine-tuning-expert/SKILL.md) — Use when fine-tuning LLMs, training custom models, or adapting foundation models for specific tasks. Invoke for configuring LoRA/QLoRA adapters, preparing JSONL training datasets, setting hyperparameters for fine-tuning runs, adapter training, transfer learning, finetuning with Hugging Face PEFT, OpenAI fine-tuning, instruction tuning, RLHF, DPO, or quantizing and deploying fine-tuned models. Trigger terms include: LoRA, QLoRA, PEFT, finetuning, fine-tuning, adapter tuning, LLM training, model training, custom model.
-- [`pandas-pro`](https://raw.githubusercontent.com/Jeffallan/claude-skills/main/skills/pandas-pro/SKILL.md)
-- [`playwright-expert`](https://raw.githubusercontent.com/Jeffallan/claude-skills/main/skills/playwright-expert/SKILL.md)
-- [`python-pro`](https://raw.githubusercontent.com/Jeffallan/claude-skills/main/skills/python-pro/SKILL.md)
-- [`rag-architect`](https://raw.githubusercontent.com/Jeffallan/claude-skills/main/skills/rag-architect/SKILL.md)
-- [`security-reviewer`](https://raw.githubusercontent.com/Jeffallan/claude-skills/main/skills/security-reviewer/SKILL.md)
-- [`test-master`](https://raw.githubusercontent.com/Jeffallan/claude-skills/main/skills/test-master/SKILL.md)
-- [`typescript-pro`](https://raw.githubusercontent.com/Jeffallan/claude-skills/main/skills/typescript-pro/SKILL.md)
-- [`wordpress-pro`](https://raw.githubusercontent.com/Jeffallan/claude-skills/02b05028ba6c93f7aed45314b15c0dd5abead9d6/skills/wordpress-pro/SKILL.md) — Develops custom WordPress themes and plugins, creates and registers Gutenberg blocks and block patterns, configures WooCommerce stores, implements WordPress REST API endpoints, applies security hardening (nonces, sanitization, escaping, capability checks), and optimizes performance through caching and query tuning. Use when building WordPress themes, writing plugins, customizing Gutenberg blocks, extending WooCommerce, working with ACF, using the WordPress REST API, applying hooks and filters, or improving WordPress performance and security.
+* [`code-documenter`](https://raw.githubusercontent.com/Jeffallan/claude-skills/02b05028ba6c93f7aed45314b15c0dd5abead9d6/skills/code-documenter/SKILL.md) — Generates, formats, and validates technical documentation — including docstrings, OpenAPI/Swagger specs, JSDoc annotations, doc portals, and user guides. Use when adding docstrings to functions or classes, creating API documentation, building documentation sites, or writing tutorials and user guides. Invoke for OpenAPI/Swagger specs, JSDoc, doc portals, getting started guides.
+* [`embedded-systems`](https://raw.githubusercontent.com/Jeffallan/claude-skills/main/skills/embedded-systems/SKILL.md)
+* [`fastapi-expert`](https://raw.githubusercontent.com/Jeffallan/claude-skills/main/skills/fastapi-expert/SKILL.md)
+* [`fine-tuning-expert`](https://raw.githubusercontent.com/Jeffallan/claude-skills/02b05028ba6c93f7aed45314b15c0dd5abead9d6/skills/fine-tuning-expert/SKILL.md) — Use when fine-tuning LLMs, training custom models, or adapting foundation models for specific tasks. Invoke for configuring LoRA/QLoRA adapters, preparing JSONL training datasets, setting hyperparameters for fine-tuning runs, adapter training, transfer learning, finetuning with Hugging Face PEFT, OpenAI fine-tuning, instruction tuning, RLHF, DPO, or quantizing and deploying fine-tuned models. Trigger terms include: LoRA, QLoRA, PEFT, finetuning, fine-tuning, adapter tuning, LLM training, model training, custom model.
+* [`pandas-pro`](https://raw.githubusercontent.com/Jeffallan/claude-skills/main/skills/pandas-pro/SKILL.md)
+* [`playwright-expert`](https://raw.githubusercontent.com/Jeffallan/claude-skills/main/skills/playwright-expert/SKILL.md)
+* [`python-pro`](https://raw.githubusercontent.com/Jeffallan/claude-skills/main/skills/python-pro/SKILL.md)
+* [`rag-architect`](https://raw.githubusercontent.com/Jeffallan/claude-skills/main/skills/rag-architect/SKILL.md)
+* [`security-reviewer`](https://raw.githubusercontent.com/Jeffallan/claude-skills/main/skills/security-reviewer/SKILL.md)
+* [`test-master`](https://raw.githubusercontent.com/Jeffallan/claude-skills/main/skills/test-master/SKILL.md)
+* [`typescript-pro`](https://raw.githubusercontent.com/Jeffallan/claude-skills/main/skills/typescript-pro/SKILL.md)
+* [`wordpress-pro`](https://raw.githubusercontent.com/Jeffallan/claude-skills/02b05028ba6c93f7aed45314b15c0dd5abead9d6/skills/wordpress-pro/SKILL.md) — Develops custom WordPress themes and plugins, creates and registers Gutenberg blocks and block patterns, configures WooCommerce stores, implements WordPress REST API endpoints, applies security hardening (nonces, sanitization, escaping, capability checks), and optimizes performance through caching and query tuning. Use when building WordPress themes, writing plugins, customizing Gutenberg blocks, extending WooCommerce, working with ACF, using the WordPress REST API, applying hooks and filters, or improving WordPress performance and security.
 
 ### JetBrains/skills (1)
 
-- [`gws-gmail`](https://raw.githubusercontent.com/JetBrains/skills/main/gws-gmail/SKILL.md)
+* [`gws-gmail`](https://raw.githubusercontent.com/JetBrains/skills/main/gws-gmail/SKILL.md)
 
 ### OSideMedia/higgsfield-ai-prompt-skill (1)
 
-- [`main`](https://raw.githubusercontent.com/OSideMedia/higgsfield-ai-prompt-skill/main/SKILL.md)
+* [`main`](https://raw.githubusercontent.com/OSideMedia/higgsfield-ai-prompt-skill/main/SKILL.md)
 
 ### addyosmani/agent-skills (25)
 
-- [`api-and-interface-design`](https://raw.githubusercontent.com/addyosmani/agent-skills/main/skills/api-and-interface-design/SKILL.md)
-- [`browser-testing-with-devtools`](https://raw.githubusercontent.com/addyosmani/agent-skills/main/skills/browser-testing-with-devtools/SKILL.md)
-- [`ci-cd-and-automation`](https://raw.githubusercontent.com/addyosmani/agent-skills/main/skills/ci-cd-and-automation/SKILL.md)
-- [`code-review-and-quality`](https://raw.githubusercontent.com/addyosmani/agent-skills/main/skills/code-review-and-quality/SKILL.md)
-- [`code-simplification`](https://raw.githubusercontent.com/addyosmani/agent-skills/main/skills/code-simplification/SKILL.md)
-- [`constraint-driven-development`](https://raw.githubusercontent.com/addyosmani/agent-skills/main/skills/constraint-driven-development/SKILL.md)
-- [`context-engineering`](https://raw.githubusercontent.com/addyosmani/agent-skills/aeac41d4d005999432bb7312f7ff06383a91d59d/skills/context-engineering/SKILL.md) — Workflow for managing, structuring, compressing, and orchestrating context effectively for Claude and AI agent systems to improve reasoning quality, execution consistency, and long-term workflow scalability.
-- [`debugging-and-error-recovery`](https://raw.githubusercontent.com/addyosmani/agent-skills/main/skills/debugging-and-error-recovery/SKILL.md)
-- [`deprecation-and-migration`](https://raw.githubusercontent.com/addyosmani/agent-skills/main/skills/deprecation-and-migration/SKILL.md)
-- [`documentation-and-adrs`](https://raw.githubusercontent.com/addyosmani/agent-skills/main/skills/documentation-and-adrs/SKILL.md)
-- [`doubt-driven-development`](https://raw.githubusercontent.com/addyosmani/agent-skills/main/skills/doubt-driven-development/SKILL.md)
-- [`frontend-ui-engineering`](https://raw.githubusercontent.com/addyosmani/agent-skills/main/skills/frontend-ui-engineering/SKILL.md)
-- [`git-workflow-and-versioning`](https://raw.githubusercontent.com/addyosmani/agent-skills/main/skills/git-workflow-and-versioning/SKILL.md)
-- [`idea-refine`](https://raw.githubusercontent.com/addyosmani/agent-skills/main/skills/idea-refine/SKILL.md)
-- [`incremental-implementation`](https://raw.githubusercontent.com/addyosmani/agent-skills/main/skills/incremental-implementation/SKILL.md)
-- [`interview-me`](https://raw.githubusercontent.com/addyosmani/agent-skills/main/skills/interview-me/SKILL.md)
-- [`observability-and-instrumentation`](https://raw.githubusercontent.com/addyosmani/agent-skills/main/skills/observability-and-instrumentation/SKILL.md)
-- [`performance-optimization`](https://raw.githubusercontent.com/addyosmani/agent-skills/main/skills/performance-optimization/SKILL.md)
-- [`planning-and-task-breakdown`](https://raw.githubusercontent.com/addyosmani/agent-skills/main/skills/planning-and-task-breakdown/SKILL.md)
-- [`security-and-hardening`](https://raw.githubusercontent.com/addyosmani/agent-skills/main/skills/security-and-hardening/SKILL.md)
-- [`shipping-and-launch`](https://raw.githubusercontent.com/addyosmani/agent-skills/main/skills/shipping-and-launch/SKILL.md)
-- [`source-driven-development`](https://raw.githubusercontent.com/addyosmani/agent-skills/main/skills/source-driven-development/SKILL.md)
-- [`spec-driven-development`](https://raw.githubusercontent.com/addyosmani/agent-skills/main/skills/spec-driven-development/SKILL.md)
-- [`test-driven-development`](https://raw.githubusercontent.com/addyosmani/agent-skills/main/skills/test-driven-development/SKILL.md)
-- [`using-agent-skills`](https://raw.githubusercontent.com/addyosmani/agent-skills/main/skills/using-agent-skills/SKILL.md)
+* [`api-and-interface-design`](https://raw.githubusercontent.com/addyosmani/agent-skills/main/skills/api-and-interface-design/SKILL.md)
+* [`browser-testing-with-devtools`](https://raw.githubusercontent.com/addyosmani/agent-skills/main/skills/browser-testing-with-devtools/SKILL.md)
+* [`ci-cd-and-automation`](https://raw.githubusercontent.com/addyosmani/agent-skills/main/skills/ci-cd-and-automation/SKILL.md)
+* [`code-review-and-quality`](https://raw.githubusercontent.com/addyosmani/agent-skills/main/skills/code-review-and-quality/SKILL.md)
+* [`code-simplification`](https://raw.githubusercontent.com/addyosmani/agent-skills/main/skills/code-simplification/SKILL.md)
+* [`constraint-driven-development`](https://raw.githubusercontent.com/addyosmani/agent-skills/main/skills/constraint-driven-development/SKILL.md)
+* [`context-engineering`](https://raw.githubusercontent.com/addyosmani/agent-skills/aeac41d4d005999432bb7312f7ff06383a91d59d/skills/context-engineering/SKILL.md) — Workflow for managing, structuring, compressing, and orchestrating context effectively for Claude and AI agent systems to improve reasoning quality, execution consistency, and long-term workflow scalability.
+* [`debugging-and-error-recovery`](https://raw.githubusercontent.com/addyosmani/agent-skills/main/skills/debugging-and-error-recovery/SKILL.md)
+* [`deprecation-and-migration`](https://raw.githubusercontent.com/addyosmani/agent-skills/main/skills/deprecation-and-migration/SKILL.md)
+* [`documentation-and-adrs`](https://raw.githubusercontent.com/addyosmani/agent-skills/main/skills/documentation-and-adrs/SKILL.md)
+* [`doubt-driven-development`](https://raw.githubusercontent.com/addyosmani/agent-skills/main/skills/doubt-driven-development/SKILL.md)
+* [`frontend-ui-engineering`](https://raw.githubusercontent.com/addyosmani/agent-skills/main/skills/frontend-ui-engineering/SKILL.md)
+* [`git-workflow-and-versioning`](https://raw.githubusercontent.com/addyosmani/agent-skills/main/skills/git-workflow-and-versioning/SKILL.md)
+* [`idea-refine`](https://raw.githubusercontent.com/addyosmani/agent-skills/main/skills/idea-refine/SKILL.md)
+* [`incremental-implementation`](https://raw.githubusercontent.com/addyosmani/agent-skills/main/skills/incremental-implementation/SKILL.md)
+* [`interview-me`](https://raw.githubusercontent.com/addyosmani/agent-skills/main/skills/interview-me/SKILL.md)
+* [`observability-and-instrumentation`](https://raw.githubusercontent.com/addyosmani/agent-skills/main/skills/observability-and-instrumentation/SKILL.md)
+* [`performance-optimization`](https://raw.githubusercontent.com/addyosmani/agent-skills/main/skills/performance-optimization/SKILL.md)
+* [`planning-and-task-breakdown`](https://raw.githubusercontent.com/addyosmani/agent-skills/main/skills/planning-and-task-breakdown/SKILL.md)
+* [`security-and-hardening`](https://raw.githubusercontent.com/addyosmani/agent-skills/main/skills/security-and-hardening/SKILL.md)
+* [`shipping-and-launch`](https://raw.githubusercontent.com/addyosmani/agent-skills/main/skills/shipping-and-launch/SKILL.md)
+* [`source-driven-development`](https://raw.githubusercontent.com/addyosmani/agent-skills/main/skills/source-driven-development/SKILL.md)
+* [`spec-driven-development`](https://raw.githubusercontent.com/addyosmani/agent-skills/main/skills/spec-driven-development/SKILL.md)
+* [`test-driven-development`](https://raw.githubusercontent.com/addyosmani/agent-skills/main/skills/test-driven-development/SKILL.md)
+* [`using-agent-skills`](https://raw.githubusercontent.com/addyosmani/agent-skills/main/skills/using-agent-skills/SKILL.md)
 
 ### anthropics/skills (12)
 
-- [`algorithmic-art`](https://raw.githubusercontent.com/anthropics/skills/main/skills/algorithmic-art/SKILL.md) — Creating algorithmic art using p5.js with seeded randomness and interactive parameter exploration. Use this when users request creating art using code, generative art, algorithmic art, flow fields, or particle systems. Create original algorithmic art rather than copying existing artists' work to avoid copyright violations.
-- [`canvas-design`](https://raw.githubusercontent.com/anthropics/skills/main/skills/canvas-design/SKILL.md)
-- [`doc-coauthoring`](https://raw.githubusercontent.com/anthropics/skills/main/skills/doc-coauthoring/SKILL.md)
-- [`docx`](https://raw.githubusercontent.com/anthropics/skills/main/skills/docx/SKILL.md)
-- [`frontend-design`](https://raw.githubusercontent.com/anthropics/skills/main/skills/frontend-design/SKILL.md)
-- [`mcp-builder`](https://raw.githubusercontent.com/anthropics/skills/dbd4588f9e1033efb41dad4bef2f7947c8993d44/skills/mcp-builder/SKILL.md) — Use when building MCP (Model Context Protocol) servers to enable LLMs to interact with external services through well-designed tools. Triggers include requests to create MCP servers, integrate external APIs or services, or build MCP tools in Python (FastMCP) or Node/TypeScript (MCP SDK).
-- [`pdf`](https://raw.githubusercontent.com/anthropics/skills/main/skills/pdf/SKILL.md)
-- [`pptx`](https://raw.githubusercontent.com/anthropics/skills/main/skills/pptx/SKILL.md)
-- [`skill-creator`](https://raw.githubusercontent.com/anthropics/skills/dbd4588f9e1033efb41dad4bef2f7947c8993d44/skills/skill-creator/SKILL.md) — Use when creating new opencode skills, modifying existing skills, or measuring skill performance. Triggers include requests to create a skill from scratch, edit or optimize an existing skill, run evals to test a skill, benchmark skill performance with variance analysis, or optimize a skill's description for better triggering accuracy.
-- [`theme-factory`](https://raw.githubusercontent.com/anthropics/skills/dbd4588f9e1033efb41dad4bef2f7947c8993d44/skills/theme-factory/SKILL.md) — Use when a visual artifact needs a consistent color and type system applied — slide decks, reports, HTML pages, dashboards, PDFs, docs — or when asked to "theme this", "restyle with a palette", "make these slides look consistent", "pick colors and fonts", or to build a custom theme from a brand or a description. Provides 10 contrast-verified themes with semantic tokens and a checker script.
-- [`webapp-testing`](https://raw.githubusercontent.com/anthropics/skills/main/skills/webapp-testing/SKILL.md)
-- [`xlsx`](https://raw.githubusercontent.com/anthropics/skills/main/skills/xlsx/SKILL.md)
+* [`algorithmic-art`](https://raw.githubusercontent.com/anthropics/skills/main/skills/algorithmic-art/SKILL.md) — Creating algorithmic art using p5.js with seeded randomness and interactive parameter exploration. Use this when users request creating art using code, generative art, algorithmic art, flow fields, or particle systems. Create original algorithmic art rather than copying existing artists' work to avoid copyright violations.
+* [`canvas-design`](https://raw.githubusercontent.com/anthropics/skills/main/skills/canvas-design/SKILL.md)
+* [`doc-coauthoring`](https://raw.githubusercontent.com/anthropics/skills/main/skills/doc-coauthoring/SKILL.md)
+* [`docx`](https://raw.githubusercontent.com/anthropics/skills/main/skills/docx/SKILL.md)
+* [`frontend-design`](https://raw.githubusercontent.com/anthropics/skills/main/skills/frontend-design/SKILL.md)
+* [`mcp-builder`](https://raw.githubusercontent.com/anthropics/skills/dbd4588f9e1033efb41dad4bef2f7947c8993d44/skills/mcp-builder/SKILL.md) — Use when building MCP (Model Context Protocol) servers to enable LLMs to interact with external services through well-designed tools. Triggers include requests to create MCP servers, integrate external APIs or services, or build MCP tools in Python (FastMCP) or Node/TypeScript (MCP SDK).
+* [`pdf`](https://raw.githubusercontent.com/anthropics/skills/main/skills/pdf/SKILL.md)
+* [`pptx`](https://raw.githubusercontent.com/anthropics/skills/main/skills/pptx/SKILL.md)
+* [`skill-creator`](https://raw.githubusercontent.com/anthropics/skills/dbd4588f9e1033efb41dad4bef2f7947c8993d44/skills/skill-creator/SKILL.md) — Use when creating new opencode skills, modifying existing skills, or measuring skill performance. Triggers include requests to create a skill from scratch, edit or optimize an existing skill, run evals to test a skill, benchmark skill performance with variance analysis, or optimize a skill's description for better triggering accuracy.
+* [`theme-factory`](https://raw.githubusercontent.com/anthropics/skills/dbd4588f9e1033efb41dad4bef2f7947c8993d44/skills/theme-factory/SKILL.md) — Use when a visual artifact needs a consistent color and type system applied — slide decks, reports, HTML pages, dashboards, PDFs, docs — or when asked to "theme this", "restyle with a palette", "make these slides look consistent", "pick colors and fonts", or to build a custom theme from a brand or a description. Provides 10 contrast-verified themes with semantic tokens and a checker script.
+* [`webapp-testing`](https://raw.githubusercontent.com/anthropics/skills/main/skills/webapp-testing/SKILL.md)
+* [`xlsx`](https://raw.githubusercontent.com/anthropics/skills/main/skills/xlsx/SKILL.md)
 
 ### balloob/llm-skills (1)
 
-- [`home-assistant`](https://raw.githubusercontent.com/balloob/llm-skills/main/home-assistant/SKILL.md)
+* [`home-assistant`](https://raw.githubusercontent.com/balloob/llm-skills/main/home-assistant/SKILL.md)
 
 ### blader/humanizer (1)
 
-- [`main`](https://raw.githubusercontent.com/blader/humanizer/main/SKILL.md)
+* [`main`](https://raw.githubusercontent.com/blader/humanizer/main/SKILL.md)
 
 ### claude-office-skills/skills (2)
 
-- [`dcf-valuation`](https://raw.githubusercontent.com/claude-office-skills/skills/main/dcf-valuation/SKILL.md)
-- [`meeting-notes`](https://raw.githubusercontent.com/claude-office-skills/skills/main/meeting-notes/SKILL.md)
+* [`dcf-valuation`](https://raw.githubusercontent.com/claude-office-skills/skills/main/dcf-valuation/SKILL.md)
+* [`meeting-notes`](https://raw.githubusercontent.com/claude-office-skills/skills/main/meeting-notes/SKILL.md)
 
 ### claw-opus/proactive-self-improving-agent (1)
 
-- [`main`](https://raw.githubusercontent.com/claw-opus/proactive-self-improving-agent/main/SKILL.md)
+* [`main`](https://raw.githubusercontent.com/claw-opus/proactive-self-improving-agent/main/SKILL.md)
 
 ### composio-community/opencode-skills (13)
 
-- [`blender-geometry-nodes`](https://raw.githubusercontent.com/composio-community/opencode-skills/5076f6673e5bf8b1f46dc5e934d1e3dd37250e10/skills/blender-geometry-nodes/SKILL.md) — Workflow for creating procedural systems in Blender using Geometry Nodes, procedural materials, node-based modeling, and non-destructive generation techniques.
-- [`blender-hard-surface-modeling`](https://raw.githubusercontent.com/composio-community/opencode-skills/5076f6673e5bf8b1f46dc5e934d1e3dd37250e10/skills/blender-hard-surface-modeling/SKILL.md) — Workflow for creating precise hard surface models in Blender using clean topology, subdivision workflows, bevel systems, and production-ready modeling techniques.
-- [`blender-python-integration`](https://raw.githubusercontent.com/composio-community/opencode-skills/5076f6673e5bf8b1f46dc5e934d1e3dd37250e10/skills/blender-python-integration/SKILL.md) — Workflow for using Claude to generate Blender Python scripts, automate 3D workflows, and create procedural scenes, animations, and assets directly inside Blender.
-- [`blender-rigging-animation`](https://raw.githubusercontent.com/composio-community/opencode-skills/5076f6673e5bf8b1f46dc5e934d1e3dd37250e10/skills/blender-rigging-animation/SKILL.md) — End-to-end workflow for setting up Blender, rigging a character, and creating a simple animation with a clear output (rendered animation).
-- [`context-engineering`](https://raw.githubusercontent.com/composio-community/opencode-skills/5076f6673e5bf8b1f46dc5e934d1e3dd37250e10/skills/context-engineering/SKILL.md) — Workflow for managing, structuring, compressing, and orchestrating context effectively for Claude and AI agent systems to improve reasoning quality, execution consistency, and long-term workflow scalability.
-- [`frontend-design-systems`](https://raw.githubusercontent.com/composio-community/opencode-skills/5076f6673e5bf8b1f46dc5e934d1e3dd37250e10/skills/frontend-design-systems/SKILL.md) — Workflow for generating production-quality frontend interfaces using React, Tailwind CSS, and shadcn/ui with strong focus on spacing, alignment, readability, and non-generic visual design.
-- [`idea-to-plan`](https://raw.githubusercontent.com/composio-community/opencode-skills/5076f6673e5bf8b1f46dc5e934d1e3dd37250e10/skills/idea-to-plan/SKILL.md) — Turn a vague idea or feature request into a written, reviewable spec and implementation plan before any code is written. Use when the user says "I want to build X", "help me think through", "I have an idea", or hands over an underspecified request.
-- [`memory-management`](https://raw.githubusercontent.com/composio-community/opencode-skills/master/skills/memory-management/SKILL.md)
-- [`powerpoint-generation`](https://raw.githubusercontent.com/composio-community/opencode-skills/master/skills/powerpoint-generation/SKILL.md)
-- [`repo-context-packaging`](https://raw.githubusercontent.com/composio-community/opencode-skills/master/skills/repo-context-packaging/SKILL.md)
-- [`skill-doc-authoring`](https://raw.githubusercontent.com/composio-community/opencode-skills/master/skills/skill-doc-authoring/SKILL.md)
-- [`skill-improvement-opportunity-logger`](https://raw.githubusercontent.com/composio-community/opencode-skills/master/skills/skill-improvement-opportunity-logger/SKILL.md)
-- [`structured-project-execution`](https://raw.githubusercontent.com/composio-community/opencode-skills/master/skills/structured-project-execution/SKILL.md)
+* [`blender-geometry-nodes`](https://raw.githubusercontent.com/composio-community/opencode-skills/5076f6673e5bf8b1f46dc5e934d1e3dd37250e10/skills/blender-geometry-nodes/SKILL.md) — Workflow for creating procedural systems in Blender using Geometry Nodes, procedural materials, node-based modeling, and non-destructive generation techniques.
+* [`blender-hard-surface-modeling`](https://raw.githubusercontent.com/composio-community/opencode-skills/5076f6673e5bf8b1f46dc5e934d1e3dd37250e10/skills/blender-hard-surface-modeling/SKILL.md) — Workflow for creating precise hard surface models in Blender using clean topology, subdivision workflows, bevel systems, and production-ready modeling techniques.
+* [`blender-python-integration`](https://raw.githubusercontent.com/composio-community/opencode-skills/5076f6673e5bf8b1f46dc5e934d1e3dd37250e10/skills/blender-python-integration/SKILL.md) — Workflow for using Claude to generate Blender Python scripts, automate 3D workflows, and create procedural scenes, animations, and assets directly inside Blender.
+* [`blender-rigging-animation`](https://raw.githubusercontent.com/composio-community/opencode-skills/5076f6673e5bf8b1f46dc5e934d1e3dd37250e10/skills/blender-rigging-animation/SKILL.md) — End-to-end workflow for setting up Blender, rigging a character, and creating a simple animation with a clear output (rendered animation).
+* [`context-engineering`](https://raw.githubusercontent.com/composio-community/opencode-skills/5076f6673e5bf8b1f46dc5e934d1e3dd37250e10/skills/context-engineering/SKILL.md) — Workflow for managing, structuring, compressing, and orchestrating context effectively for Claude and AI agent systems to improve reasoning quality, execution consistency, and long-term workflow scalability.
+* [`frontend-design-systems`](https://raw.githubusercontent.com/composio-community/opencode-skills/5076f6673e5bf8b1f46dc5e934d1e3dd37250e10/skills/frontend-design-systems/SKILL.md) — Workflow for generating production-quality frontend interfaces using React, Tailwind CSS, and shadcn/ui with strong focus on spacing, alignment, readability, and non-generic visual design.
+* [`idea-to-plan`](https://raw.githubusercontent.com/composio-community/opencode-skills/5076f6673e5bf8b1f46dc5e934d1e3dd37250e10/skills/idea-to-plan/SKILL.md) — Turn a vague idea or feature request into a written, reviewable spec and implementation plan before any code is written. Use when the user says "I want to build X", "help me think through", "I have an idea", or hands over an underspecified request.
+* [`memory-management`](https://raw.githubusercontent.com/composio-community/opencode-skills/master/skills/memory-management/SKILL.md)
+* [`powerpoint-generation`](https://raw.githubusercontent.com/composio-community/opencode-skills/master/skills/powerpoint-generation/SKILL.md)
+* [`repo-context-packaging`](https://raw.githubusercontent.com/composio-community/opencode-skills/master/skills/repo-context-packaging/SKILL.md)
+* [`skill-doc-authoring`](https://raw.githubusercontent.com/composio-community/opencode-skills/master/skills/skill-doc-authoring/SKILL.md)
+* [`skill-improvement-opportunity-logger`](https://raw.githubusercontent.com/composio-community/opencode-skills/master/skills/skill-improvement-opportunity-logger/SKILL.md)
+* [`structured-project-execution`](https://raw.githubusercontent.com/composio-community/opencode-skills/master/skills/structured-project-execution/SKILL.md)
 
 ### compozy/compozy (1)
 
-- [`design-taste-frontend`](https://raw.githubusercontent.com/compozy/compozy/main/docs/design/opendesign/.agents/skills/design-taste-frontend/SKILL.md)
+* [`design-taste-frontend`](https://raw.githubusercontent.com/compozy/compozy/main/docs/design/opendesign/.agents/skills/design-taste-frontend/SKILL.md)
 
 ### coreyhaines31/marketingskills (4)
 
-- [`ads`](https://raw.githubusercontent.com/coreyhaines31/marketingskills/main/skills/ads/SKILL.md) — When the user wants help with paid advertising campaigns on Google Ads, Meta (Facebook/Instagram), LinkedIn, Twitter/X, or other ad platforms. Also use when the user mentions 'PPC,' 'paid media,' 'ROAS,' 'CPA,' 'ad campaign,' 'retargeting,' 'audience targeting,' 'Google Ads,' 'Facebook ads,' 'LinkedIn ads,' 'ad budget,' 'cost per click,' 'ad spend,' 'should I run ads,' 'ABM,' 'account-based marketing,' 'B2B ads,' 'lead quality,' 'negative keywords,' 'Performance Max,' 'thought leader ads,' 'when should I kill an ad,' 'search terms report,' 'wasted spend,' or 'is this campaign working.' Use this for campaign strategy, audience targeting, bidding, and optimization. For bulk ad creative generation and iteration, see ad-creative. For landing page optimization, see cro. For outbound to target accounts, see cold-email. For pixels, CAPI, and tracking audits, see conversion-tracking. End every recommendation with facts, hypotheses, and missing data, and label unavailable inputs MISSING instead of estimating them.
-- [`ai-seo`](https://raw.githubusercontent.com/coreyhaines31/marketingskills/main/skills/ai-seo/SKILL.md) — When the user wants to optimize content for AI search engines, get cited by LLMs, or appear in AI-generated answers. Also use when the user mentions 'AI SEO,' 'AEO,' 'GEO,' 'LLMO,' 'answer engine optimization,' 'generative engine optimization,' 'LLM optimization,' 'AI Overviews,' 'optimize for ChatGPT,' 'optimize for Perplexity,' 'AI citations,' 'AI visibility,' 'zero-click search,' 'how do I show up in AI answers,' 'LLM mentions,' 'optimize for Claude/Gemini,' 'llms.txt,' 'llms-full.txt,' 'OKF,' 'Open Knowledge Format,' 'knowledge bundle,' 'agent-readable site,' 'agent readiness,' 'is my site agent-ready,' 'WebMCP,' 'do listicles still work for AI,' 'ChatGPT stopped citing comparison pages,' 'how do LLMs see our brand,' 'LinkedIn for AEO,' or 'AI citation format shift.' Use this whenever someone wants their content to be cited or surfaced by AI assistants and AI search engines. For traditional technical and on-page SEO audits, see seo-audit. For structured data implementation, see schema.
-- [`analytics`](https://raw.githubusercontent.com/coreyhaines31/marketingskills/main/skills/analytics/SKILL.md) — When the user wants to set up, improve, or audit analytics tracking and measurement. Also use when the user mentions "set up tracking," "GA4," "Google Analytics," "event tracking," "UTM parameters," "tag manager," "GTM," "analytics implementation," "tracking plan," "how do I measure this," "Mixpanel," "Segment," "are my events firing," or "analytics isn't working." Use this whenever someone asks how to know if something is working or wants to measure marketing results. For getting conversions into ad platforms (pixels, conversion tags, CAPI, server-side) and verifying they arrived, see conversion-tracking. For choosing attribution models, comparing multi-touch/MMM/incrementality, or reconciling conflicting numbers across tools, see attribution. For A/B test measurement, see ab-testing. Rate metrics divide matching closed windows — never full-period spend by partial-period results.
-- [`copywriting`](https://raw.githubusercontent.com/coreyhaines31/marketingskills/main/skills/copywriting/SKILL.md) — When the user wants to write, rewrite, or improve marketing copy for any page, including homepage, landing pages, pricing pages, feature pages, about pages, or product pages. Also use when the user says "write copy for," "improve this copy," "rewrite this page," "marketing copy," "headline help," "CTA copy," "value proposition," "tagline," "hero section copy," "this copy is weak," "this sounds like AI," "AI slop," "make it sound human," or "help me describe my product." Drafts never use AI tells like "it's not X, it's Y" reveals, "no X, no Y, no Z" lists, or sentences that trail into extra comma clauses. For email copy, see emails. For popup copy, see popups. For editing existing copy, see copy-editing. For the offer underneath the copy (bonuses, guarantees, value framing), see offers. Claims must be supportable, and a declined claim names the evidence that would unlock it. Diagnoses the input first (blank brief, real voice, or point edit) and changes only what it calls for.
+* [`ads`](https://raw.githubusercontent.com/coreyhaines31/marketingskills/main/skills/ads/SKILL.md) — When the user wants help with paid advertising campaigns on Google Ads, Meta (Facebook/Instagram), LinkedIn, Twitter/X, or other ad platforms. Also use when the user mentions 'PPC,' 'paid media,' 'ROAS,' 'CPA,' 'ad campaign,' 'retargeting,' 'audience targeting,' 'Google Ads,' 'Facebook ads,' 'LinkedIn ads,' 'ad budget,' 'cost per click,' 'ad spend,' 'should I run ads,' 'ABM,' 'account-based marketing,' 'B2B ads,' 'lead quality,' 'negative keywords,' 'Performance Max,' 'thought leader ads,' 'when should I kill an ad,' 'search terms report,' 'wasted spend,' or 'is this campaign working.' Use this for campaign strategy, audience targeting, bidding, and optimization. For bulk ad creative generation and iteration, see ad-creative. For landing page optimization, see cro. For outbound to target accounts, see cold-email. For pixels, CAPI, and tracking audits, see conversion-tracking. End every recommendation with facts, hypotheses, and missing data, and label unavailable inputs MISSING instead of estimating them.
+* [`ai-seo`](https://raw.githubusercontent.com/coreyhaines31/marketingskills/main/skills/ai-seo/SKILL.md) — When the user wants to optimize content for AI search engines, get cited by LLMs, or appear in AI-generated answers. Also use when the user mentions 'AI SEO,' 'AEO,' 'GEO,' 'LLMO,' 'answer engine optimization,' 'generative engine optimization,' 'LLM optimization,' 'AI Overviews,' 'optimize for ChatGPT,' 'optimize for Perplexity,' 'AI citations,' 'AI visibility,' 'zero-click search,' 'how do I show up in AI answers,' 'LLM mentions,' 'optimize for Claude/Gemini,' 'llms.txt,' 'llms-full.txt,' 'OKF,' 'Open Knowledge Format,' 'knowledge bundle,' 'agent-readable site,' 'agent readiness,' 'is my site agent-ready,' 'WebMCP,' 'do listicles still work for AI,' 'ChatGPT stopped citing comparison pages,' 'how do LLMs see our brand,' 'LinkedIn for AEO,' or 'AI citation format shift.' Use this whenever someone wants their content to be cited or surfaced by AI assistants and AI search engines. For traditional technical and on-page SEO audits, see seo-audit. For structured data implementation, see schema.
+* [`analytics`](https://raw.githubusercontent.com/coreyhaines31/marketingskills/main/skills/analytics/SKILL.md) — When the user wants to set up, improve, or audit analytics tracking and measurement. Also use when the user mentions "set up tracking," "GA4," "Google Analytics," "event tracking," "UTM parameters," "tag manager," "GTM," "analytics implementation," "tracking plan," "how do I measure this," "Mixpanel," "Segment," "are my events firing," or "analytics isn't working." Use this whenever someone asks how to know if something is working or wants to measure marketing results. For getting conversions into ad platforms (pixels, conversion tags, CAPI, server-side) and verifying they arrived, see conversion-tracking. For choosing attribution models, comparing multi-touch/MMM/incrementality, or reconciling conflicting numbers across tools, see attribution. For A/B test measurement, see ab-testing. Rate metrics divide matching closed windows — never full-period spend by partial-period results.
+* [`copywriting`](https://raw.githubusercontent.com/coreyhaines31/marketingskills/main/skills/copywriting/SKILL.md) — When the user wants to write, rewrite, or improve marketing copy for any page, including homepage, landing pages, pricing pages, feature pages, about pages, or product pages. Also use when the user says "write copy for," "improve this copy," "rewrite this page," "marketing copy," "headline help," "CTA copy," "value proposition," "tagline," "hero section copy," "this copy is weak," "this sounds like AI," "AI slop," "make it sound human," or "help me describe my product." Drafts never use AI tells like "it's not X, it's Y" reveals, "no X, no Y, no Z" lists, or sentences that trail into extra comma clauses. For email copy, see emails. For popup copy, see popups. For editing existing copy, see copy-editing. For the offer underneath the copy (bonuses, guarantees, value framing), see offers. Claims must be supportable, and a declined claim names the evidence that would unlock it. Diagnoses the input first (blank brief, real voice, or point edit) and changes only what it calls for.
 
 ### davila7/claude-code-templates (1)
 
-- [`web-artifacts-builder`](https://raw.githubusercontent.com/davila7/claude-code-templates/main/cli-tool/components/skills/utilities/web-artifacts-builder/SKILL.md)
+* [`web-artifacts-builder`](https://raw.githubusercontent.com/davila7/claude-code-templates/main/cli-tool/components/skills/utilities/web-artifacts-builder/SKILL.md)
 
 ### diegosouzapw/OmniRoute (12)
 
-- [`cli-eval`](https://raw.githubusercontent.com/diegosouzapw/OmniRoute/release/v3.8.52/skills/cli-eval/SKILL.md)
-- [`omni-budget`](https://raw.githubusercontent.com/diegosouzapw/OmniRoute/release/v3.8.52/skills/omni-budget/SKILL.md)
-- [`omni-cache`](https://raw.githubusercontent.com/diegosouzapw/OmniRoute/release/v3.8.52/skills/omni-cache/SKILL.md)
-- [`omni-combos-routing`](https://raw.githubusercontent.com/diegosouzapw/OmniRoute/release/v3.8.52/skills/omni-combos-routing/SKILL.md)
-- [`omni-compression`](https://raw.githubusercontent.com/diegosouzapw/OmniRoute/release/v3.8.52/skills/omni-compression/SKILL.md)
-- [`omni-context-rtk`](https://raw.githubusercontent.com/diegosouzapw/OmniRoute/release/v3.8.52/skills/omni-context-rtk/SKILL.md)
-- [`omni-db-backups`](https://raw.githubusercontent.com/diegosouzapw/OmniRoute/release/v3.8.52/skills/omni-db-backups/SKILL.md)
-- [`omni-mcp`](https://raw.githubusercontent.com/diegosouzapw/OmniRoute/release/v3.8.52/skills/omni-mcp/SKILL.md)
-- [`omni-models`](https://raw.githubusercontent.com/diegosouzapw/OmniRoute/release/v3.8.52/skills/omni-models/SKILL.md)
-- [`omni-providers`](https://raw.githubusercontent.com/diegosouzapw/OmniRoute/release/v3.8.52/skills/omni-providers/SKILL.md)
-- [`omni-resilience`](https://raw.githubusercontent.com/diegosouzapw/OmniRoute/release/v3.8.52/skills/omni-resilience/SKILL.md)
-- [`omni-usage-logs`](https://raw.githubusercontent.com/diegosouzapw/OmniRoute/release/v3.8.52/skills/omni-usage-logs/SKILL.md)
+* [`cli-eval`](https://raw.githubusercontent.com/diegosouzapw/OmniRoute/release/v3.8.52/skills/cli-eval/SKILL.md)
+* [`omni-budget`](https://raw.githubusercontent.com/diegosouzapw/OmniRoute/release/v3.8.52/skills/omni-budget/SKILL.md)
+* [`omni-cache`](https://raw.githubusercontent.com/diegosouzapw/OmniRoute/release/v3.8.52/skills/omni-cache/SKILL.md)
+* [`omni-combos-routing`](https://raw.githubusercontent.com/diegosouzapw/OmniRoute/release/v3.8.52/skills/omni-combos-routing/SKILL.md)
+* [`omni-compression`](https://raw.githubusercontent.com/diegosouzapw/OmniRoute/release/v3.8.52/skills/omni-compression/SKILL.md)
+* [`omni-context-rtk`](https://raw.githubusercontent.com/diegosouzapw/OmniRoute/release/v3.8.52/skills/omni-context-rtk/SKILL.md)
+* [`omni-db-backups`](https://raw.githubusercontent.com/diegosouzapw/OmniRoute/release/v3.8.52/skills/omni-db-backups/SKILL.md)
+* [`omni-mcp`](https://raw.githubusercontent.com/diegosouzapw/OmniRoute/release/v3.8.52/skills/omni-mcp/SKILL.md)
+* [`omni-models`](https://raw.githubusercontent.com/diegosouzapw/OmniRoute/release/v3.8.52/skills/omni-models/SKILL.md)
+* [`omni-providers`](https://raw.githubusercontent.com/diegosouzapw/OmniRoute/release/v3.8.52/skills/omni-providers/SKILL.md)
+* [`omni-resilience`](https://raw.githubusercontent.com/diegosouzapw/OmniRoute/release/v3.8.52/skills/omni-resilience/SKILL.md)
+* [`omni-usage-logs`](https://raw.githubusercontent.com/diegosouzapw/OmniRoute/release/v3.8.52/skills/omni-usage-logs/SKILL.md)
 
 ### dpconde/claude-android-skill (1)
 
-- [`main`](https://raw.githubusercontent.com/dpconde/claude-android-skill/main/SKILL.md)
+* [`main`](https://raw.githubusercontent.com/dpconde/claude-android-skill/main/SKILL.md)
 
 ### earthtojake/text-to-cad (8)
 
-- [`cad`](https://raw.githubusercontent.com/earthtojake/text-to-cad/main/skills/cad/SKILL.md) — Design and edit parametric parts, assemblies and 2D cut profiles as build123d Python, exported as STEP, STL, 3MF, GLB or DXF, with manufacturability checks.
-- [`engineering-drawing`](https://raw.githubusercontent.com/earthtojake/text-to-cad/main/skills/engineering-drawing/SKILL.md) — Dimensioned PDF drawing sheets projected from a part's geometry: orthographic views, hole callouts, notes and a title block.
-- [`fea`](https://raw.githubusercontent.com/earthtojake/text-to-cad/main/skills/fea/SKILL.md) — Linear static stress study with CalculiX: peak stress, safety factor against yield and deflection for a part or a bonded assembly.
-- [`pcb`](https://raw.githubusercontent.com/earthtojake/text-to-cad/main/skills/pcb/SKILL.md) — Design, edit and review KiCad boards and schematics: parts and nets, placement, routing, ERC and DRC, fabrication files.
-- [`print3d`](https://raw.githubusercontent.com/earthtojake/text-to-cad/main/skills/print3d/SKILL.md) — Slice STL, 3MF or OBJ into G-code with OrcaSlicer and hand the result to Bambu Studio or Bambu Connect.
-- [`render`](https://raw.githubusercontent.com/earthtojake/text-to-cad/main/skills/render/SKILL.md) — Photoreal Blender renders of a CAD model: hero stills, README pictures, turntables and films of a mechanism's motion.
-- [`robot-simulation`](https://raw.githubusercontent.com/earthtojake/text-to-cad/main/skills/robot-simulation/SKILL.md) — Write and review robot and world descriptions - URDF, SRDF and MJCF - for ROS, MoveIt and MuJoCo.
-- [`sendcutsend`](https://raw.githubusercontent.com/earthtojake/text-to-cad/main/skills/sendcutsend/SKILL.md) — Preflight DXF and STEP files against SendCutSend's ordering guide, catalog and specs before an order.
+* [`cad`](https://raw.githubusercontent.com/earthtojake/text-to-cad/main/skills/cad/SKILL.md) — Design and edit parametric parts, assemblies and 2D cut profiles as build123d Python, exported as STEP, STL, 3MF, GLB or DXF, with manufacturability checks.
+* [`engineering-drawing`](https://raw.githubusercontent.com/earthtojake/text-to-cad/main/skills/engineering-drawing/SKILL.md) — Dimensioned PDF drawing sheets projected from a part's geometry: orthographic views, hole callouts, notes and a title block.
+* [`fea`](https://raw.githubusercontent.com/earthtojake/text-to-cad/main/skills/fea/SKILL.md) — Linear static stress study with CalculiX: peak stress, safety factor against yield and deflection for a part or a bonded assembly.
+* [`pcb`](https://raw.githubusercontent.com/earthtojake/text-to-cad/main/skills/pcb/SKILL.md) — Design, edit and review KiCad boards and schematics: parts and nets, placement, routing, ERC and DRC, fabrication files.
+* [`print3d`](https://raw.githubusercontent.com/earthtojake/text-to-cad/main/skills/print3d/SKILL.md) — Slice STL, 3MF or OBJ into G-code with OrcaSlicer and hand the result to Bambu Studio or Bambu Connect.
+* [`render`](https://raw.githubusercontent.com/earthtojake/text-to-cad/main/skills/render/SKILL.md) — Photoreal Blender renders of a CAD model: hero stills, README pictures, turntables and films of a mechanism's motion.
+* [`robot-simulation`](https://raw.githubusercontent.com/earthtojake/text-to-cad/main/skills/robot-simulation/SKILL.md) — Write and review robot and world descriptions - URDF, SRDF and MJCF - for ROS, MoveIt and MuJoCo.
+* [`sendcutsend`](https://raw.githubusercontent.com/earthtojake/text-to-cad/main/skills/sendcutsend/SKILL.md) — Preflight DXF and STEP files against SendCutSend's ordering guide, catalog and specs before an order.
 
 ### erkamyaman/safe-anything (1)
 
-- [`safe-anything`](https://raw.githubusercontent.com/erkamyaman/safe-anything/main/skills/safe-anything/SKILL.md) — One Rust command that finds XSS, SQL injection, leaked secrets, risky mobile and cloud config, vulnerable dependencies and unsafe AI agent setups, with the line, reason and fix for every finding.
+* [`safe-anything`](https://raw.githubusercontent.com/erkamyaman/safe-anything/main/skills/safe-anything/SKILL.md) — One Rust command that finds XSS, SQL injection, leaked secrets, risky mobile and cloud config, vulnerable dependencies and unsafe AI agent setups, with the line, reason and fix for every finding.
 
 ### firecrawl/firecrawl-workflows (3)
 
-- [`firecrawl-deep-research`](https://raw.githubusercontent.com/firecrawl/firecrawl-workflows/main/skills/firecrawl-deep-research/SKILL.md) — Produce an intensive, cited analytical report: executive summary, multi-angle findings, contrarian views, open questions, and full sources. Use only when the user needs rigorous synthesis of a complex topic (scientific, technical, policy, or market-analytical) that cannot be answered with a short search, and wants a formal written report, not a recommendation list. Do not use for product picks, top-N lists, quick lookups, or routine "find out about X" tasks. If the request does not clearly need this kind of report, do not use this skill. Do not use for a literature review over published papers. This skill collects evidence from the open web. A request for the literature on a biomedical, clinical, life-science, or other scientific topic — papers, studies, trials, preprints — belongs to firecrawl-research-papers, which queries Firecrawl's paper index (PubMed, bioRxiv, medRxiv, arXiv) instead of searching websites.
-- [`firecrawl-market-research`](https://raw.githubusercontent.com/firecrawl/firecrawl-workflows/main/skills/firecrawl-market-research/SKILL.md) — Research markets and companies with Firecrawl using current, cited figures: market size, growth, trends, financials and earnings. Use when the user asks for market research, an industry overview or a comparison of companies by the numbers, since these figures change faster than training data.
-- [`firecrawl-research-papers`](https://raw.githubusercontent.com/firecrawl/firecrawl-workflows/main/skills/firecrawl-research-papers/SKILL.md) — Find and synthesize research papers, whitepapers, PDFs, technical reports, and academic sources with Firecrawl Research, using semantic paper search, related-paper expansion, and in-body verification over Firecrawl's paper index — largely biomedical and life-science literature from PubMed, bioRxiv, and medRxiv, plus arXiv preprints in CS, physics, and math. Use when the user wants a literature review, systematic review, survey of studies, paper summary, research landscape, or sourced synthesis from scholarly and industry publications, including clinical, drug, gene, disease, epidemiology, and public-health topics. Prefer this over a general web-research workflow whenever the evidence base is published papers rather than web pages.
+* [`firecrawl-deep-research`](https://raw.githubusercontent.com/firecrawl/firecrawl-workflows/main/skills/firecrawl-deep-research/SKILL.md) — Produce an intensive, cited analytical report: executive summary, multi-angle findings, contrarian views, open questions, and full sources. Use only when the user needs rigorous synthesis of a complex topic (scientific, technical, policy, or market-analytical) that cannot be answered with a short search, and wants a formal written report, not a recommendation list. Do not use for product picks, top-N lists, quick lookups, or routine "find out about X" tasks. If the request does not clearly need this kind of report, do not use this skill. Do not use for a literature review over published papers. This skill collects evidence from the open web. A request for the literature on a biomedical, clinical, life-science, or other scientific topic — papers, studies, trials, preprints — belongs to firecrawl-research-papers, which queries Firecrawl's paper index (PubMed, bioRxiv, medRxiv, arXiv) instead of searching websites.
+* [`firecrawl-market-research`](https://raw.githubusercontent.com/firecrawl/firecrawl-workflows/main/skills/firecrawl-market-research/SKILL.md) — Research markets and companies with Firecrawl using current, cited figures: market size, growth, trends, financials and earnings. Use when the user asks for market research, an industry overview or a comparison of companies by the numbers, since these figures change faster than training data.
+* [`firecrawl-research-papers`](https://raw.githubusercontent.com/firecrawl/firecrawl-workflows/main/skills/firecrawl-research-papers/SKILL.md) — Find and synthesize research papers, whitepapers, PDFs, technical reports, and academic sources with Firecrawl Research, using semantic paper search, related-paper expansion, and in-body verification over Firecrawl's paper index — largely biomedical and life-science literature from PubMed, bioRxiv, and medRxiv, plus arXiv preprints in CS, physics, and math. Use when the user wants a literature review, systematic review, survey of studies, paper summary, research landscape, or sourced synthesis from scholarly and industry publications, including clinical, drug, gene, disease, epidemiology, and public-health topics. Prefer this over a general web-research workflow whenever the evidence base is published papers rather than web pages.
 
 ### gadicc/yahoo-finance2 (1)
 
-- [`yahoo-finance2`](https://raw.githubusercontent.com/gadicc/yahoo-finance2/main/skills/yahoo-finance2/SKILL.md) — Use when building with the yahoo-finance2 TypeScript/Deno/npm library, using its Yahoo Finance data modules, CLI, or MCP server, or contributing to the yahoo-finance2 repository including modules, validation schemas, cached fixtures, and npm/JSR build output.
+* [`yahoo-finance2`](https://raw.githubusercontent.com/gadicc/yahoo-finance2/main/skills/yahoo-finance2/SKILL.md) — Use when building with the yahoo-finance2 TypeScript/Deno/npm library, using its Yahoo Finance data modules, CLI, or MCP server, or contributing to the yahoo-finance2 repository including modules, validation schemas, cached fixtures, and npm/JSR build output.
 
 ### greensock/gsap-skills (8)
 
-- [`gsap-core`](https://raw.githubusercontent.com/greensock/gsap-skills/main/skills/gsap-core/SKILL.md)
-- [`gsap-frameworks`](https://raw.githubusercontent.com/greensock/gsap-skills/main/skills/gsap-frameworks/SKILL.md)
-- [`gsap-performance`](https://raw.githubusercontent.com/greensock/gsap-skills/main/skills/gsap-performance/SKILL.md)
-- [`gsap-plugins`](https://raw.githubusercontent.com/greensock/gsap-skills/main/skills/gsap-plugins/SKILL.md)
-- [`gsap-react`](https://raw.githubusercontent.com/greensock/gsap-skills/main/skills/gsap-react/SKILL.md)
-- [`gsap-scrolltrigger`](https://raw.githubusercontent.com/greensock/gsap-skills/main/skills/gsap-scrolltrigger/SKILL.md)
-- [`gsap-timeline`](https://raw.githubusercontent.com/greensock/gsap-skills/main/skills/gsap-timeline/SKILL.md)
-- [`gsap-utils`](https://raw.githubusercontent.com/greensock/gsap-skills/main/skills/gsap-utils/SKILL.md)
+* [`gsap-core`](https://raw.githubusercontent.com/greensock/gsap-skills/main/skills/gsap-core/SKILL.md)
+* [`gsap-frameworks`](https://raw.githubusercontent.com/greensock/gsap-skills/main/skills/gsap-frameworks/SKILL.md)
+* [`gsap-performance`](https://raw.githubusercontent.com/greensock/gsap-skills/main/skills/gsap-performance/SKILL.md)
+* [`gsap-plugins`](https://raw.githubusercontent.com/greensock/gsap-skills/main/skills/gsap-plugins/SKILL.md)
+* [`gsap-react`](https://raw.githubusercontent.com/greensock/gsap-skills/main/skills/gsap-react/SKILL.md)
+* [`gsap-scrolltrigger`](https://raw.githubusercontent.com/greensock/gsap-skills/main/skills/gsap-scrolltrigger/SKILL.md)
+* [`gsap-timeline`](https://raw.githubusercontent.com/greensock/gsap-skills/main/skills/gsap-timeline/SKILL.md)
+* [`gsap-utils`](https://raw.githubusercontent.com/greensock/gsap-skills/main/skills/gsap-utils/SKILL.md)
 
 ### highlow12/Beaura (1)
 
-- [`design-catalogue`](https://raw.githubusercontent.com/highlow12/Beaura/main/.agents/skills/design-catalogue/SKILL.md)
+* [`design-catalogue`](https://raw.githubusercontent.com/highlow12/Beaura/main/.agents/skills/design-catalogue/SKILL.md)
 
 ### hyperb1iss/hyperskills (1)
 
-- [`orchestrate`](https://raw.githubusercontent.com/hyperb1iss/hyperskills/main/skills/orchestrate/SKILL.md)
+* [`orchestrate`](https://raw.githubusercontent.com/hyperb1iss/hyperskills/main/skills/orchestrate/SKILL.md)
 
 ### ianseddon/cookbook (1)
 
-- [`meal-plan`](https://raw.githubusercontent.com/ianseddon/cookbook/main/.agents/skills/meal-plan/SKILL.md)
+* [`meal-plan`](https://raw.githubusercontent.com/ianseddon/cookbook/main/.agents/skills/meal-plan/SKILL.md)
 
 ### imbad0202/academic-research-skills (5)
 
-- [`academic-paper`](https://raw.githubusercontent.com/imbad0202/academic-research-skills/c67a7be53f23d9dbba4030bbcd6f5ccfeda3afa9/academic-paper/SKILL.md) — 12-agent academic paper writing pipeline. 11 modes (full/plan/outline/revision/revision-coach/abstract/lit-review/format-convert/citation-check/disclosure/rebuttal-audit). 6 paper types, 5 citation formats, bilingual abstracts, LaTeX/DOCX-via-Pandoc/PDF output. Style Calibration + Writing Quality Check + Anti-Patterns with IRON RULE markers. Triggers: write paper, academic paper, guide my paper, parse reviews, I got reviewer comments, revision roadmap, should we push back, conference rebuttal, grant panel response, audit my rebuttal, check my response draft, AI disclosure, check citations, citation check, check my references, verify references, look over the refs, 寫論文, 學術論文, 引導我寫論文, 審查意見, 我收到審查意見, 修訂路線圖, 評估回覆, 檢查引用, 引用檢查, 檢查參考文獻, 核對文獻, 논문 작성, 초록 작성, 논문 수정, 논문 계획을 도와줘, 심사 의견을 받았어, 심사 의견 반영, 답변서 점검, AI 사용 고지, 인용 확인, 인용 형식 검사, enmendar mi artículo, redactar artículo, guía mi artículo, analizar reseñas, auditar mi respuesta, verificar borrador de respuesta, verificar citas, divulgación de IA.
-- [`academic-paper-reviewer`](https://raw.githubusercontent.com/imbad0202/academic-research-skills/c67a7be53f23d9dbba4030bbcd6f5ccfeda3afa9/academic-paper-reviewer/SKILL.md) — Multi-perspective academic paper review with dynamic reviewer personas. Runs a 5-seat, role-separated review panel (Journal-Fit Reviewer + 3 peer-review roles + Devil's Advocate) with field-specific expertise; role separation is not a claim of independent error processes. Supports full review, re-review (verification), quick assessment, methodology focus, Socratic guided, and calibration modes. Triggers on: review paper, peer review, manuscript review, referee report, review my paper, critique paper, simulate review, editorial review, calibrate reviewer, reviewer calibration, measure reviewer accuracy, 審查論文, 論文審查, 模擬審查, 同儕審查, 幫我審這篇, 以審查人角度評估, 審查者校準, 논문 심사, 동료 심사, 모의 심사, 심사자 관점에서 평가, 심사자 보정, revisar artículo, revisión entre pares, revisión de manuscrito, informe de árbitro, revisa mi artículo, criticar artículo, simular revisión, revisión editorial, calibrar revisor.
-- [`academic-pipeline`](https://raw.githubusercontent.com/imbad0202/academic-research-skills/c67a7be53f23d9dbba4030bbcd6f5ccfeda3afa9/academic-pipeline/SKILL.md) — Orchestrator for the full academic research pipeline: research -> write -> integrity check -> review -> revise -> re-review -> re-revise -> final integrity check -> finalize. Coordinates deep-research, academic-paper, and academic-paper-reviewer into a seamless 10-stage workflow with mandatory, coverage-bounded integrity checks, two-stage peer review, and auditable quality-assurance artifacts. Triggers on: academic pipeline, research to paper, full paper workflow, paper pipeline, end-to-end paper, research-to-publication, complete paper workflow, 연구부터 논문까지, 연구 주제 설정부터 논문 완성까지, 논문 전체 워크플로, flujo de trabajo académico, investigación a artículo, flujo completo de artículo, pipeline de investigación completa, publicación de investigación, flujo de trabajo completo del artículo.
-- [`deep-research`](https://raw.githubusercontent.com/imbad0202/academic-research-skills/c67a7be53f23d9dbba4030bbcd6f5ccfeda3afa9/deep-research/SKILL.md) — Universal deep research agent team. 13-agent pipeline for rigorous academic research on any topic. 8 modes: full research, quick brief, paper review, lit-review, fact-check, three-way literature scan, Socratic guided research dialogue, and systematic review with optional meta-analysis. Covers research question formulation, Socratic mentoring, methodology design, systematic literature search, source verification, cross-source synthesis, risk of bias assessment, meta-analysis, APA 7.0 report compilation, editorial review, devil's advocate challenges, ethics review, and post-research literature monitoring. Triggers on: research, deep research, literature review, systematic review, meta-analysis, PRISMA, evidence synthesis, fact-check, WHY HOW WHAT papers, 3W literature scan, guide my research, help me think through, 研究, 深度研究, 文獻回顧, 文獻探討, 系統性回顧, 後設分析, 事實查核, 三段式文獻掃描, 引導我的研究, 幫我釐清, 幫我想想, 我不確定要研究什麼, 研究方向, 研究主題, 심층 연구, 문헌 조사, 체계적 문헌고찰, 메타분석, 사실 확인, 연구 방향을 잡아줘, 연구 주제 정하는 것을 도와줘, revisión de literatura, metaanálisis
-- [`sr-screener`](https://raw.githubusercontent.com/imbad0202/academic-research-skills/c67a7be53f23d9dbba4030bbcd6f5ccfeda3afa9/sr-screener/SKILL.md) — Protocol-driven study screening for systematic, scoping and rapid reviews. Turns a proposal or PROSPERO protocol into confirmed eligibility rules, then screens titles/abstracts and full texts with two blinded AI reviewers and a third-reviewer adjudicator: ordered exclusion codes, no silent defaults, resumable batch runs, QC (seed studies, near-miss rechecks, kappa and PABAK), PRISMA 2020 counts, EndNote/Zotero RIS groups, an Excel log, a methods draft and a literature_corpus handoff to academic-paper. Reads RIS, PubMed .nbib, Web of Science and CSV exports; removes duplicates. 8 modes: protocol, quick, pilot, ta-screen, ft-screen, adjudicate, audit, report. Use it to screen records against eligibility criteria, pilot screening, resolve screening conflicts, audit exclusions or report the selection process. Triggers on: screen these papers, title/abstract screening, full-text screening, screening conflicts, inclusion criteria, PRISMA flow, غربالگری مقالات, اسکرینینگ عنوان و چکیده, معیارهای ورود و خروج.
+* [`academic-paper`](https://raw.githubusercontent.com/imbad0202/academic-research-skills/c67a7be53f23d9dbba4030bbcd6f5ccfeda3afa9/academic-paper/SKILL.md) — 12-agent academic paper writing pipeline. 11 modes (full/plan/outline/revision/revision-coach/abstract/lit-review/format-convert/citation-check/disclosure/rebuttal-audit). 6 paper types, 5 citation formats, bilingual abstracts, LaTeX/DOCX-via-Pandoc/PDF output. Style Calibration + Writing Quality Check + Anti-Patterns with IRON RULE markers. Triggers: write paper, academic paper, guide my paper, parse reviews, I got reviewer comments, revision roadmap, should we push back, conference rebuttal, grant panel response, audit my rebuttal, check my response draft, AI disclosure, check citations, citation check, check my references, verify references, look over the refs, 寫論文, 學術論文, 引導我寫論文, 審查意見, 我收到審查意見, 修訂路線圖, 評估回覆, 檢查引用, 引用檢查, 檢查參考文獻, 核對文獻, 논문 작성, 초록 작성, 논문 수정, 논문 계획을 도와줘, 심사 의견을 받았어, 심사 의견 반영, 답변서 점검, AI 사용 고지, 인용 확인, 인용 형식 검사, enmendar mi artículo, redactar artículo, guía mi artículo, analizar reseñas, auditar mi respuesta, verificar borrador de respuesta, verificar citas, divulgación de IA.
+* [`academic-paper-reviewer`](https://raw.githubusercontent.com/imbad0202/academic-research-skills/c67a7be53f23d9dbba4030bbcd6f5ccfeda3afa9/academic-paper-reviewer/SKILL.md) — Multi-perspective academic paper review with dynamic reviewer personas. Runs a 5-seat, role-separated review panel (Journal-Fit Reviewer + 3 peer-review roles + Devil's Advocate) with field-specific expertise; role separation is not a claim of independent error processes. Supports full review, re-review (verification), quick assessment, methodology focus, Socratic guided, and calibration modes. Triggers on: review paper, peer review, manuscript review, referee report, review my paper, critique paper, simulate review, editorial review, calibrate reviewer, reviewer calibration, measure reviewer accuracy, 審查論文, 論文審查, 模擬審查, 同儕審查, 幫我審這篇, 以審查人角度評估, 審查者校準, 논문 심사, 동료 심사, 모의 심사, 심사자 관점에서 평가, 심사자 보정, revisar artículo, revisión entre pares, revisión de manuscrito, informe de árbitro, revisa mi artículo, criticar artículo, simular revisión, revisión editorial, calibrar revisor.
+* [`academic-pipeline`](https://raw.githubusercontent.com/imbad0202/academic-research-skills/c67a7be53f23d9dbba4030bbcd6f5ccfeda3afa9/academic-pipeline/SKILL.md) — Orchestrator for the full academic research pipeline: research -> write -> integrity check -> review -> revise -> re-review -> re-revise -> final integrity check -> finalize. Coordinates deep-research, academic-paper, and academic-paper-reviewer into a seamless 10-stage workflow with mandatory, coverage-bounded integrity checks, two-stage peer review, and auditable quality-assurance artifacts. Triggers on: academic pipeline, research to paper, full paper workflow, paper pipeline, end-to-end paper, research-to-publication, complete paper workflow, 연구부터 논문까지, 연구 주제 설정부터 논문 완성까지, 논문 전체 워크플로, flujo de trabajo académico, investigación a artículo, flujo completo de artículo, pipeline de investigación completa, publicación de investigación, flujo de trabajo completo del artículo.
+* [`deep-research`](https://raw.githubusercontent.com/imbad0202/academic-research-skills/c67a7be53f23d9dbba4030bbcd6f5ccfeda3afa9/deep-research/SKILL.md) — Universal deep research agent team. 13-agent pipeline for rigorous academic research on any topic. 8 modes: full research, quick brief, paper review, lit-review, fact-check, three-way literature scan, Socratic guided research dialogue, and systematic review with optional meta-analysis. Covers research question formulation, Socratic mentoring, methodology design, systematic literature search, source verification, cross-source synthesis, risk of bias assessment, meta-analysis, APA 7.0 report compilation, editorial review, devil's advocate challenges, ethics review, and post-research literature monitoring. Triggers on: research, deep research, literature review, systematic review, meta-analysis, PRISMA, evidence synthesis, fact-check, WHY HOW WHAT papers, 3W literature scan, guide my research, help me think through, 研究, 深度研究, 文獻回顧, 文獻探討, 系統性回顧, 後設分析, 事實查核, 三段式文獻掃描, 引導我的研究, 幫我釐清, 幫我想想, 我不確定要研究什麼, 研究方向, 研究主題, 심층 연구, 문헌 조사, 체계적 문헌고찰, 메타분석, 사실 확인, 연구 방향을 잡아줘, 연구 주제 정하는 것을 도와줘, revisión de literatura, metaanálisis
+* [`sr-screener`](https://raw.githubusercontent.com/imbad0202/academic-research-skills/c67a7be53f23d9dbba4030bbcd6f5ccfeda3afa9/sr-screener/SKILL.md) — Protocol-driven study screening for systematic, scoping and rapid reviews. Turns a proposal or PROSPERO protocol into confirmed eligibility rules, then screens titles/abstracts and full texts with two blinded AI reviewers and a third-reviewer adjudicator: ordered exclusion codes, no silent defaults, resumable batch runs, QC (seed studies, near-miss rechecks, kappa and PABAK), PRISMA 2020 counts, EndNote/Zotero RIS groups, an Excel log, a methods draft and a literature\_corpus handoff to academic-paper. Reads RIS, PubMed .nbib, Web of Science and CSV exports; removes duplicates. 8 modes: protocol, quick, pilot, ta-screen, ft-screen, adjudicate, audit, report. Use it to screen records against eligibility criteria, pilot screening, resolve screening conflicts, audit exclusions or report the selection process. Triggers on: screen these papers, title/abstract screening, full-text screening, screening conflicts, inclusion criteria, PRISMA flow, غربالگری مقالات, اسکرینینگ عنوان و چکیده, معیارهای ورود و خروج.
 
 ### inkeep/open-knowledge-skills (1)
 
-- [`knowledge-base`](https://raw.githubusercontent.com/inkeep/open-knowledge-skills/main/skills/starter-packs/knowledge-base/knowledge-base/SKILL.md)
+* [`knowledge-base`](https://raw.githubusercontent.com/inkeep/open-knowledge-skills/main/skills/starter-packs/knowledge-base/knowledge-base/SKILL.md)
 
 ### jakubkrehel/make-interfaces-feel-better (1)
 
-- [`make-interfaces-feel-better`](https://raw.githubusercontent.com/jakubkrehel/make-interfaces-feel-better/main/skills/make-interfaces-feel-better/SKILL.md)
+* [`make-interfaces-feel-better`](https://raw.githubusercontent.com/jakubkrehel/make-interfaces-feel-better/main/skills/make-interfaces-feel-better/SKILL.md)
 
 ### jasonkneen/openclicky (1)
 
-- [`spreadsheet`](https://raw.githubusercontent.com/jasonkneen/openclicky/main/AppResources/OpenClicky/OpenClickyBundledSkills/spreadsheet/SKILL.md)
+* [`spreadsheet`](https://raw.githubusercontent.com/jasonkneen/openclicky/main/AppResources/OpenClicky/OpenClickyBundledSkills/spreadsheet/SKILL.md)
 
 ### jwynia/agent-skills (1)
 
-- [`dependency-scan`](https://raw.githubusercontent.com/jwynia/agent-skills/main/skills/tech/security/dependency-scan/SKILL.md)
+* [`dependency-scan`](https://raw.githubusercontent.com/jwynia/agent-skills/main/skills/tech/security/dependency-scan/SKILL.md)
 
 ### ktaletsk/learn-codebase (1)
 
-- [`main`](https://raw.githubusercontent.com/ktaletsk/learn-codebase/main/SKILL.md)
+* [`main`](https://raw.githubusercontent.com/ktaletsk/learn-codebase/main/SKILL.md)
 
 ### lackeyjb/playwright-skill (1)
 
-- [`playwright-skill`](https://raw.githubusercontent.com/lackeyjb/playwright-skill/main/skills/playwright-skill/SKILL.md)
+* [`playwright-skill`](https://raw.githubusercontent.com/lackeyjb/playwright-skill/main/skills/playwright-skill/SKILL.md)
 
 ### langchain-ai/design-agent (1)
 
-- [`deep-agents-memory`](https://raw.githubusercontent.com/langchain-ai/design-agent/main/.agents/skills/deep-agents-memory/SKILL.md)
+* [`deep-agents-memory`](https://raw.githubusercontent.com/langchain-ai/design-agent/main/.agents/skills/deep-agents-memory/SKILL.md)
 
 ### larksuite/cli (1)
 
-- [`lark-markdown`](https://raw.githubusercontent.com/larksuite/cli/main/skills/lark-markdown/SKILL.md) — 飞书 Markdown：查看、创建、上传、编辑和比较飞书中的原生 Markdown 文件。当用户要操作飞书 Markdown 文件，或比较其远端版本及本地草稿时使用。纯本地 Markdown 文件操作不触发本 skill。不负责将 Markdown 导入为飞书在线文档，也不负责文件搜索、权限、评论、移动、删除等云空间管理操作。
+* [`lark-markdown`](https://raw.githubusercontent.com/larksuite/cli/main/skills/lark-markdown/SKILL.md) — 飞书 Markdown：查看、创建、上传、编辑和比较飞书中的原生 Markdown 文件。当用户要操作飞书 Markdown 文件，或比较其远端版本及本地草稿时使用。纯本地 Markdown 文件操作不触发本 skill。不负责将 Markdown 导入为飞书在线文档，也不负责文件搜索、权限、评论、移动、删除等云空间管理操作。
 
 ### letta-ai/skills (1)
 
-- [`doc`](https://raw.githubusercontent.com/letta-ai/skills/main/tools/doc/SKILL.md)
+* [`doc`](https://raw.githubusercontent.com/letta-ai/skills/main/tools/doc/SKILL.md)
 
 ### lioensky/VCPToolBox (1)
 
-- [`minimax-docx`](https://raw.githubusercontent.com/lioensky/VCPToolBox/main/Plugin/SkillBridge/SKILL/minimax-docx/SKILL.md)
+* [`minimax-docx`](https://raw.githubusercontent.com/lioensky/VCPToolBox/main/Plugin/SkillBridge/SKILL/minimax-docx/SKILL.md)
 
 ### mattpocock/skills (17)
 
-- [`code-review`](https://raw.githubusercontent.com/mattpocock/skills/main/skills/engineering/code-review/SKILL.md)
-- [`codebase-design`](https://raw.githubusercontent.com/mattpocock/skills/main/skills/engineering/codebase-design/SKILL.md)
-- [`diagnosing-bugs`](https://raw.githubusercontent.com/mattpocock/skills/main/skills/engineering/diagnosing-bugs/SKILL.md)
-- [`domain-modeling`](https://raw.githubusercontent.com/mattpocock/skills/main/skills/engineering/domain-modeling/SKILL.md)
-- [`grill-me`](https://raw.githubusercontent.com/mattpocock/skills/main/skills/productivity/grill-me/SKILL.md)
-- [`grill-with-docs`](https://raw.githubusercontent.com/mattpocock/skills/main/skills/engineering/grill-with-docs/SKILL.md)
-- [`handoff`](https://raw.githubusercontent.com/mattpocock/skills/main/skills/productivity/handoff/SKILL.md)
-- [`research`](https://raw.githubusercontent.com/mattpocock/skills/main/skills/engineering/research/SKILL.md)
-- [`retro`](https://raw.githubusercontent.com/mattpocock/skills/main/skills/engineering/retro/SKILL.md)
-- [`setup-matt-pocock-skills`](https://raw.githubusercontent.com/mattpocock/skills/main/skills/engineering/setup-matt-pocock-skills/SKILL.md)
-- [`tdd`](https://raw.githubusercontent.com/mattpocock/skills/main/skills/engineering/tdd/SKILL.md)
-- [`teach`](https://raw.githubusercontent.com/mattpocock/skills/main/skills/productivity/teach/SKILL.md)
-- [`to-spec`](https://raw.githubusercontent.com/mattpocock/skills/main/skills/engineering/to-spec/SKILL.md)
-- [`to-tickets`](https://raw.githubusercontent.com/mattpocock/skills/main/skills/engineering/to-tickets/SKILL.md)
-- [`wayfinder`](https://raw.githubusercontent.com/mattpocock/skills/main/skills/engineering/wayfinder/SKILL.md)
-- [`writing-for-agents`](https://raw.githubusercontent.com/mattpocock/skills/main/skills/productivity/writing-for-agents/SKILL.md)
-- [`writing-great-skills`](https://raw.githubusercontent.com/mattpocock/skills/bc4cf903ff4855ce23199a8dd3bf98b3dbd7ad71/skills/productivity/writing-great-skills/SKILL.md) — Reference for writing and editing skills well — the vocabulary and principles that make a skill predictable.
+* [`code-review`](https://raw.githubusercontent.com/mattpocock/skills/main/skills/engineering/code-review/SKILL.md)
+* [`codebase-design`](https://raw.githubusercontent.com/mattpocock/skills/main/skills/engineering/codebase-design/SKILL.md)
+* [`diagnosing-bugs`](https://raw.githubusercontent.com/mattpocock/skills/main/skills/engineering/diagnosing-bugs/SKILL.md)
+* [`domain-modeling`](https://raw.githubusercontent.com/mattpocock/skills/main/skills/engineering/domain-modeling/SKILL.md)
+* [`grill-me`](https://raw.githubusercontent.com/mattpocock/skills/main/skills/productivity/grill-me/SKILL.md)
+* [`grill-with-docs`](https://raw.githubusercontent.com/mattpocock/skills/main/skills/engineering/grill-with-docs/SKILL.md)
+* [`handoff`](https://raw.githubusercontent.com/mattpocock/skills/main/skills/productivity/handoff/SKILL.md)
+* [`research`](https://raw.githubusercontent.com/mattpocock/skills/main/skills/engineering/research/SKILL.md)
+* [`retro`](https://raw.githubusercontent.com/mattpocock/skills/main/skills/engineering/retro/SKILL.md)
+* [`setup-matt-pocock-skills`](https://raw.githubusercontent.com/mattpocock/skills/main/skills/engineering/setup-matt-pocock-skills/SKILL.md)
+* [`tdd`](https://raw.githubusercontent.com/mattpocock/skills/main/skills/engineering/tdd/SKILL.md)
+* [`teach`](https://raw.githubusercontent.com/mattpocock/skills/main/skills/productivity/teach/SKILL.md)
+* [`to-spec`](https://raw.githubusercontent.com/mattpocock/skills/main/skills/engineering/to-spec/SKILL.md)
+* [`to-tickets`](https://raw.githubusercontent.com/mattpocock/skills/main/skills/engineering/to-tickets/SKILL.md)
+* [`wayfinder`](https://raw.githubusercontent.com/mattpocock/skills/main/skills/engineering/wayfinder/SKILL.md)
+* [`writing-for-agents`](https://raw.githubusercontent.com/mattpocock/skills/main/skills/productivity/writing-for-agents/SKILL.md)
+* [`writing-great-skills`](https://raw.githubusercontent.com/mattpocock/skills/bc4cf903ff4855ce23199a8dd3bf98b3dbd7ad71/skills/productivity/writing-great-skills/SKILL.md) — Reference for writing and editing skills well — the vocabulary and principles that make a skill predictable.
 
 ### morluto/rea (5)
 
-- [`rea-analysis-optimization`](https://raw.githubusercontent.com/morluto/rea/main/.agents/skills/rea-analysis-optimization/SKILL.md)
-- [`rea-changelog-update`](https://raw.githubusercontent.com/morluto/rea/main/.agents/skills/rea-changelog-update/SKILL.md)
-- [`rea-ci-tests-audit`](https://raw.githubusercontent.com/morluto/rea/main/.agents/skills/rea-ci-tests-audit/SKILL.md)
-- [`rea-tool-design`](https://raw.githubusercontent.com/morluto/rea/main/.agents/skills/rea-tool-design/SKILL.md)
-- [`reverse-engineer-anything`](https://raw.githubusercontent.com/morluto/rea/main/.agents/skills/reverse-engineer-anything/SKILL.md)
+* [`rea-analysis-optimization`](https://raw.githubusercontent.com/morluto/rea/main/.agents/skills/rea-analysis-optimization/SKILL.md)
+* [`rea-changelog-update`](https://raw.githubusercontent.com/morluto/rea/main/.agents/skills/rea-changelog-update/SKILL.md)
+* [`rea-ci-tests-audit`](https://raw.githubusercontent.com/morluto/rea/main/.agents/skills/rea-ci-tests-audit/SKILL.md)
+* [`rea-tool-design`](https://raw.githubusercontent.com/morluto/rea/main/.agents/skills/rea-tool-design/SKILL.md)
+* [`reverse-engineer-anything`](https://raw.githubusercontent.com/morluto/rea/main/.agents/skills/reverse-engineer-anything/SKILL.md)
 
 ### multica-ai/andrej-karpathy-skills (1)
 
-- [`karpathy-guidelines`](https://raw.githubusercontent.com/multica-ai/andrej-karpathy-skills/main/skills/karpathy-guidelines/SKILL.md)
+* [`karpathy-guidelines`](https://raw.githubusercontent.com/multica-ai/andrej-karpathy-skills/main/skills/karpathy-guidelines/SKILL.md)
 
 ### nextlevelbuilder/ui-ux-pro-max-skill (6)
 
-- [`banner-design`](https://raw.githubusercontent.com/nextlevelbuilder/ui-ux-pro-max-skill/main/.claude/skills/banner-design/SKILL.md)
-- [`brand`](https://raw.githubusercontent.com/nextlevelbuilder/ui-ux-pro-max-skill/main/.claude/skills/brand/SKILL.md) — Brand voice, visual identity, messaging frameworks, asset management, brand consistency. Activate for branded content, tone of voice, marketing assets, brand compliance, style guides.
-- [`design`](https://raw.githubusercontent.com/nextlevelbuilder/ui-ux-pro-max-skill/main/.claude/skills/design/SKILL.md) — Comprehensive design skill: brand identity, design tokens, UI styling, logo generation (55 styles, Gemini, Atlas Cloud, or MuAPI AI), corporate identity program (50 deliverables, CIP mockups), HTML presentations (Chart.js), banner design (22 styles, social/ads/web/print), icon design (15 styles, SVG, Gemini 3.1 Pro), social photos (HTML→screenshot, multi-platform). Actions: design logo, create CIP, generate mockups, build slides, design banner, generate icon, create social photos, social media images, brand identity, design system. Platforms: Facebook, Twitter, LinkedIn, YouTube, Instagram, Pinterest, TikTok, Threads, Google Ads.
-- [`design-system`](https://raw.githubusercontent.com/nextlevelbuilder/ui-ux-pro-max-skill/main/.claude/skills/design-system/SKILL.md) — Token architecture, component specifications, and slide generation. Three-layer tokens (primitive→semantic→component), CSS variables, spacing/typography scales, component specs, strategic slide creation. Use for design tokens, systematic design, brand-compliant presentations.
-- [`slides`](https://raw.githubusercontent.com/nextlevelbuilder/ui-ux-pro-max-skill/main/.claude/skills/slides/SKILL.md) — Create strategic HTML presentations with Chart.js, design tokens, responsive layouts, copywriting formulas, and contextual slide strategies.
-- [`ui-styling`](https://raw.githubusercontent.com/nextlevelbuilder/ui-ux-pro-max-skill/main/cli/assets/skills/ui-styling/SKILL.md)
+* [`banner-design`](https://raw.githubusercontent.com/nextlevelbuilder/ui-ux-pro-max-skill/main/.claude/skills/banner-design/SKILL.md)
+* [`brand`](https://raw.githubusercontent.com/nextlevelbuilder/ui-ux-pro-max-skill/main/.claude/skills/brand/SKILL.md) — Brand voice, visual identity, messaging frameworks, asset management, brand consistency. Activate for branded content, tone of voice, marketing assets, brand compliance, style guides.
+* [`design`](https://raw.githubusercontent.com/nextlevelbuilder/ui-ux-pro-max-skill/main/.claude/skills/design/SKILL.md) — Comprehensive design skill: brand identity, design tokens, UI styling, logo generation (55 styles, Gemini, Atlas Cloud, or MuAPI AI), corporate identity program (50 deliverables, CIP mockups), HTML presentations (Chart.js), banner design (22 styles, social/ads/web/print), icon design (15 styles, SVG, Gemini 3.1 Pro), social photos (HTML→screenshot, multi-platform). Actions: design logo, create CIP, generate mockups, build slides, design banner, generate icon, create social photos, social media images, brand identity, design system. Platforms: Facebook, Twitter, LinkedIn, YouTube, Instagram, Pinterest, TikTok, Threads, Google Ads.
+* [`design-system`](https://raw.githubusercontent.com/nextlevelbuilder/ui-ux-pro-max-skill/main/.claude/skills/design-system/SKILL.md) — Token architecture, component specifications, and slide generation. Three-layer tokens (primitive→semantic→component), CSS variables, spacing/typography scales, component specs, strategic slide creation. Use for design tokens, systematic design, brand-compliant presentations.
+* [`slides`](https://raw.githubusercontent.com/nextlevelbuilder/ui-ux-pro-max-skill/main/.claude/skills/slides/SKILL.md) — Create strategic HTML presentations with Chart.js, design tokens, responsive layouts, copywriting formulas, and contextual slide strategies.
+* [`ui-styling`](https://raw.githubusercontent.com/nextlevelbuilder/ui-ux-pro-max-skill/main/cli/assets/skills/ui-styling/SKILL.md)
 
 ### ngduy-dev/odoo-coding-agent-playbook (1)
 
-- [`slide`](https://raw.githubusercontent.com/ngduy-dev/odoo-coding-agent-playbook/main/.agents/skills/slide/SKILL.md)
+* [`slide`](https://raw.githubusercontent.com/ngduy-dev/odoo-coding-agent-playbook/main/.agents/skills/slide/SKILL.md)
 
 ### obra/superpowers (15)
 
-- [`brainstorming`](https://raw.githubusercontent.com/obra/superpowers/2ce8aa15d05bd57213e6f746f953aafb7ded7a8b/skills/brainstorming/SKILL.md) — Use this before any creative work - creating features, building components, adding functionality, or modifying behavior. Explores user intent, requirements and design before implementation.
-- [`diagnosing-superpowers`](https://raw.githubusercontent.com/obra/superpowers/main/skills/diagnosing-superpowers/SKILL.md)
-- [`dispatching-parallel-agents`](https://raw.githubusercontent.com/obra/superpowers/main/skills/dispatching-parallel-agents/SKILL.md)
-- [`executing-plans`](https://raw.githubusercontent.com/obra/superpowers/main/skills/executing-plans/SKILL.md)
-- [`finishing-a-development-branch`](https://raw.githubusercontent.com/obra/superpowers/main/skills/finishing-a-development-branch/SKILL.md)
-- [`receiving-code-review`](https://raw.githubusercontent.com/obra/superpowers/main/skills/receiving-code-review/SKILL.md)
-- [`requesting-code-review`](https://raw.githubusercontent.com/obra/superpowers/main/skills/requesting-code-review/SKILL.md)
-- [`subagent-driven-development`](https://raw.githubusercontent.com/obra/superpowers/main/skills/subagent-driven-development/SKILL.md)
-- [`systematic-debugging`](https://raw.githubusercontent.com/obra/superpowers/main/skills/systematic-debugging/SKILL.md)
-- [`test-driven-development`](https://raw.githubusercontent.com/obra/superpowers/main/skills/test-driven-development/SKILL.md)
-- [`using-git-worktrees`](https://raw.githubusercontent.com/obra/superpowers/main/skills/using-git-worktrees/SKILL.md)
-- [`using-superpowers`](https://raw.githubusercontent.com/obra/superpowers/2ce8aa15d05bd57213e6f746f953aafb7ded7a8b/skills/using-superpowers/SKILL.md) — Use when starting any conversation - establishes how to find and use skills, requiring Skill tool invocation before ANY response including clarifying questions
-- [`verification-before-completion`](https://raw.githubusercontent.com/obra/superpowers/main/skills/verification-before-completion/SKILL.md)
-- [`writing-plans`](https://raw.githubusercontent.com/obra/superpowers/main/skills/writing-plans/SKILL.md)
-- [`writing-skills`](https://raw.githubusercontent.com/obra/superpowers/main/skills/writing-skills/SKILL.md)
+* [`brainstorming`](https://raw.githubusercontent.com/obra/superpowers/2ce8aa15d05bd57213e6f746f953aafb7ded7a8b/skills/brainstorming/SKILL.md) — Use this before any creative work - creating features, building components, adding functionality, or modifying behavior. Explores user intent, requirements and design before implementation.
+* [`diagnosing-superpowers`](https://raw.githubusercontent.com/obra/superpowers/main/skills/diagnosing-superpowers/SKILL.md)
+* [`dispatching-parallel-agents`](https://raw.githubusercontent.com/obra/superpowers/main/skills/dispatching-parallel-agents/SKILL.md)
+* [`executing-plans`](https://raw.githubusercontent.com/obra/superpowers/main/skills/executing-plans/SKILL.md)
+* [`finishing-a-development-branch`](https://raw.githubusercontent.com/obra/superpowers/main/skills/finishing-a-development-branch/SKILL.md)
+* [`receiving-code-review`](https://raw.githubusercontent.com/obra/superpowers/main/skills/receiving-code-review/SKILL.md)
+* [`requesting-code-review`](https://raw.githubusercontent.com/obra/superpowers/main/skills/requesting-code-review/SKILL.md)
+* [`subagent-driven-development`](https://raw.githubusercontent.com/obra/superpowers/main/skills/subagent-driven-development/SKILL.md)
+* [`systematic-debugging`](https://raw.githubusercontent.com/obra/superpowers/main/skills/systematic-debugging/SKILL.md)
+* [`test-driven-development`](https://raw.githubusercontent.com/obra/superpowers/main/skills/test-driven-development/SKILL.md)
+* [`using-git-worktrees`](https://raw.githubusercontent.com/obra/superpowers/main/skills/using-git-worktrees/SKILL.md)
+* [`using-superpowers`](https://raw.githubusercontent.com/obra/superpowers/2ce8aa15d05bd57213e6f746f953aafb7ded7a8b/skills/using-superpowers/SKILL.md) — Use when starting any conversation - establishes how to find and use skills, requiring Skill tool invocation before ANY response including clarifying questions
+* [`verification-before-completion`](https://raw.githubusercontent.com/obra/superpowers/main/skills/verification-before-completion/SKILL.md)
+* [`writing-plans`](https://raw.githubusercontent.com/obra/superpowers/main/skills/writing-plans/SKILL.md)
+* [`writing-skills`](https://raw.githubusercontent.com/obra/superpowers/main/skills/writing-skills/SKILL.md)
 
 ### odysseus-dev/odysseus (13)
 
-- [`action-evidence-synthesis`](https://raw.githubusercontent.com/odysseus-dev/odysseus/main/resources/skills/communication/action-evidence-synthesis/SKILL.md) — Turn messages, meeting notes, and documents into sourced decisions, actions, dependencies, and risks
-- [`artifact-completion`](https://raw.githubusercontent.com/odysseus-dev/odysseus/main/resources/skills/agent/artifact-completion/SKILL.md) — Create requested artifacts early, iterate from concrete output, and verify final deliverables
-- [`developer-docs`](https://raw.githubusercontent.com/odysseus-dev/odysseus/main/resources/skills/dev/developer-docs/SKILL.md) — Find, read, and apply authoritative developer documentation during implementation
-- [`multimodal-evidence`](https://raw.githubusercontent.com/odysseus-dev/odysseus/main/resources/skills/media/multimodal-evidence/SKILL.md) — Extract and verify evidence from images, documents, and video without redundant inspection
-- [`odysseus`](https://raw.githubusercontent.com/odysseus-dev/odysseus/main/integrations/claude/skills/odysseus/SKILL.md) — Use when the user asks Claude Code to read or write Odysseus data (todos, email, calendar, memory, documents) or to launch/monitor/stop a Cookbook model-serve task through the scoped Claude Agent API. Requires ODYSSEUS_URL and ODYSSEUS_API_TOKEN.
-- [`reviewable-external-draft`](https://raw.githubusercontent.com/odysseus-dev/odysseus/main/resources/skills/communication/reviewable-external-draft/SKILL.md) — Reconcile source evidence and prepare an accurate external-facing draft without bypassing review
-- [`scheduling-coordination`](https://raw.githubusercontent.com/odysseus-dev/odysseus/main/resources/skills/communication/scheduling-coordination/SKILL.md) — Coordinate availability, confirmations, calendar changes, and participant notifications with read-back verification
-- [`support-triage-and-routing`](https://raw.githubusercontent.com/odysseus-dev/odysseus/main/resources/skills/communication/support-triage-and-routing/SKILL.md) — Prioritize support requests, identify owners, route internally, and prepare safe customer drafts
-- [`terminal-recovery`](https://raw.githubusercontent.com/odysseus-dev/odysseus/main/resources/skills/agent/terminal-recovery/SKILL.md) — Recover from failed terminal commands using evidence-driven diagnosis and bounded retries
-- [`test-driven-development`](https://raw.githubusercontent.com/odysseus-dev/odysseus/main/resources/skills/general/test-driven-development/SKILL.md) — Build or fix software with a focused red-green-refactor loop
-- [`tool-discovery`](https://raw.githubusercontent.com/odysseus-dev/odysseus/main/resources/skills/agent/tool-discovery/SKILL.md) — Discover the smallest capable tool set and confirm argument schemas before acting
-- [`verified-state-change`](https://raw.githubusercontent.com/odysseus-dev/odysseus/main/resources/skills/agent/verified-state-change/SKILL.md) — Make scoped state changes with target confirmation, minimal mutation, and read-back verification
-- [`web-research-fallback`](https://raw.githubusercontent.com/odysseus-dev/odysseus/main/resources/skills/research/web-research-fallback/SKILL.md) — Research current web information with source-first search and controlled browser fallback
+* [`action-evidence-synthesis`](https://raw.githubusercontent.com/odysseus-dev/odysseus/main/resources/skills/communication/action-evidence-synthesis/SKILL.md) — Turn messages, meeting notes, and documents into sourced decisions, actions, dependencies, and risks
+* [`artifact-completion`](https://raw.githubusercontent.com/odysseus-dev/odysseus/main/resources/skills/agent/artifact-completion/SKILL.md) — Create requested artifacts early, iterate from concrete output, and verify final deliverables
+* [`developer-docs`](https://raw.githubusercontent.com/odysseus-dev/odysseus/main/resources/skills/dev/developer-docs/SKILL.md) — Find, read, and apply authoritative developer documentation during implementation
+* [`multimodal-evidence`](https://raw.githubusercontent.com/odysseus-dev/odysseus/main/resources/skills/media/multimodal-evidence/SKILL.md) — Extract and verify evidence from images, documents, and video without redundant inspection
+* [`odysseus`](https://raw.githubusercontent.com/odysseus-dev/odysseus/main/integrations/claude/skills/odysseus/SKILL.md) — Use when the user asks Claude Code to read or write Odysseus data (todos, email, calendar, memory, documents) or to launch/monitor/stop a Cookbook model-serve task through the scoped Claude Agent API. Requires ODYSSEUS\_URL and ODYSSEUS\_API\_TOKEN.
+* [`reviewable-external-draft`](https://raw.githubusercontent.com/odysseus-dev/odysseus/main/resources/skills/communication/reviewable-external-draft/SKILL.md) — Reconcile source evidence and prepare an accurate external-facing draft without bypassing review
+* [`scheduling-coordination`](https://raw.githubusercontent.com/odysseus-dev/odysseus/main/resources/skills/communication/scheduling-coordination/SKILL.md) — Coordinate availability, confirmations, calendar changes, and participant notifications with read-back verification
+* [`support-triage-and-routing`](https://raw.githubusercontent.com/odysseus-dev/odysseus/main/resources/skills/communication/support-triage-and-routing/SKILL.md) — Prioritize support requests, identify owners, route internally, and prepare safe customer drafts
+* [`terminal-recovery`](https://raw.githubusercontent.com/odysseus-dev/odysseus/main/resources/skills/agent/terminal-recovery/SKILL.md) — Recover from failed terminal commands using evidence-driven diagnosis and bounded retries
+* [`test-driven-development`](https://raw.githubusercontent.com/odysseus-dev/odysseus/main/resources/skills/general/test-driven-development/SKILL.md) — Build or fix software with a focused red-green-refactor loop
+* [`tool-discovery`](https://raw.githubusercontent.com/odysseus-dev/odysseus/main/resources/skills/agent/tool-discovery/SKILL.md) — Discover the smallest capable tool set and confirm argument schemas before acting
+* [`verified-state-change`](https://raw.githubusercontent.com/odysseus-dev/odysseus/main/resources/skills/agent/verified-state-change/SKILL.md) — Make scoped state changes with target confirmation, minimal mutation, and read-back verification
+* [`web-research-fallback`](https://raw.githubusercontent.com/odysseus-dev/odysseus/main/resources/skills/research/web-research-fallback/SKILL.md) — Research current web information with source-first search and controlled browser fallback
 
 ### pbakaus/impeccable (1)
 
-- [`impeccable`](https://raw.githubusercontent.com/pbakaus/impeccable/main/.agents/skills/impeccable/SKILL.md)
+* [`impeccable`](https://raw.githubusercontent.com/pbakaus/impeccable/main/.agents/skills/impeccable/SKILL.md)
 
 ### peteromallet/desloppify (1)
 
-- [`global`](https://raw.githubusercontent.com/peteromallet/desloppify/main/desloppify/data/global/SKILL.md)
+* [`global`](https://raw.githubusercontent.com/peteromallet/desloppify/main/desloppify/data/global/SKILL.md)
 
 ### robbin/android-adb-control (1)
 
-- [`main`](https://raw.githubusercontent.com/robbin/android-adb-control/main/SKILL.md)
+* [`main`](https://raw.githubusercontent.com/robbin/android-adb-control/main/SKILL.md)
 
 ### shadcn/improve (1)
 
-- [`improve`](https://raw.githubusercontent.com/shadcn/improve/main/skills/improve/SKILL.md) — Survey any codebase as a senior advisor and produce prioritized, self-contained implementation plans for OTHER models/agents to execute. Strictly read-only on source code — never implements, fixes, or refactors anything itself. Use when asked to audit a codebase, find improvement opportunities (bugs, security, performance, test coverage, tech debt, migrations, DX), suggest features or where to take the project next (roadmap, product direction), or generate handoff plans for another agent to implement.
+* [`improve`](https://raw.githubusercontent.com/shadcn/improve/main/skills/improve/SKILL.md) — Survey any codebase as a senior advisor and produce prioritized, self-contained implementation plans for OTHER models/agents to execute. Strictly read-only on source code — never implements, fixes, or refactors anything itself. Use when asked to audit a codebase, find improvement opportunities (bugs, security, performance, test coverage, tech debt, migrations, DX), suggest features or where to take the project next (roadmap, product direction), or generate handoff plans for another agent to implement.
 
 ### simbajigege/book2skills (3)
 
-- [`common-sense-index-investing-bogle`](https://raw.githubusercontent.com/simbajigege/book2skills/main/skills/common-sense-index-investing-bogle/SKILL.md) — Apply John Bogle index investing rules for low-cost funds, asset allocation, fees, taxes, ETFs, advisers, and buy-hold discipline.
-- [`investing-from-darwin`](https://raw.githubusercontent.com/simbajigege/book2skills/main/skills/investing-from-darwin/SKILL.md) — Apply Pulak Prasad evolutionary investing rules for avoiding big losses, buying resilient quality, rejecting fragile forecasts, and being very lazy.
-- [`stock-picking-by-common-stocks-uncommon-profits`](https://raw.githubusercontent.com/simbajigege/book2skills/main/skills/stock-picking-by-common-stocks-uncommon-profits/SKILL.md) — Apply Philip Fisher's growth stock investment framework from Common Stocks and Uncommon Profits. Use this skill whenever a user wants to evaluate whether a company is a worthy long-term growth investment, assess management quality, gather competitive intelligence via scuttlebutt, decide when to buy an outstanding stock at the right moment, or decide whether to hold or sell a current position. Covers the 15 Points checklist, management depth analysis, scuttlebutt intelligence gathering, entry timing, and hold/sell decision logic. Trigger phrases: "is X a growth stock", "Fisher framework", "15 points", "scuttlebutt", "should I buy X", "should I sell X", "management quality of X", "growth stock analysis".
+* [`common-sense-index-investing-bogle`](https://raw.githubusercontent.com/simbajigege/book2skills/main/skills/common-sense-index-investing-bogle/SKILL.md) — Apply John Bogle index investing rules for low-cost funds, asset allocation, fees, taxes, ETFs, advisers, and buy-hold discipline.
+* [`investing-from-darwin`](https://raw.githubusercontent.com/simbajigege/book2skills/main/skills/investing-from-darwin/SKILL.md) — Apply Pulak Prasad evolutionary investing rules for avoiding big losses, buying resilient quality, rejecting fragile forecasts, and being very lazy.
+* [`stock-picking-by-common-stocks-uncommon-profits`](https://raw.githubusercontent.com/simbajigege/book2skills/main/skills/stock-picking-by-common-stocks-uncommon-profits/SKILL.md) — Apply Philip Fisher's growth stock investment framework from Common Stocks and Uncommon Profits. Use this skill whenever a user wants to evaluate whether a company is a worthy long-term growth investment, assess management quality, gather competitive intelligence via scuttlebutt, decide when to buy an outstanding stock at the right moment, or decide whether to hold or sell a current position. Covers the 15 Points checklist, management depth analysis, scuttlebutt intelligence gathering, entry timing, and hold/sell decision logic. Trigger phrases: "is X a growth stock", "Fisher framework", "15 points", "scuttlebutt", "should I buy X", "should I sell X", "management quality of X", "growth stock analysis".
 
 ### sunkaifei/FlyCms (1)
 
-- [`avoid-ai-design`](https://raw.githubusercontent.com/sunkaifei/FlyCms/master/.agents/skills/avoid-ai-design/SKILL.md)
+* [`avoid-ai-design`](https://raw.githubusercontent.com/sunkaifei/FlyCms/master/.agents/skills/avoid-ai-design/SKILL.md)
 
 ### tjboudreaux/cc-thinking-skills (28)
 
-- [`thinking-bounded-rationality`](https://raw.githubusercontent.com/tjboudreaux/cc-thinking-skills/main/skills/thinking-bounded-rationality/SKILL.md)
-- [`thinking-circle-of-competence`](https://raw.githubusercontent.com/tjboudreaux/cc-thinking-skills/main/skills/thinking-circle-of-competence/SKILL.md)
-- [`thinking-cynefin`](https://raw.githubusercontent.com/tjboudreaux/cc-thinking-skills/main/skills/thinking-cynefin/SKILL.md)
-- [`thinking-effectuation`](https://raw.githubusercontent.com/tjboudreaux/cc-thinking-skills/main/skills/thinking-effectuation/SKILL.md)
-- [`thinking-first-principles`](https://raw.githubusercontent.com/tjboudreaux/cc-thinking-skills/main/skills/thinking-first-principles/SKILL.md)
-- [`thinking-five-whys-plus`](https://raw.githubusercontent.com/tjboudreaux/cc-thinking-skills/main/skills/thinking-five-whys-plus/SKILL.md)
-- [`thinking-jobs-to-be-done`](https://raw.githubusercontent.com/tjboudreaux/cc-thinking-skills/main/skills/thinking-jobs-to-be-done/SKILL.md)
-- [`thinking-kepner-tregoe`](https://raw.githubusercontent.com/tjboudreaux/cc-thinking-skills/main/skills/thinking-kepner-tregoe/SKILL.md)
-- [`thinking-lindy-effect`](https://raw.githubusercontent.com/tjboudreaux/cc-thinking-skills/main/skills/thinking-lindy-effect/SKILL.md)
-- [`thinking-map-territory`](https://raw.githubusercontent.com/tjboudreaux/cc-thinking-skills/main/skills/thinking-map-territory/SKILL.md)
-- [`thinking-margin-of-safety`](https://raw.githubusercontent.com/tjboudreaux/cc-thinking-skills/main/skills/thinking-margin-of-safety/SKILL.md)
-- [`thinking-model-combination`](https://raw.githubusercontent.com/tjboudreaux/cc-thinking-skills/main/skills/thinking-model-combination/SKILL.md)
-- [`thinking-model-router`](https://raw.githubusercontent.com/tjboudreaux/cc-thinking-skills/main/skills/thinking-model-router/SKILL.md)
-- [`thinking-ooda`](https://raw.githubusercontent.com/tjboudreaux/cc-thinking-skills/main/skills/thinking-ooda/SKILL.md)
-- [`thinking-opportunity-cost`](https://raw.githubusercontent.com/tjboudreaux/cc-thinking-skills/main/skills/thinking-opportunity-cost/SKILL.md)
-- [`thinking-pre-mortem`](https://raw.githubusercontent.com/tjboudreaux/cc-thinking-skills/main/skills/thinking-pre-mortem/SKILL.md)
-- [`thinking-probabilistic`](https://raw.githubusercontent.com/tjboudreaux/cc-thinking-skills/main/skills/thinking-probabilistic/SKILL.md)
-- [`thinking-red-team`](https://raw.githubusercontent.com/tjboudreaux/cc-thinking-skills/main/skills/thinking-red-team/SKILL.md)
-- [`thinking-reversibility`](https://raw.githubusercontent.com/tjboudreaux/cc-thinking-skills/main/skills/thinking-reversibility/SKILL.md)
-- [`thinking-scientific-method`](https://raw.githubusercontent.com/tjboudreaux/cc-thinking-skills/main/skills/thinking-scientific-method/SKILL.md)
-- [`thinking-second-order`](https://raw.githubusercontent.com/tjboudreaux/cc-thinking-skills/main/skills/thinking-second-order/SKILL.md)
-- [`thinking-socratic`](https://raw.githubusercontent.com/tjboudreaux/cc-thinking-skills/main/skills/thinking-socratic/SKILL.md)
-- [`thinking-steel-manning`](https://raw.githubusercontent.com/tjboudreaux/cc-thinking-skills/main/skills/thinking-steel-manning/SKILL.md)
-- [`thinking-systems`](https://raw.githubusercontent.com/tjboudreaux/cc-thinking-skills/main/skills/thinking-systems/SKILL.md)
-- [`thinking-theory-of-constraints`](https://raw.githubusercontent.com/tjboudreaux/cc-thinking-skills/main/skills/thinking-theory-of-constraints/SKILL.md)
-- [`thinking-thought-experiment`](https://raw.githubusercontent.com/tjboudreaux/cc-thinking-skills/main/skills/thinking-thought-experiment/SKILL.md)
-- [`thinking-triz`](https://raw.githubusercontent.com/tjboudreaux/cc-thinking-skills/main/skills/thinking-triz/SKILL.md)
-- [`thinking-via-negativa`](https://raw.githubusercontent.com/tjboudreaux/cc-thinking-skills/main/skills/thinking-via-negativa/SKILL.md)
+* [`thinking-bounded-rationality`](https://raw.githubusercontent.com/tjboudreaux/cc-thinking-skills/main/skills/thinking-bounded-rationality/SKILL.md)
+* [`thinking-circle-of-competence`](https://raw.githubusercontent.com/tjboudreaux/cc-thinking-skills/main/skills/thinking-circle-of-competence/SKILL.md)
+* [`thinking-cynefin`](https://raw.githubusercontent.com/tjboudreaux/cc-thinking-skills/main/skills/thinking-cynefin/SKILL.md)
+* [`thinking-effectuation`](https://raw.githubusercontent.com/tjboudreaux/cc-thinking-skills/main/skills/thinking-effectuation/SKILL.md)
+* [`thinking-first-principles`](https://raw.githubusercontent.com/tjboudreaux/cc-thinking-skills/main/skills/thinking-first-principles/SKILL.md)
+* [`thinking-five-whys-plus`](https://raw.githubusercontent.com/tjboudreaux/cc-thinking-skills/main/skills/thinking-five-whys-plus/SKILL.md)
+* [`thinking-jobs-to-be-done`](https://raw.githubusercontent.com/tjboudreaux/cc-thinking-skills/main/skills/thinking-jobs-to-be-done/SKILL.md)
+* [`thinking-kepner-tregoe`](https://raw.githubusercontent.com/tjboudreaux/cc-thinking-skills/main/skills/thinking-kepner-tregoe/SKILL.md)
+* [`thinking-lindy-effect`](https://raw.githubusercontent.com/tjboudreaux/cc-thinking-skills/main/skills/thinking-lindy-effect/SKILL.md)
+* [`thinking-map-territory`](https://raw.githubusercontent.com/tjboudreaux/cc-thinking-skills/main/skills/thinking-map-territory/SKILL.md)
+* [`thinking-margin-of-safety`](https://raw.githubusercontent.com/tjboudreaux/cc-thinking-skills/main/skills/thinking-margin-of-safety/SKILL.md)
+* [`thinking-model-combination`](https://raw.githubusercontent.com/tjboudreaux/cc-thinking-skills/main/skills/thinking-model-combination/SKILL.md)
+* [`thinking-model-router`](https://raw.githubusercontent.com/tjboudreaux/cc-thinking-skills/main/skills/thinking-model-router/SKILL.md)
+* [`thinking-ooda`](https://raw.githubusercontent.com/tjboudreaux/cc-thinking-skills/main/skills/thinking-ooda/SKILL.md)
+* [`thinking-opportunity-cost`](https://raw.githubusercontent.com/tjboudreaux/cc-thinking-skills/main/skills/thinking-opportunity-cost/SKILL.md)
+* [`thinking-pre-mortem`](https://raw.githubusercontent.com/tjboudreaux/cc-thinking-skills/main/skills/thinking-pre-mortem/SKILL.md)
+* [`thinking-probabilistic`](https://raw.githubusercontent.com/tjboudreaux/cc-thinking-skills/main/skills/thinking-probabilistic/SKILL.md)
+* [`thinking-red-team`](https://raw.githubusercontent.com/tjboudreaux/cc-thinking-skills/main/skills/thinking-red-team/SKILL.md)
+* [`thinking-reversibility`](https://raw.githubusercontent.com/tjboudreaux/cc-thinking-skills/main/skills/thinking-reversibility/SKILL.md)
+* [`thinking-scientific-method`](https://raw.githubusercontent.com/tjboudreaux/cc-thinking-skills/main/skills/thinking-scientific-method/SKILL.md)
+* [`thinking-second-order`](https://raw.githubusercontent.com/tjboudreaux/cc-thinking-skills/main/skills/thinking-second-order/SKILL.md)
+* [`thinking-socratic`](https://raw.githubusercontent.com/tjboudreaux/cc-thinking-skills/main/skills/thinking-socratic/SKILL.md)
+* [`thinking-steel-manning`](https://raw.githubusercontent.com/tjboudreaux/cc-thinking-skills/main/skills/thinking-steel-manning/SKILL.md)
+* [`thinking-systems`](https://raw.githubusercontent.com/tjboudreaux/cc-thinking-skills/main/skills/thinking-systems/SKILL.md)
+* [`thinking-theory-of-constraints`](https://raw.githubusercontent.com/tjboudreaux/cc-thinking-skills/main/skills/thinking-theory-of-constraints/SKILL.md)
+* [`thinking-thought-experiment`](https://raw.githubusercontent.com/tjboudreaux/cc-thinking-skills/main/skills/thinking-thought-experiment/SKILL.md)
+* [`thinking-triz`](https://raw.githubusercontent.com/tjboudreaux/cc-thinking-skills/main/skills/thinking-triz/SKILL.md)
+* [`thinking-via-negativa`](https://raw.githubusercontent.com/tjboudreaux/cc-thinking-skills/main/skills/thinking-via-negativa/SKILL.md)
 
 ### vercel-labs/agent-browser (1)
 
-- [`agent-browser`](https://raw.githubusercontent.com/vercel-labs/agent-browser/main/skills/agent-browser/SKILL.md)
+* [`agent-browser`](https://raw.githubusercontent.com/vercel-labs/agent-browser/main/skills/agent-browser/SKILL.md)
 
 ### vercel-labs/skills (1)
 
-- [`find-skills`](https://raw.githubusercontent.com/vercel-labs/skills/main/skills/find-skills/SKILL.md) — Helps users discover and install agent skills when they ask questions like "how do I do X", "find a skill for X", "is there a skill that can...", or express interest in extending capabilities. This skill should be used when the user is looking for functionality that might exist as an installable skill.
+* [`find-skills`](https://raw.githubusercontent.com/vercel-labs/skills/main/skills/find-skills/SKILL.md) — Helps users discover and install agent skills when they ask questions like "how do I do X", "find a skill for X", "is there a skill that can...", or express interest in extending capabilities. This skill should be used when the user is looking for functionality that might exist as an installable skill.
 
----
+\---
 
 *Generated from the original skill tree and `catalog/links/`. Regenerate with `python scripts/update-category-index.py`.*
+
