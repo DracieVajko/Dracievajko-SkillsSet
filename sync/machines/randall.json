@@ -35,19 +35,19 @@
       "id": "opencode",
       "dir": "~\\.config\\opencode\\skills",
       "role": "install",
-      "skills": 117
+      "skills": 119
     },
     {
       "id": "agents",
       "dir": "~\\.agents\\skills",
       "role": "install",
-      "skills": 118
+      "skills": 120
     },
     {
       "id": "claude",
       "dir": "~\\.claude\\skills",
       "role": "mirror",
-      "skills": 118
+      "skills": 120
     },
     {
       "id": "cindy-managed",
@@ -109,6 +109,7 @@
         "fix-inconclusive-skills",
         "focus-my-energy",
         "frontend-design",
+        "frontend-design-resources",
         "frontend-design-systems",
         "generate-findings-report-from-pipeline-logs",
         "generate-fresh-ideas",
@@ -145,6 +146,7 @@
         "playwright-skill",
         "prep-for-meetings",
         "print3d",
+        "prism",
         "prism-local",
         "proactive-self-improving-agent",
         "project-butler",
@@ -299,6 +301,7 @@
         "pen-testing",
         "playwright-skill",
         "prep-for-meetings",
+        "prism",
         "rea-analysis-optimization",
         "rea-changelog-update",
         "rea-ci-tests-audit",
@@ -701,6 +704,22 @@
       "sha256": "b06faa4ebced560eb3c29da9d3b6c30ce68e2f3e96fafd7b3646e6fa523e1c85"
     },
     {
+      "name": "frontend-design-resources",
+      "root": "opencode",
+      "authorship": "original",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/original/frontend-design-resources"
+      },
+      "author": "DracieVajko",
+      "license": "MIT",
+      "sizeKB": 6,
+      "needsNodeModules": false,
+      "sha256": "3785fe0ec84d878c8f7ad574ee7617b571d91291a394325bc419918067f193ac"
+    },
+    {
       "name": "frontend-design-systems",
       "root": "opencode",
       "authorship": "third-party",
@@ -907,6 +926,22 @@
       "sizeKB": 13,
       "needsNodeModules": false,
       "sha256": "36bcf3ad942c214a65fd0d4b12d938f51ffc33a560dc99555d6240022025f3e3"
+    },
+    {
+      "name": "prism",
+      "root": "opencode",
+      "authorship": "original",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/original/prism"
+      },
+      "author": "DracieVajko",
+      "license": "MIT",
+      "sizeKB": 23,
+      "needsNodeModules": false,
+      "sha256": "0fe83ed6f864dad124a239ad2f539d3eb9cc469500088a124c8b40695442fc8e"
     },
     {
       "name": "rea-analysis-optimization",

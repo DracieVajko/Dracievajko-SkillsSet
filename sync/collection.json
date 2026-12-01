@@ -287,8 +287,10 @@
       "cad",
       "engineering-drawing",
       "fea",
+      "frontend-design-resources",
       "pcb",
       "print3d",
+      "prism",
       "prism-local",
       "render",
       "robot-simulation",
@@ -1870,6 +1872,41 @@
       "needsNodeModules": false
     },
     {
+      "name": "frontend-design-resources",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "original",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/original/frontend-design-resources"
+      },
+      "author": "DracieVajko",
+      "license": "MIT",
+      "install": {
+        "method": "repository-copy",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
+        "randall"
+      ],
+      "sha256": {
+        "randall": "3785fe0ec84d878c8f7ad574ee7617b571d91291a394325bc419918067f193ac"
+      },
+      "drift": false,
+      "needsNodeModules": false
+    },
+    {
       "name": "frontend-design-systems",
       "enabled": true,
       "disabledReason": "",
@@ -3219,6 +3256,41 @@
       ],
       "sha256": {
         "randall": "9c6f0fafac1384ec7335421ee11c506b39ea215b9c30892655ccf80b2022e923"
+      },
+      "drift": false,
+      "needsNodeModules": false
+    },
+    {
+      "name": "prism",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "original",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/original/prism"
+      },
+      "author": "DracieVajko",
+      "license": "MIT",
+      "install": {
+        "method": "repository-copy",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
+        "randall"
+      ],
+      "sha256": {
+        "randall": "0fe83ed6f864dad124a239ad2f539d3eb9cc469500088a124c8b40695442fc8e"
       },
       "drift": false,
       "needsNodeModules": false

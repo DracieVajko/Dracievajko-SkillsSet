@@ -158,6 +158,13 @@ foreach ($skill in $data.skills) {
                 Write-Host "  cloning $($skill.source.repo) (blobless)"
                 & git clone --quiet --depth 1 --filter=blob:none --no-checkout "https://github.com/$($skill.source.repo).git" $cloneDir
                 if ($LASTEXITCODE -ne 0) { throw "git clone failed for $($skill.source.repo)" }
+            } else {
+                # Refresh cached clone so forced syncs do not reuse stale refs.
+                # Failures are non-fatal: fall back to the cached checkout.
+                & git -C $cloneDir fetch --quiet --depth 1 origin 2>$null | Out-Null
+                if ($LASTEXITCODE -ne 0) {
+                    & git -C $cloneDir fetch --quiet --tags origin 2>$null | Out-Null
+                }
             }
             if (-not $isRootSkill) {
                 & git -C $cloneDir sparse-checkout init --cone 2>$null | Out-Null

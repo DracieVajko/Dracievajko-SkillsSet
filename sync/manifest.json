@@ -44,6 +44,7 @@
         "fine-tuning-expert",
         "fix-inconclusive-skills",
         "focus-my-energy",
+        "frontend-design-resources",
         "frontend-design-systems",
         "generate-findings-report-from-pipeline-logs",
         "generate-fresh-ideas",
@@ -57,6 +58,7 @@
         "pen-testing",
         "playwright-skill",
         "prep-for-meetings",
+        "prism",
         "prism-local",
         "rea-analysis-optimization",
         "rea-changelog-update",
@@ -190,6 +192,7 @@
         "fix-inconclusive-skills",
         "focus-my-energy",
         "frontend-design",
+        "frontend-design-resources",
         "frontend-design-systems",
         "generate-findings-report-from-pipeline-logs",
         "generate-fresh-ideas",
@@ -226,6 +229,7 @@
         "playwright-skill",
         "prep-for-meetings",
         "print3d",
+        "prism",
         "prism-local",
         "proactive-self-improving-agent",
         "project-butler",
@@ -313,6 +317,7 @@
         "fix-inconclusive-skills",
         "focus-my-energy",
         "frontend-design",
+        "frontend-design-resources",
         "frontend-design-systems",
         "generate-findings-report-from-pipeline-logs",
         "generate-fresh-ideas",
@@ -349,6 +354,7 @@
         "playwright-skill",
         "prep-for-meetings",
         "print3d",
+        "prism",
         "prism-local",
         "proactive-self-improving-agent",
         "project-butler",
@@ -436,6 +442,7 @@
         "fix-inconclusive-skills",
         "focus-my-energy",
         "frontend-design",
+        "frontend-design-resources",
         "frontend-design-systems",
         "generate-findings-report-from-pipeline-logs",
         "generate-fresh-ideas",
@@ -472,6 +479,7 @@
         "playwright-skill",
         "prep-for-meetings",
         "print3d",
+        "prism",
         "prism-local",
         "proactive-self-improving-agent",
         "project-butler",
@@ -1398,6 +1406,25 @@
       ]
     },
     {
+      "name": "frontend-design-resources",
+      "root": "opencode",
+      "authorship": "original",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/original/frontend-design-resources"
+      },
+      "author": "DracieVajko",
+      "license": "MIT",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "3785fe0ec84d878c8f7ad574ee7617b571d91291a394325bc419918067f193ac",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
       "name": "frontend-design-systems",
       "root": "opencode",
       "authorship": "third-party",
@@ -2114,6 +2141,25 @@
       "sizeKB": 0,
       "needsNodeModules": false,
       "sha256": "9c6f0fafac1384ec7335421ee11c506b39ea215b9c30892655ccf80b2022e923",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
+      "name": "prism",
+      "root": "opencode",
+      "authorship": "original",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/original/prism"
+      },
+      "author": "DracieVajko",
+      "license": "MIT",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "0fe83ed6f864dad124a239ad2f539d3eb9cc469500088a124c8b40695442fc8e",
       "machines": [
         "randall"
       ]

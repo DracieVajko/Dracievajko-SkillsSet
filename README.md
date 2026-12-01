@@ -543,6 +543,24 @@ A living list, not a promise of dates. Inputs come from
 item, and [docs/SAFETY-AND-LICENSES.md](docs/SAFETY-AND-LICENSES.md) covers the
 safety boundaries. Upstream copyright notices are never removed.
 
+## Security
+
+A dedicated Security & AppSec division now lives in this collection:
+
+- Original skills: `project-security-audit`, `agent-skill-security-audit`.
+- Security rule module: `instructions/modules/security.md`.
+- Documentation and findings: `docs/security/` (`README.md`, `TOOLING.md`,
+  `AUDIT-METHODOLOGY.md`, `SECURITY-REGISTER.md`, `AUDIT-REPORT-2026-12-01.md`,
+  `findings/`).
+- Curated third-party tooling (link-only): NVIDIA SkillSpector, NVIDIA
+  SkillEvaluator, Semgrep, Trivy, Gitleaks, OSV-Scanner, Trail of Bits skills,
+  Microsoft Security Skills. See `docs/security/TOOLING.md`.
+- SkillSpector OpenCode extension installed globally (`~/.config/opencode/.opencode/`).
+- Six bundled third-party copies under `skills/third-party/` are flagged as
+  policy conflicts pending migration to link-only references.
+
+Reusable verification prompt: `prompts/system/security-project-verify.md`.
+
 ## Related repositories
 
 - [OpenCode](https://github.com/anomalyco/opencode) - the agent this collection targets first
