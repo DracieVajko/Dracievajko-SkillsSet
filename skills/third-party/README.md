@@ -7,10 +7,7 @@ live here, always clearly labeled:
   copied here. Their licenses and provenance stay with the upstream owners.
   The curated table below (purpose and license) and the direct upstream link
   list cover these link-only references.
-- **Bundled third-party skills** - six reverse-engineering skills copied into
-  this repository at your request from `zhaoxuya520/reverse-skill` and
-  `morluto/rea`. Content is bundled, not link-only; see "Bundled third-party
-  skills (local copies)" below for names, locations and provenance.
+- **Bundled third-party skills** - none. All third-party skills are link-only.
 
 The catalog's complete list of external link-only skills is generated at
 [`docs/CATEGORY\_INDEX.md`](../../docs/CATEGORY_INDEX.md).
@@ -19,8 +16,8 @@ The catalog's complete list of external link-only skills is generated at
 
 | What | Count | Where |
 |------|------:|-------|
-| External link-only skills | 245 | referenced by URL; no content copied |
-| Bundled third-party skills | 6 | `skills/third-party/` - local copies of upstream `SKILL.md` files |
+| External link-only skills | 251 | referenced by URL; no content copied |
+| Bundled third-party skills | 0 | none |
 
 <!-- counts:end -->
 
@@ -30,30 +27,9 @@ supplied for this collection.
 
 ## Bundled third-party skills (local copies)
 
-The following six reverse-engineering skills are copied into this repository
-(content bundled, not link-only) under `skills/third-party/`:
-
-| Skill | Source | Path |
-|-------|--------|------|
-| `apk-reverse` | `zhaoxuya520/reverse-skill` | [`apk-reverse/SKILL.md`](apk-reverse/SKILL.md) |
-| `binary-diff` | `zhaoxuya520/reverse-skill` | [`binary-diff/SKILL.md`](binary-diff/SKILL.md) |
-| `ghidra-reverse` | `zhaoxuya520/reverse-skill` | [`ghidra-reverse/SKILL.md`](ghidra-reverse/SKILL.md) |
-| `js-reverse` | `zhaoxuya520/reverse-skill` | [`js-reverse/SKILL.md`](js-reverse/SKILL.md) |
-| `mobile-reverse` | `zhaoxuya520/reverse-skill` | [`mobile-reverse/SKILL.md`](mobile-reverse/SKILL.md) |
-| `reverse-engineer-anything` | `morluto/rea` | [`reverse-engineer-anything/SKILL.md`](reverse-engineer-anything/SKILL.md) |
-
-These bundled skills are tracked in [`skills/README.md`](../../README.md) and are
-the only local `SKILL.md` bodies permitted under `skills/third-party/`. Every
-other third-party skill in this page remains link-only.
-
-Each bundled skill links its companion notes (`references/` and sibling files)
-to the upstream repository instead of shipping copies, so only the `SKILL.md`
-bodies are redistributed here. A few upstream links point at sibling skills that are **not**
-bundled here (for example `dotnet-reverse`, `field-journal` and `ops/`); they
-are reported as warnings by `scripts/check-markdown-links.py` and can be
-fetched from the upstream repository. The upstream MIT notices for both
-projects are reproduced in
-[`docs/THIRD-PARTY-LICENSES.md`](../../docs/THIRD-PARTY-LICENSES.md).
+None. The six reverse-engineering skills previously bundled here have been
+migrated to link-only references in `catalog/items.json` and are now installed
+only from their upstream repositories. See `docs/security/SECURITY-REGISTER.md`.
 
 |Upstream skill|Catalog alias|What it is for|License|Original|
 |-|-|-|-|-|

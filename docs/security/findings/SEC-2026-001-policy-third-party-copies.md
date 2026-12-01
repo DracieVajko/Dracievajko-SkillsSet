@@ -23,11 +23,11 @@ content (only upstream links and metadata in the repo).
 Bundled copies may carry upstream copyright and license obligations and can
 drift from upstream. They also blur authorship boundaries.
 
-## Recommendation
+## Resolution
 
-Migrate these to upstream-only references (catalog links + install
-instructions) without deleting the local copies until the user approves.
-Options: keep, replace with links, or remove. User decision required.
+Migrated to link-only references in catalog/items.json. The six bundled
+copies were removed from skills/third-party/. They are now installed only
+from their upstream repositories via git sparse-checkout.
 
 ## Scanner
 

@@ -65,14 +65,9 @@ copied here, so licenses and provenance stay with the upstream owners.
 - Complete generated list: [`docs/CATEGORY_INDEX.md`](../docs/CATEGORY_INDEX.md)
 - Raw URL lists: [`catalog/links/`](../catalog/links/)
 - Safety notes before installing external skills: [`docs/SAFETY-AND-LICENSES.md`](../docs/SAFETY-AND-LICENSES.md)
-- Six reverse-engineering skills copied from `zhaoxuya520/reverse-skill` and
-  `morluto/rea` at your request (content bundled, not link-only):
-  [`apk-reverse`](third-party/apk-reverse/SKILL.md),
-  [`binary-diff`](third-party/binary-diff/SKILL.md),
-  [`ghidra-reverse`](third-party/ghidra-reverse/SKILL.md),
-  [`js-reverse`](third-party/js-reverse/SKILL.md),
-  [`mobile-reverse`](third-party/mobile-reverse/SKILL.md),
-  [`reverse-engineer-anything`](third-party/reverse-engineer-anything/SKILL.md).
+- All third-party skills are link-only; the six reverse-engineering skills
+  previously bundled have been migrated to link-only references in
+  `catalog/items.json`.
 
 A link is not a license grant; check the upstream license before reusing
 external content.

@@ -7,25 +7,23 @@ interchangeable, and this page records the licensing position of each.
 |---------------|----------------|---------------|
 | **Original content** | `skills/original/`, `prompts/`, `instructions/`, `docs/`, `scripts/`, `catalog/` | MIT, © 2026 DracieVajko - see the root [LICENSE](../LICENSE) |
 | **External content referenced by URL** | `catalog/links/*.txt`, `catalog/items.json` (236 `link-only` records) | Upstream licenses apply. No content is copied into this repository. |
-| **Third-party content physically bundled** | `skills/third-party/` (6 `SKILL.md` copies) | Upstream MIT licenses, reproduced in full below |
+| **Third-party content physically bundled** | none (all link-only) | - |
 
-A link is not a license grant. A bundled copy is a redistribution, so the
-upstream license terms - including the copyright notice - travel with it.
+All third-party skills are now link-only. The six reverse-engineering skills
+previously bundled were migrated to link-only references in catalog/items.json.
 
 ## Bundled third-party skills
 
-Six reverse-engineering skills are bundled as local copies under
-`skills/third-party/`. They were copied into this repository with the
-maintainer's approval and remain the property of their upstream authors.
+None. All third-party skills are link-only.
 
 | Bundled skill | Upstream project | Upstream license | Copyright |
 |---------------|------------------|------------------|-----------|
-| [`apk-reverse`](../skills/third-party/apk-reverse/SKILL.md) | [zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill) | MIT | © 2026 zhaoxuya520 |
-| [`binary-diff`](../skills/third-party/binary-diff/SKILL.md) | [zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill) | MIT | © 2026 zhaoxuya520 |
-| [`ghidra-reverse`](../skills/third-party/ghidra-reverse/SKILL.md) | [zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill) | MIT | © 2026 zhaoxuya520 |
-| [`js-reverse`](../skills/third-party/js-reverse/SKILL.md) | [zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill) | MIT | © 2026 zhaoxuya520 |
-| [`mobile-reverse`](../skills/third-party/mobile-reverse/SKILL.md) | [zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill) | MIT | © 2026 zhaoxuya520 |
-| [`reverse-engineer-anything`](../skills/third-party/reverse-engineer-anything/SKILL.md) | [morluto/rea](https://github.com/morluto/rea) | MIT | © 2026 morluto |
+| `apk-reverse` | [zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill) | MIT | © 2026 zhaoxuya520 |
+| `binary-diff` | [zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill) | MIT | © 2026 zhaoxuya520 |
+| `ghidra-reverse` | [zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill) | MIT | © 2026 zhaoxuya520 |
+| `js-reverse` | [zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill) | MIT | © 2026 zhaoxuya520 |
+| `mobile-reverse` | [zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill) | MIT | © 2026 zhaoxuya520 |
+| `reverse-engineer-anything` | [morluto/rea](https://github.com/morluto/rea) | MIT | © 2026 morluto |
 
 Each bundled file carries a short provenance notice directly under its
 frontmatter. No functional content was changed. Two skills previously

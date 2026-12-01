@@ -20,7 +20,7 @@ See `findings/SEC-2026-001-policy-third-party-copies.md`.
 
 | ID | Title | Severity | Status | Disposition |
 |----|-------|----------|--------|-------------|
-| SEC-2026-001 | Bundled third-party skill copies conflict with link-only policy | medium | open | pending-user-decision |
+| SEC-2026-001 | Bundled third-party skill copies conflict with link-only policy | medium | resolved | migrated-to-link-only |
 | SEC-2026-002 | GitHub Actions use mutable version tags | medium | open | pending-user-decision |
 
 Additional findings will be appended as audits run.

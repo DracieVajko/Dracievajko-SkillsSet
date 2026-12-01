@@ -340,10 +340,10 @@
       "root": "opencode",
       "authorship": "third-party",
       "source": {
-        "type": "repo",
-        "repo": "DracieVajko/Dracievajko-SkillsSet",
-        "ref": "master",
-        "path": "skills/third-party/apk-reverse"
+        "type": "github",
+        "repo": "zhaoxuya520/reverse-skill",
+        "ref": "main",
+        "path": "skills/apk-reverse"
       },
       "author": "",
       "license": "",
@@ -388,10 +388,10 @@
       "root": "opencode",
       "authorship": "third-party",
       "source": {
-        "type": "repo",
-        "repo": "DracieVajko/Dracievajko-SkillsSet",
-        "ref": "master",
-        "path": "skills/third-party/binary-diff"
+        "type": "github",
+        "repo": "zhaoxuya520/reverse-skill",
+        "ref": "main",
+        "path": "skills/binary-diff"
       },
       "author": "",
       "license": "",
@@ -788,10 +788,10 @@
       "root": "opencode",
       "authorship": "third-party",
       "source": {
-        "type": "repo",
-        "repo": "DracieVajko/Dracievajko-SkillsSet",
-        "ref": "master",
-        "path": "skills/third-party/ghidra-reverse"
+        "type": "github",
+        "repo": "zhaoxuya520/reverse-skill",
+        "ref": "main",
+        "path": "skills/ghidra-reverse"
       },
       "author": "",
       "license": "",
@@ -836,10 +836,10 @@
       "root": "opencode",
       "authorship": "third-party",
       "source": {
-        "type": "repo",
-        "repo": "DracieVajko/Dracievajko-SkillsSet",
-        "ref": "master",
-        "path": "skills/third-party/js-reverse"
+        "type": "github",
+        "repo": "zhaoxuya520/reverse-skill",
+        "ref": "main",
+        "path": "skills/js-reverse"
       },
       "author": "",
       "license": "",
@@ -868,10 +868,10 @@
       "root": "opencode",
       "authorship": "third-party",
       "source": {
-        "type": "repo",
-        "repo": "DracieVajko/Dracievajko-SkillsSet",
-        "ref": "master",
-        "path": "skills/third-party/mobile-reverse"
+        "type": "github",
+        "repo": "zhaoxuya520/reverse-skill",
+        "ref": "main",
+        "path": "skills/mobile-reverse"
       },
       "author": "",
       "license": "",
@@ -1028,10 +1028,10 @@
       "root": "opencode",
       "authorship": "third-party",
       "source": {
-        "type": "repo",
-        "repo": "DracieVajko/Dracievajko-SkillsSet",
-        "ref": "master",
-        "path": "skills/third-party/reverse-engineer-anything"
+        "type": "github",
+        "repo": "morluto/rea",
+        "ref": "main",
+        "path": ".agents/skills/reverse-engineer-anything"
       },
       "author": "",
       "license": "",
