@@ -581,7 +581,7 @@
       "authorship": "third-party",
       "source": {
         "type": "github",
-        "repo": "peteromallet/desloppify",
+        "repo": "Dvorinka/desloppify",
         "ref": "main",
         "path": "desloppify/data/global"
       },

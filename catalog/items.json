@@ -5444,14 +5444,14 @@
     "compatibility_notes": "Link-only reference; byte-identical to the copy installed on this computer (hash-verified 2026-11-18). Canonical publisher not confirmed; this is a hash-verified copy."
   },
   {
-    "id": "peteromallet/desloppify:desloppify",
+    "id": "Dvorinka/desloppify:desloppify",
     "name": "desloppify",
     "category": "coding",
-    "repository": "https://github.com/peteromallet/desloppify",
+    "repository": "https://github.com/Dvorinka/desloppify",
     "branch": "main",
     "path": "desloppify/data/global/SKILL.md",
-    "github_file": "https://github.com/peteromallet/desloppify/blob/main/desloppify/data/global/SKILL.md",
-    "raw_url": "https://raw.githubusercontent.com/peteromallet/desloppify/main/desloppify/data/global/SKILL.md",
+    "github_file": "https://github.com/Dvorinka/desloppify/blob/main/desloppify/data/global/SKILL.md",
+    "raw_url": "https://raw.githubusercontent.com/Dvorinka/desloppify/main/desloppify/data/global/SKILL.md",
     "verification": "http-200-verified",
     "local_copy_included": false,
     "local_content_available": false,
