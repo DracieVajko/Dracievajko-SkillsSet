@@ -34,10 +34,12 @@
         "building-mcp-servers",
         "code-documenter",
         "context-engineering",
+        "create-individual-calendar-events-from-earnings-dates-list",
         "deep-research",
         "desloppify",
         "detailed-source-rewrite-guide",
         "document-editing-general",
+        "ds-note-formatter",
         "enable-wake-on-lan-and-auto-shutdown-on-network-loss-for-ras",
         "fine-tuning-expert",
         "fix-inconclusive-skills",
@@ -57,6 +59,7 @@
         "pen-testing",
         "playwright-skill",
         "prep-for-meetings",
+        "prism",
         "prism-local",
         "rea-analysis-optimization",
         "rea-changelog-update",
@@ -170,6 +173,7 @@
         "code-documenter",
         "code-review",
         "context-engineering",
+        "create-individual-calendar-events-from-earnings-dates-list",
         "dcf-valuation",
         "deep-agents-memory",
         "deep-research",
@@ -180,6 +184,7 @@
         "detailed-source-rewrite-guide",
         "doc",
         "document-editing-general",
+        "ds-note-formatter",
         "editor-v1",
         "enable-wake-on-lan-and-auto-shutdown-on-network-loss-for-ras",
         "engineering-drawing",
@@ -226,6 +231,7 @@
         "playwright-skill",
         "prep-for-meetings",
         "print3d",
+        "prism",
         "prism-local",
         "proactive-self-improving-agent",
         "project-butler",
@@ -293,6 +299,7 @@
         "code-documenter",
         "code-review",
         "context-engineering",
+        "create-individual-calendar-events-from-earnings-dates-list",
         "dcf-valuation",
         "deep-agents-memory",
         "deep-research",
@@ -303,6 +310,7 @@
         "detailed-source-rewrite-guide",
         "doc",
         "document-editing-general",
+        "ds-note-formatter",
         "editor-v1",
         "enable-wake-on-lan-and-auto-shutdown-on-network-loss-for-ras",
         "engineering-drawing",
@@ -349,6 +357,7 @@
         "playwright-skill",
         "prep-for-meetings",
         "print3d",
+        "prism",
         "prism-local",
         "proactive-self-improving-agent",
         "project-butler",
@@ -416,6 +425,7 @@
         "code-documenter",
         "code-review",
         "context-engineering",
+        "create-individual-calendar-events-from-earnings-dates-list",
         "dcf-valuation",
         "deep-agents-memory",
         "deep-research",
@@ -426,6 +436,7 @@
         "detailed-source-rewrite-guide",
         "doc",
         "document-editing-general",
+        "ds-note-formatter",
         "editor-v1",
         "enable-wake-on-lan-and-auto-shutdown-on-network-loss-for-ras",
         "engineering-drawing",
@@ -472,6 +483,7 @@
         "playwright-skill",
         "prep-for-meetings",
         "print3d",
+        "prism",
         "prism-local",
         "proactive-self-improving-agent",
         "project-butler",
@@ -569,7 +581,7 @@
       "license": "MIT",
       "sizeKB": 0,
       "needsNodeModules": false,
-      "sha256": "d87f97d08e3e3a45ec992c2f5e86e7ea801c545300daa918d78b87fc0c0b5c2c",
+      "sha256": "0f2298a08ef2c09066dee761d7b4178b7d24df7461fca08af89509b27258ec44",
       "machines": [
         "dracievajko",
         "randall"
@@ -729,7 +741,7 @@
       "license": "MIT",
       "sizeKB": 0,
       "needsNodeModules": false,
-      "sha256": "c5e7c791d57872dccaaa9d3fee7faa0123579bb0e752b4085fa35d63de810e6f",
+      "sha256": "95ec1ee0c40e457c6f5816bad72ac903d68071cc22ff572d54aedd600274be19",
       "machines": [
         "dracievajko",
         "randall"
@@ -996,6 +1008,25 @@
       ]
     },
     {
+      "name": "create-individual-calendar-events-from-earnings-dates-list",
+      "root": "opencode",
+      "authorship": "unknown",
+      "source": {
+        "type": "unresolved",
+        "repo": null,
+        "ref": null,
+        "path": null
+      },
+      "author": "DracieVajko",
+      "license": "MIT",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "190a460c75c8065dd851b98ac1f409294e653dd8b08c767cb003a500b401c44a",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
       "name": "dcf-valuation",
       "root": "agents",
       "authorship": "third-party",
@@ -1196,6 +1227,25 @@
       ]
     },
     {
+      "name": "ds-note-formatter",
+      "root": "opencode",
+      "authorship": "unknown",
+      "source": {
+        "type": "unresolved",
+        "repo": null,
+        "ref": null,
+        "path": null
+      },
+      "author": "DracieVajko",
+      "license": "MIT",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "16f3c54765d65ac0d1660ea881bf10e7c85bf8455a3f59da7de56cb7bad3f813",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
       "name": "editor-v1",
       "root": "agents",
       "authorship": "third-party",
@@ -1331,7 +1381,7 @@
       "license": "MIT",
       "sizeKB": 0,
       "needsNodeModules": false,
-      "sha256": "b06faa4ebced560eb3c29da9d3b6c30ce68e2f3e96fafd7b3646e6fa523e1c85",
+      "sha256": "69fd13894b6313a92ef6223162e2ebe598638dd5c5d225214cdf212db4db8768",
       "machines": [
         "dracievajko",
         "randall"
@@ -1371,7 +1421,7 @@
       "license": "MIT",
       "sizeKB": 0,
       "needsNodeModules": false,
-      "sha256": "3785fe0ec84d878c8f7ad574ee7617b571d91291a394325bc419918067f193ac",
+      "sha256": "34236253298f8f5d06893bc931ab6b60bb24a63e2785fdc6f500e5bdebddf273",
       "machines": [
         "randall"
       ]
@@ -1430,7 +1480,7 @@
       "license": "MIT",
       "sizeKB": 0,
       "needsNodeModules": false,
-      "sha256": "efe3ad5de56f11a015d56c85c1de5bb295eef18e5e33e6d0964ce037b144ab9a",
+      "sha256": "61342a30669fe5d3864a9464393fbfec0c1bb9b8df252d0e7724984a93f2d3b7",
       "machines": [
         "dracievajko",
         "randall"
@@ -1450,7 +1500,7 @@
       "license": "MIT",
       "sizeKB": 0,
       "needsNodeModules": false,
-      "sha256": "089db2cadc653a8dba88f3b699e03f57f6de21d1f63be908457f8a5b215f4178",
+      "sha256": "c94bf6ae06bc63dfb19c4843251187b13c62180d7f450a89828d73713dd7c1a0",
       "machines": [
         "dracievajko",
         "randall"
@@ -1850,7 +1900,7 @@
       "license": "MIT",
       "sizeKB": 0,
       "needsNodeModules": false,
-      "sha256": "809de7083eb2679c5f59edc0c6deb3758bc54c268d7c8e56df29585a543d612d",
+      "sha256": "a7092fdb8c2896b401218d2bb9e81cd5e0c6aeefc0de7eef8b66b0841ce4657a",
       "machines": [
         "dracievajko",
         "randall"
@@ -1890,7 +1940,7 @@
       "license": "MIT",
       "sizeKB": 0,
       "needsNodeModules": false,
-      "sha256": "0201bd6272ef07c5797499e8f58d64a57801c7475250476c4b791834a517443f",
+      "sha256": "8ea4b437d320ff5b4cc847672e5f4d7684fe851cfe9efff9082e9a6cba60dda3",
       "machines": [
         "dracievajko",
         "randall"
@@ -2051,7 +2101,7 @@
       "license": "MIT",
       "sizeKB": 0,
       "needsNodeModules": false,
-      "sha256": "53689aec8067435f7615463f325c3b44ac9cc75d7e23fced7d7c247de386d386",
+      "sha256": "c4b75634fe5dd3ec91b65d6735d62247e1a0f1b108e64db7c3529656eefc6c5d",
       "machines": [
         "dracievajko",
         "randall"
@@ -2091,7 +2141,7 @@
       "license": "MIT",
       "sizeKB": 0,
       "needsNodeModules": false,
-      "sha256": "36bcf3ad942c214a65fd0d4b12d938f51ffc33a560dc99555d6240022025f3e3",
+      "sha256": "43d7118e11c46a9dc5a1f83253ba0e4e2b64bae2c9268736ec86f7540b57226d",
       "machines": [
         "dracievajko",
         "randall"
@@ -2113,6 +2163,25 @@
       "sizeKB": 0,
       "needsNodeModules": false,
       "sha256": "9c6f0fafac1384ec7335421ee11c506b39ea215b9c30892655ccf80b2022e923",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
+      "name": "prism",
+      "root": "opencode",
+      "authorship": "unknown",
+      "source": {
+        "type": "unresolved",
+        "repo": null,
+        "ref": null,
+        "path": null
+      },
+      "author": "DracieVajko",
+      "license": "MIT",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "0fe83ed6f864dad124a239ad2f539d3eb9cc469500088a124c8b40695442fc8e",
       "machines": [
         "randall"
       ]
@@ -2290,7 +2359,7 @@
       "license": "MIT",
       "sizeKB": 0,
       "needsNodeModules": false,
-      "sha256": "34b67dd3929e99149561083d3cdb0bf7ee5b02635ebfcdeaef01d667d6b93cc2",
+      "sha256": "3b15f781bfcaef3aa71368e2b826c60ccbee1181fb3fa5d3c08d13b893c45a24",
       "machines": [
         "dracievajko",
         "randall"
@@ -2470,7 +2539,7 @@
       "license": "MIT",
       "sizeKB": 0,
       "needsNodeModules": false,
-      "sha256": "8342403073ff07bed7e66c42e4d8b7eeb72628bb250b34d06c48a3d72e433b40",
+      "sha256": "8c30ea90004c80b0e216bb119ff56e7f6d44fbc3fa9d2112af40606d181147d0",
       "machines": [
         "dracievajko",
         "randall"
@@ -2870,7 +2939,7 @@
       "license": "MIT",
       "sizeKB": 0,
       "needsNodeModules": false,
-      "sha256": "0003c2683483591bffd59863de02dd56c8a8bf95bdd77143608272d3aafb5961",
+      "sha256": "273e7e7a747e1ee78eac6a44880509276865b16f763ae018fbf88b88d0bf84af",
       "machines": [
         "dracievajko",
         "randall"

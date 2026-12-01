@@ -544,6 +544,22 @@
       "sha256": "8b736cb9e55b82b265ab6ff78349c0e826e8a6df550deddf665b7fb3ff858b63"
     },
     {
+      "name": "create-individual-calendar-events-from-earnings-dates-list",
+      "root": "opencode",
+      "authorship": "unknown",
+      "source": {
+        "type": "unresolved",
+        "repo": null,
+        "ref": null,
+        "path": null
+      },
+      "author": "DracieVajko",
+      "license": "MIT",
+      "sizeKB": 2,
+      "needsNodeModules": false,
+      "sha256": "190a460c75c8065dd851b98ac1f409294e653dd8b08c767cb003a500b401c44a"
+    },
+    {
       "name": "deep-research",
       "root": "opencode",
       "authorship": "third-party",
@@ -606,6 +622,22 @@
       "sizeKB": 2,
       "needsNodeModules": false,
       "sha256": "0ed41a46595044683ca0e7fd6061a80ff16c665aa34577d39119ee718c9f06be"
+    },
+    {
+      "name": "ds-note-formatter",
+      "root": "opencode",
+      "authorship": "unknown",
+      "source": {
+        "type": "unresolved",
+        "repo": null,
+        "ref": null,
+        "path": null
+      },
+      "author": "DracieVajko",
+      "license": "MIT",
+      "sizeKB": 2,
+      "needsNodeModules": false,
+      "sha256": "16f3c54765d65ac0d1660ea881bf10e7c85bf8455a3f59da7de56cb7bad3f813"
     },
     {
       "name": "enable-wake-on-lan-and-auto-shutdown-on-network-loss-for-ras",
@@ -894,6 +926,22 @@
       "sizeKB": 13,
       "needsNodeModules": false,
       "sha256": "36bcf3ad942c214a65fd0d4b12d938f51ffc33a560dc99555d6240022025f3e3"
+    },
+    {
+      "name": "prism",
+      "root": "opencode",
+      "authorship": "unknown",
+      "source": {
+        "type": "unresolved",
+        "repo": null,
+        "ref": null,
+        "path": null
+      },
+      "author": "DracieVajko",
+      "license": "MIT",
+      "sizeKB": 23,
+      "needsNodeModules": false,
+      "sha256": "0fe83ed6f864dad124a239ad2f539d3eb9cc469500088a124c8b40695442fc8e"
     },
     {
       "name": "rea-analysis-optimization",
@@ -2202,22 +2250,6 @@
       "sizeKB": 10,
       "needsNodeModules": false,
       "sha256": "a6c67c1900064347c2a329990dd3c555657c51c3ec53b259a08aa01a2c26139a"
-    },
-    {
-      "name": "lenswright",
-      "root": "opencode",
-      "authorship": "original",
-      "source": {
-        "type": "repo",
-        "repo": "DracieVajko/Dracievajko-SkillsSet",
-        "ref": "master",
-        "path": "skills/original/lenswright"
-      },
-      "author": "DracieVajko",
-      "license": "MIT",
-      "sizeKB": 25,
-      "needsNodeModules": false,
-      "sha256": "809de7083eb2679c5f59edc0c6deb3758bc54c268d7c8e56df29585a543d612d"
     }
   ]
 }

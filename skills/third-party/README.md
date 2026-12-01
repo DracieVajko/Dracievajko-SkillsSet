@@ -16,7 +16,7 @@ The catalog's complete list of external link-only skills is generated at
 
 | What | Count | Where |
 |------|------:|-------|
-| External link-only skills | 245 | referenced by URL; no content copied |
+| External link-only skills | 250 | referenced by URL; no content copied |
 | Bundled third-party skills | 0 | `skills/third-party/` - local copies of upstream `SKILL.md` files |
 
 <!-- counts:end -->

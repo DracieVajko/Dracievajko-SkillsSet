@@ -331,14 +331,7 @@ class IndexerAuthorityTests(BaseTest):
 # (copied from zhaoxuya520/reverse-skill and morluto/rea). These are the only
 # SKILL.md bodies allowed under skills/third-party/. Every other entry there
 # must remain an upstream link only.
-APPROVED_THIRD_PARTY_SKILLS = [
-    'apk-reverse/SKILL.md',
-    'binary-diff/SKILL.md',
-    'ghidra-reverse/SKILL.md',
-    'js-reverse/SKILL.md',
-    'mobile-reverse/SKILL.md',
-    'reverse-engineer-anything/SKILL.md',
-]
+APPROVED_THIRD_PARTY_SKILLS = []
 
 
 class CatalogDataTests(unittest.TestCase):
@@ -377,9 +370,9 @@ class CatalogDataTests(unittest.TestCase):
     def test_items_authorship_partition(self):
         items = self.load('items.json')
         counts = Counter(i['authorship'] for i in items)
-        self.assertEqual(len(items), 268)
-        self.assertEqual(counts['link-only'], 245)
-        self.assertEqual(counts['original'], 23)
+        self.assertEqual(len(items), 275)
+        self.assertEqual(counts['link-only'], 250)
+        self.assertEqual(counts['original'], 25)
         self.assertEqual(set(counts), {'link-only', 'original'})
 
     def test_link_file_counts(self):
@@ -387,9 +380,9 @@ class CatalogDataTests(unittest.TestCase):
                   if u.strip() and not u.strip().startswith('#')]
         pinned = [u for u in (self.links / 'pinned-links.txt').read_text(encoding='utf-8').splitlines()
                   if u.strip() and not u.strip().startswith('#')]
-        self.assertEqual(len(stable), 200)
+        self.assertEqual(len(stable), 205)
         self.assertEqual(len(pinned), 45)
-        self.assertEqual(len(stable) + len(pinned), 245)
+        self.assertEqual(len(stable) + len(pinned), 250)
 
     def test_catalog_link_urls_match_link_files(self):
         items = self.load('items.json')
@@ -404,7 +397,7 @@ class CatalogDataTests(unittest.TestCase):
     def test_original_catalog_paths_exist(self):
         items = self.load('items.json')
         originals = [i for i in items if i['authorship'] == 'original']
-        self.assertEqual(len(originals), 23)
+        self.assertEqual(len(originals), 25)
         for item in originals:
             path = self.repo / item['local_skill_path']
             self.assertTrue(path.is_file(), item['local_skill_path'])
@@ -413,7 +406,7 @@ class CatalogDataTests(unittest.TestCase):
         """The catalog must not drift from the skills it describes."""
         items = self.load('items.json')
         originals = [i for i in items if i['authorship'] == 'original']
-        self.assertEqual(len(originals), 23)
+        self.assertEqual(len(originals), 25)
         for item in originals:
             path = self.repo / item['local_skill_path']
             frontmatter = self.read_frontmatter(path)
@@ -454,8 +447,7 @@ class CatalogDataTests(unittest.TestCase):
         expected = sorted(APPROVED_THIRD_PARTY_SKILLS)
         self.assertEqual(
             found, expected,
-            'skills/third-party/ must contain exactly the six approved bundled '
-            'SKILL.md bodies and no others: %r' % expected,
+            'skills/third-party/ must contain no bundled SKILL.md bodies: %r' % expected,
         )
 
         # Repository policy has not changed: no skills/adapted/ directory.
@@ -471,7 +463,7 @@ class CatalogDataTests(unittest.TestCase):
 
     def test_docs_index_has_expected_total(self):
         index = (self.repo / 'docs' / 'CATEGORY_INDEX.md').read_text(encoding='utf-8')
-        self.assertIn('Total: **245** references.', index)
+        self.assertIn('Total: **250** references.', index)
         self.assertIn('## Original Local Skills', index)
         self.assertIn('## External Skills (Links Only)', index)
 

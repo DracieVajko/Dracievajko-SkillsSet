@@ -185,7 +185,6 @@ https://raw.githubusercontent.com/balloob/llm-skills/main/home-assistant/SKILL.m
 https://raw.githubusercontent.com/inkeep/open-knowledge-skills/main/skills/starter-packs/knowledge-base/knowledge-base/SKILL.md
 https://raw.githubusercontent.com/ianseddon/cookbook/main/.agents/skills/meal-plan/SKILL.md
 https://raw.githubusercontent.com/jasonkneen/openclicky/main/AppResources/OpenClicky/OpenClickyBundledSkills/spreadsheet/SKILL.md
-https://raw.githubusercontent.com/peteromallet/desloppify/main/desloppify/data/global/SKILL.md
 https://raw.githubusercontent.com/blader/humanizer/main/SKILL.md
 https://raw.githubusercontent.com/HenokCodez/Motion-Studio/main/.agents/skills/workflow4-editor-v1/SKILL.md
 https://raw.githubusercontent.com/hyperb1iss/hyperskills/main/skills/orchestrate/SKILL.md
@@ -198,3 +197,9 @@ https://raw.githubusercontent.com/earthtojake/text-to-cad/main/skills/render/SKI
 https://raw.githubusercontent.com/earthtojake/text-to-cad/main/skills/robot-simulation/SKILL.md
 https://raw.githubusercontent.com/earthtojake/text-to-cad/main/skills/sendcutsend/SKILL.md
 https://raw.githubusercontent.com/erkamyaman/safe-anything/main/skills/safe-anything/SKILL.md
+https://raw.githubusercontent.com/Dvorinka/desloppify/main/desloppify/data/global/SKILL.md
+https://raw.githubusercontent.com/zhaoxuya520/reverse-skill/main/skills/apk-reverse/SKILL.md
+https://raw.githubusercontent.com/zhaoxuya520/reverse-skill/main/skills/binary-diff/SKILL.md
+https://raw.githubusercontent.com/zhaoxuya520/reverse-skill/main/skills/ghidra-reverse/SKILL.md
+https://raw.githubusercontent.com/zhaoxuya520/reverse-skill/main/skills/js-reverse/SKILL.md
+https://raw.githubusercontent.com/zhaoxuya520/reverse-skill/main/skills/mobile-reverse/SKILL.md

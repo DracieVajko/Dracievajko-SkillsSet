@@ -81,10 +81,10 @@ by `scripts/update-category-index.py` - they are never maintained by hand.
 |------|------:|-------|
 | Original skills | 25 | `skills/original/` - authored and maintained here |
 | Bundled third-party skills | 0 | `skills/third-party/` - local copies of upstream `SKILL.md` files |
-| External link-only skills | 245 | referenced by URL; no content copied |
-| Stable-branch links | 200 | `catalog/links/skill-links.txt` |
+| External link-only skills | 250 | referenced by URL; no content copied |
+| Stable-branch links | 205 | `catalog/links/skill-links.txt` |
 | Pinned links | 45 | `catalog/links/pinned-links.txt` |
-| Catalog records | 273 | `catalog/items.json` |
+| Catalog records | 275 | `catalog/items.json` |
 | System prompts | 11 | `prompts/system/` |
 | Personas | 10 | `prompts/personas/` |
 | Image prompts | 4 | `prompts/image/` |

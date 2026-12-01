@@ -22,30 +22,30 @@ Discovered under `skills/original/`.
 
 | Skill | Category | Version | What it is for | Path |
 |-------|----------|---------|----------------|------|
-| `agent-operating-rules` | custom | 1.2.0 | Apply the user's project operating rules: evidence-first work, root-cause fixes, consent-gated git, coverage checklists and test discipline. | [SKILL.md](../skills/original/agent-operating-rules/SKILL.md) |
-| `agent-skill-security-audit` | security | 1.0.0 | Audits AI agent skills, plugins, MCP servers and agent configurations for prompt injection, excessive permissions, data exfiltration, supply-chain risk and provenance problems. Uses SkillSpector and SkillEvaluator where available; never executes untrusted skills during static inspection. | [SKILL.md](../skills/original/agent-skill-security-audit/SKILL.md) |
-| `beyond-vibe-coding-autonomous-development` | development | 1.0.0 | Practical skill for AI-era software development based on Addy Osmani's 'Beyond Vibe Coding' — intent-driven workflows, prompt engineering, the 70% problem, code review/refinement, AI prototyping, autonomous agents, and production-ready AI-assisted engineering. | [SKILL.md](../skills/original/beyond-vibe-coding-autonomous-development/SKILL.md) |
+| `agent-operating-rules` | custom | 1.3.0 | Project operating rules: evidence-first work, root-cause fixes, consent-gated git, coverage checklists, test discipline. | [SKILL.md](../skills/original/agent-operating-rules/SKILL.md) |
+| `agent-skill-security-audit` | security | 1.0.0 | Audit AI skills/plugins/MCP for prompt injection, perms, exfil, supply-chain. Static only. | [SKILL.md](../skills/original/agent-skill-security-audit/SKILL.md) |
+| `beyond-vibe-coding-autonomous-development` | development | 1.1.0 | AI-era software development: intent-driven workflows, prompting, the 70% problem, review/refinement, prototyping, autonomous agents, production readiness. | [SKILL.md](../skills/original/beyond-vibe-coding-autonomous-development/SKILL.md) |
 | `book-to-skill` | knowledge | 1.0.0 | Convert a book or article into a reusable skill using AI and web data. | [SKILL.md](../skills/original/book-to-skill/SKILL.md) |
 | `detailed-source-rewrite-guide` | documents | 1.0.0 | Rewrite a source document (e.g., article, research paper) into a structured, step-by-step guide using AI. | [SKILL.md](../skills/original/detailed-source-rewrite-guide/SKILL.md) |
 | `document-editing-general` | development | 1.0.0 | General-purpose skill for creating, reading, editing and managing documents (markdown, text, code, etc.) in an editor panel. | [SKILL.md](../skills/original/document-editing-general/SKILL.md) |
 | `enable-wake-on-lan-and-auto-shutdown-on-network-loss-for-ras` | engineering-3d | 1.0.0 | Enable Wake-on-LAN and auto-shutdown on network loss for Raspberry Pi. | [SKILL.md](../skills/original/enable-wake-on-lan-and-auto-shutdown-on-network-loss-for-ras/SKILL.md) |
 | `fix-inconclusive-skills` | development | 1.0.0 | Identify and fix skills marked as inconclusive due to missing tools or other issues. | [SKILL.md](../skills/original/fix-inconclusive-skills/SKILL.md) |
-| `focus-my-energy` | productivity | 1.0.0 | Use when the user asks what to work on next, wants to prioritize or sequence tasks by energy or mental bandwidth, feels tired, fried, or overwhelmed, or wants to set up an energy profile. Classifies tasks from their prompt or connected Workspace apps by cognitive demand and recommends one clear action matched to their state. Do NOT trigger for calendar booking, medical advice, meeting briefs (use prep-for-meetings), decision panels (use get-more-perspectives), or drafting (use match-my-writing-style). | [SKILL.md](../skills/original/focus-my-energy/SKILL.md) |
-| `frontend-design-resources` | design | 1.0.0 | Use when building or refining React UI: animated components/backgrounds from React Bits, or 12k+ shadcn/Tailwind components, templates and themes from 21st.dev. | [SKILL.md](../skills/original/frontend-design-resources/SKILL.md) |
+| `focus-my-energy` | productivity | 1.1.0 | Prioritize tasks by cognitive demand and recommend one action matched to current energy. Use when asked what to do next, tired/overwhelmed, or setting an energy profile. Not for scheduling, medical advice, meeting briefs, decision panels or drafting. | [SKILL.md](../skills/original/focus-my-energy/SKILL.md) |
+| `frontend-design-resources` | design | 1.1.0 | React UI references: animated components/backgrounds from React Bits; 12k+ shadcn/Tailwind components, templates and themes from 21st.dev. | [SKILL.md](../skills/original/frontend-design-resources/SKILL.md) |
 | `generate-findings-report-from-pipeline-logs` | development | 1.0.0 | Verify that all expected sections and data are present in generated files by comparing logs and output artifacts, and summarize discrepancies. | [SKILL.md](../skills/original/generate-findings-report-from-pipeline-logs/SKILL.md) |
-| `generate-fresh-ideas` | thinking-frameworks | 1.0.0 | Use when the user wants fresh content ideas, creative concepts, or new angles by remixing or repurposing articles, posts, briefs, transcripts, notes, or Google Docs. Generates 5 distinct angles (Contrarian, Personal Story, Data/Evidence, Playbook, What They Missed) rather than summarizing or rephrasing. Do NOT trigger for plain summaries, drafting in the user's voice (use match-my-writing-style), decision panels (use get-more-perspectives), or meeting briefs (use prep-for-meetings). | [SKILL.md](../skills/original/generate-fresh-ideas/SKILL.md) |
-| `get-more-perspectives` | thinking-frameworks | 1.0.0 | Use when the user wants multiple expert perspectives on a decision, strategy, or dilemma, is stuck between options, or wants to customize an advisory panel. Stress-tests choices across 5 lenses (Operator, Skeptic, Visionary, Customer, Finance) with a vote split and synthesized verdict rather than generic pros and cons. Do NOT trigger for factual Q&A, content remixes (use generate-fresh-ideas), meeting briefs (use prep-for-meetings), or task triage (use focus-my-energy). | [SKILL.md](../skills/original/get-more-perspectives/SKILL.md) |
+| `generate-fresh-ideas` | thinking-frameworks | 1.1.0 | Remix articles/posts/briefs/notes into 5 distinct content angles (Contrarian, Personal Story, Data, Playbook, What They Missed). Not for summaries, voice drafting, decision panels or meeting briefs. | [SKILL.md](../skills/original/generate-fresh-ideas/SKILL.md) |
+| `get-more-perspectives` | thinking-frameworks | 1.1.0 | Stress-test a decision across 5 advisor lenses (Operator, Skeptic, Visionary, Customer, Finance) with vote split and verdict. Not for Q&A, remixes, meeting briefs or task triage. | [SKILL.md](../skills/original/get-more-perspectives/SKILL.md) |
 | `github-code-documentation` | development | 1.0.0 | Skill for creating detailed descriptions and high-quality README.md files for scripts and programs intended for GitHub upload, push and commit. Includes coding and 'vibe-coding' rules to maximize efficiency and minimize errors. | [SKILL.md](../skills/original/github-code-documentation/SKILL.md) |
-| `lenswright` | custom | 1.0.0 | Operate Lenswright, a local offline OpenAI-compatible AI server on PC (pc/) and Android (android/). Use for starting/stopping/verifying the server, image generation, edits, inpaint, outpaint, colorize, restore, upscale, OCR, caption, VLM chat, transcription, TTS, realtime ASR, FFmpeg, batch jobs, model downloads, secrets and client setup. Covers endpoints, model IDs, env vars, honest-503 fallbacks and ADB testing. Trigger on Lenswright, port 8101 or 'is the server running'. | [SKILL.md](../skills/original/lenswright/SKILL.md) |
-| `match-my-writing-style` | writing-docs | 1.0.0 | Use when the user asks to draft, reply to, or rewrite emails, messages, posts, memos, or docs in their voice, or to build or update their writing style profile. Infers tone, greetings, sign-offs, and channel registers from sent Gmail and Google Docs so drafts sound like them rather than generic AI prose, even without a style prompt. Do NOT trigger for factual Q&A, code, translation, other personas, content remixes (use generate-fresh-ideas), or meeting briefs (use prep-for-meetings). | [SKILL.md](../skills/original/match-my-writing-style/SKILL.md) |
-| `pen-testing` | custom | 1.0.0 | Guide authorized penetration testing from scoping through recon, scanning, controlled testing and reporting. Refuses targets without written approval. | [SKILL.md](../skills/original/pen-testing/SKILL.md) |
-| `prep-for-meetings` | productivity | 1.0.0 | Use when the user asks to prep for an upcoming meeting, call, or 1:1, or wants to know what they owe or need to know before walking in. Scans connected Calendar, Gmail, Docs, and Tasks for mentions of the user to build a 30-second glance card and TL;DR brief (Must Do, Must Know, Watch Out). Do NOT trigger when an active plugin meeting skill is available in the turn (use plugin:prepare-for-meetings, plugin:meeting-context-builder, or plugin:meeting-prep instead), or for booking calendar events, energy-based task triage (use focus-my-energy), voice-matched drafting (use match-my-writing-style), or decision panels (use get-more-perspectives). | [SKILL.md](../skills/original/prep-for-meetings/SKILL.md) |
-| `project-security-audit` | security | 1.0.0 | Comprehensive security audit for software repositories. Detects technologies, selects appropriate scanners, performs manual security reasoning, and produces structured findings with remediation recommendations. Non-destructive: reports only, never changes code. | [SKILL.md](../skills/original/project-security-audit/SKILL.md) |
-| `repository-hygiene` | development | 1.0.0 | Use when cleaning a repository, preparing a commit, or removing temporary files, generated artifacts or ad-hoc fix scripts. | [SKILL.md](../skills/original/repository-hygiene/SKILL.md) |
+| `lenswright` | custom | 1.0.0 | Operate Lenswright, a local OpenAI-compatible AI server on PC and Android: images, OCR, VLM, audio, FFmpeg, models, jobs. Port 8101. | [SKILL.md](../skills/original/lenswright/SKILL.md) |
+| `match-my-writing-style` | writing-docs | 1.1.0 | Draft/reply/rewrite in the user's voice by inferring tone, greetings, sign-offs and registers from sent Gmail and Docs. Also builds a Voice Card. Not for Q&A, code, translation, remixes or meeting briefs. | [SKILL.md](../skills/original/match-my-writing-style/SKILL.md) |
+| `pen-testing` | custom | 1.1.0 | Authorized penetration testing: scoping, recon, scanning, controlled testing, reporting. Refuses targets without written approval. | [SKILL.md](../skills/original/pen-testing/SKILL.md) |
+| `prep-for-meetings` | productivity | 1.1.0 | Prep for a meeting/1:1: scan Calendar, Gmail, Docs, Tasks for what you owe and need to know; deliver a 30-second glance card + TL;DR (Must Do, Must Know, Watch Out). Not for booking, task triage, drafting or decision panels. | [SKILL.md](../skills/original/prep-for-meetings/SKILL.md) |
+| `project-security-audit` | security | 1.0.0 | Security audit for repos: detect stack, run scanners, manual reasoning, structured findings. Read-only. | [SKILL.md](../skills/original/project-security-audit/SKILL.md) |
+| `repository-hygiene` | development | 1.1.0 | Clean a repository, prepare a commit, remove temporary/generated files and ad-hoc fix scripts. | [SKILL.md](../skills/original/repository-hygiene/SKILL.md) |
 | `testing-skills` | testing | 1.0.0 | Test skills that enforce discipline, compliance and verification using pressure scenarios and rationalization tables. | [SKILL.md](../skills/original/testing-skills/SKILL.md) |
-| `ticktick-tasks` | productivity | 1.1.0 | Manage TickTick tasks, projects, tags, habits, comments and focus through a connected MCP server. | [SKILL.md](../skills/original/ticktick-tasks/SKILL.md) |
+| `ticktick-tasks` | productivity | 1.2.0 | Manage TickTick tasks, projects, tags, habits, comments and focus through a connected MCP server. | [SKILL.md](../skills/original/ticktick-tasks/SKILL.md) |
 | `universal-listing-template` | productivity | 1.0.0 | Generate structured lists (TODO lists, inventory, tables) using AI and file operations. | [SKILL.md](../skills/original/universal-listing-template/SKILL.md) |
-| `write-research-projects` | writing-docs | 2.3.0 | Use for deep research, bachelor-style academic writing, source verification, hardware/software design and build, presentations, and multi-AI workflows. | [SKILL.md](../skills/original/write-research-projects/SKILL.md) |
+| `write-research-projects` | writing-docs | 2.4.0 | Deep research, academic writing, source verification, hardware/software design, experiments, presentations, multi-AI workflows. | [SKILL.md](../skills/original/write-research-projects/SKILL.md) |
 | `yfinance-ai` | investing | 3.0.4 | World-class AI-powered Yahoo Finance integration: 56+ tools for stocks, crypto, forex, commodities and ETFs. | [SKILL.md](../skills/original/yfinance-ai/SKILL.md) |
 
 ## External Skills (Links Only)
@@ -54,7 +54,7 @@ Third-party skills referenced by upstream URL only; no local copy is bundled. So
 
 Entries with a short description have curated metadata in `catalog/items.json`; entries without one are link-only.
 
-Total: **245** references.
+Total: **250** references.
 
 ### Agents365-ai/drawio-skill (1)
 
@@ -63,6 +63,10 @@ Total: **245** references.
 ### DietrichGebert/ponytail (1)
 
 - [`ponytail`](https://raw.githubusercontent.com/DietrichGebert/ponytail/main/skills/ponytail/SKILL.md)
+
+### Dvorinka/desloppify (1)
+
+- [`global`](https://raw.githubusercontent.com/Dvorinka/desloppify/main/desloppify/data/global/SKILL.md)
 
 ### FNOSP/fnos-dsh (1)
 
@@ -417,10 +421,6 @@ Total: **245** references.
 
 - [`impeccable`](https://raw.githubusercontent.com/pbakaus/impeccable/main/.agents/skills/impeccable/SKILL.md)
 
-### peteromallet/desloppify (1)
-
-- [`global`](https://raw.githubusercontent.com/peteromallet/desloppify/main/desloppify/data/global/SKILL.md)
-
 ### robbin/android-adb-control (1)
 
 - [`main`](https://raw.githubusercontent.com/robbin/android-adb-control/main/SKILL.md)
@@ -477,6 +477,14 @@ Total: **245** references.
 ### vercel-labs/skills (1)
 
 - [`find-skills`](https://raw.githubusercontent.com/vercel-labs/skills/main/skills/find-skills/SKILL.md) — Helps users discover and install agent skills when they ask questions like "how do I do X", "find a skill for X", "is there a skill that can...", or express interest in extending capabilities. This skill should be used when the user is looking for functionality that might exist as an installable skill.
+
+### zhaoxuya520/reverse-skill (5)
+
+- [`apk-reverse`](https://raw.githubusercontent.com/zhaoxuya520/reverse-skill/main/skills/apk-reverse/SKILL.md)
+- [`binary-diff`](https://raw.githubusercontent.com/zhaoxuya520/reverse-skill/main/skills/binary-diff/SKILL.md)
+- [`ghidra-reverse`](https://raw.githubusercontent.com/zhaoxuya520/reverse-skill/main/skills/ghidra-reverse/SKILL.md)
+- [`js-reverse`](https://raw.githubusercontent.com/zhaoxuya520/reverse-skill/main/skills/js-reverse/SKILL.md)
+- [`mobile-reverse`](https://raw.githubusercontent.com/zhaoxuya520/reverse-skill/main/skills/mobile-reverse/SKILL.md)
 
 ---
 

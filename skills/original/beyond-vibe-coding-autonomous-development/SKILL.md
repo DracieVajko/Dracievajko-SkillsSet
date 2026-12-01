@@ -1,9 +1,9 @@
 ---
 name: beyond-vibe-coding-autonomous-development
-description: "Practical skill for AI-era software development based on Addy Osmani's 'Beyond Vibe Coding' — intent-driven workflows, prompt engineering, the 70% problem, code review/refinement, AI prototyping, autonomous agents, and production-ready AI-assisted engineering."
-version: 1.0.0
+description: "AI-era software development: intent-driven workflows, prompting, the 70% problem, review/refinement, prototyping, autonomous agents, production readiness."
+version: 1.1.0
 author: DracieVajko
-tags: [ai-assisted-development, vibe-coding, autonomous-agents, prompt-engineering, software-engineering, github-copilot, cursor, claude-code]
+tags: [ai-assisted-development, vibe-coding, autonomous-agents, prompt-engineering, software-engineering]
 category: development
 source_repository: https://github.com/DracieVajko/Dracievajko-SkillsSet
 source_file: skills/original/beyond-vibe-coding-autonomous-development/SKILL.md
@@ -15,48 +15,54 @@ authorship: original
 
 # Beyond Vibe Coding: Autonomous Development
 
-A practical skill for adopting AI coding assistants (GitHub Copilot, Cursor, Claude Code, etc.) in real production work.
+Adopt AI coding assistants in real production work.
 
-## When to Use
+## When to use
 
-- Starting new projects with AI scaffolding.
-- Reviewing, debugging, or hardening AI-generated code.
-- Moving from prototype to production.
-- Setting up autonomous background agents.
-- Establishing team workflows for AI-assisted development.
+New projects with AI scaffolding; reviewing/debugging/hardening AI code;
+prototype→production; autonomous background agents; team AI workflows.
 
 ## Procedure
 
-1. **Assess your position on the AI coding spectrum.** Choose deliberately per task: vibe coding for spikes, prototypes and learning; AI-assisted engineering for production code, security-sensitive areas and long-lived systems.
-2. **Formulate clear intent before prompting.** Write a short spec first: problem, constraints (stack, performance, security, compliance), acceptance criteria, non-goals. Feed this as context, not a one-line prompt.
-3. **Apply structured prompting.** Use role + context + task + constraints + output format; few-shot examples; chain-of-thought ("think step by step"); iterative refinement; negative constraints ("no external dependencies").
-4. **Solve the 70% problem.** AI gets you ~70% there; the remaining 30% (edge cases, integration, testing, hardening) is human engineering. Never commit code you have not read and understood. Run the code before accepting. Write tests first (TDD with AI). Integrate incrementally.
-5. **Review, refactor and own generated code.** Trace implementation to intent; check the majority-problem (AI defaults to common patterns — are they right for your context?); audit readability; use reproduce → isolate → hypothesize → verify → fix for debugging; refactor for maintainability; test at unit, integration and E2E levels.
-6. **Prototype workflow.** Concept → spec (1 page), scaffold with AI, build one vertical slice end-to-end, iterate on feedback, then run a hardening checklist before production (error handling, validation, auth, logging, monitoring, performance budgets, accessibility).
-7. **Production web apps with AI.** Scaffold repo/CI/lint/types/tests; design schema (AI suggests, you decide); define API contracts first (OpenAPI), then generate stubs; AI generates unit tests for business logic, you write integration/E2E; validate with load tests, security scans, accessibility audits.
-8. **Security, maintainability, reliability.** Audit AI code for SQL injection, XSS, path traversal, auth bypass, secrets, insecure defaults, supply-chain risks; run SAST/DAST. Use property-based and mutation testing. Enforce architectural boundaries, document decisions (ADRs), track AI-generated tech debt. Treat AI as a junior developer; you are the senior reviewer.
-9. **Deploy autonomous background agents.** Use for long-running refactors, test generation, dependency upgrades, documentation sync, codebase analysis. Define goal, scope, constraints, success criteria and rollback plan. Use multiple models (planner + coder + reviewer) with human-in-the-loop approval for merges, deletions, external API calls and schema changes. Log all actions; alert on failures; track cost.
-10. **Prepare for the future.** Adopt AI-generated test suites, automated bug reproduction, root-cause analysis; AI-driven UX iteration and accessibility audits; AI for sprint planning and risk identification; express requirements as executable specs. Shift from "code writer" to "intent architect".
+1. Choose position deliberately: vibe coding for spikes/prototypes/learning;
+   AI-assisted engineering for production, security-sensitive and long-lived code.
+2. Write intent first: problem, constraints (stack, performance, security,
+   compliance), acceptance criteria, non-goals. Feed as context, not one line.
+3. Structured prompting: role + context + task + constraints + output format;
+   few-shot; "think step by step"; iterate; negative constraints.
+4. Solve the 70% problem: AI gets ~70%; the last 30% (edge cases, integration,
+   tests, hardening) is human. Never commit unread code; run it; tests first
+   (TDD with AI); integrate incrementally.
+5. Own generated code: trace to intent; check whether common patterns fit your
+   context; audit readability; debug via reproduce → isolate → hypothesize →
+   verify → fix; refactor for maintainability; test unit/integration/E2E.
+6. Prototype: concept → 1-page spec → scaffold → one vertical slice end-to-end →
+   feedback loop → hardening checklist (errors, validation, auth, logging,
+   monitoring, performance, a11y).
+7. Production web: repo/CI/lint/types/tests; schema (AI suggests, you decide);
+   API contracts first (OpenAPI) then stubs; AI unit tests for business logic, you
+   write integration/E2E; load/security/a11y checks.
+8. Security/reliability: audit for SQLi, XSS, traversal, auth bypass, secrets,
+   insecure defaults, supply-chain; SAST/DAST; property-based/mutation testing;
+   enforce architecture boundaries; ADRs; track AI debt. You are the senior
+   reviewer.
+9. Autonomous agents: long refactors, test generation, dependency upgrades, docs
+   sync, analysis. Define goal, scope, constraints, success criteria, rollback.
+   Planner + coder + reviewer; human approval for merges, deletions, external
+   calls, schema changes. Log actions, alert failures, track cost.
+10. Future: AI test suites, bug reproduction, root-cause analysis, UX iteration,
+    a11y audits, sprint planning; executable specs. Shift from code writer to
+    intent architect.
 
 ## Pitfalls
 
-- Treating vibe coding as a replacement for engineering judgment.
-- Accepting AI output without reading — subtle bugs, security holes, unmaintainable code.
-- Skipping the intent/spec phase — "prompt and pray" yields prototype quality.
-- Letting AI choose architecture by default (majority problem).
-- No testing strategy — AI generates happy-path code; you must define edge cases.
-- Over-relying on autonomous agents without guardrails.
-- Ignoring IP/licensing — AI may reproduce copyrighted code.
-- No rollback plan for agent actions.
-- Skill atrophy — if you stop writing code, you lose the ability to review AI output.
+Vibe coding replacing judgment; accepting unread output; skipping intent/spec;
+letting AI pick architecture by default; no test strategy; agents without
+guardrails; ignoring IP/licensing; no rollback; skill atrophy.
 
-## Verification
+## Verify
 
-- You can articulate the difference between vibe coding and AI-assisted engineering and choose per task.
-- Every AI-generated commit passes human read-through, test suite, security scan, lint/type check.
-- You have a documented prompting template (role, context, task, constraints, output format).
-- Prototypes have a hardening checklist before production deployment.
-- Autonomous agents run with defined scope, approval gates, monitoring and cost limits.
-- Team has shared AI usage policy, review standards and sign-off rules.
-- You can debug AI-generated code without asking AI to fix it.
-<!-- END SKILL CONTENT (cleaned) -->
+You can choose vibe vs AI-assisted per task; every AI commit passes human read,
+tests, security scan, lint/types; documented prompting template; prototypes have
+a hardening checklist; agents have scope, approval gates, monitoring, cost limits;
+team has AI policy/review/sign-off; you can debug AI code without AI.
