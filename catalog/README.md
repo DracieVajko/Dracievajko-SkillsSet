@@ -36,12 +36,12 @@ error. It never falls back to an empty collection.
 
 | What | Count | Where |
 |------|------:|-------|
-| Catalog records | 268 | `catalog/items.json` |
+| Catalog records | 273 | `catalog/items.json` |
 | Catalog records with `authorship: original` | 23 |  |
-| Catalog records with `authorship: link-only` | 245 |  |
+| Catalog records with `authorship: link-only` | 250 |  |
 | Stable-branch links | 200 | `catalog/links/skill-links.txt` |
 | Pinned links | 45 | `catalog/links/pinned-links.txt` |
-| Bundled third-party skills | 6 | `skills/third-party/` - local copies of upstream `SKILL.md` files |
+| Bundled third-party skills | 0 | `skills/third-party/` - local copies of upstream `SKILL.md` files |
 
 <!-- counts:end -->
 

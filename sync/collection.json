@@ -290,7 +290,6 @@
       "frontend-design-resources",
       "pcb",
       "print3d",
-      "prism",
       "prism-local",
       "render",
       "robot-simulation",
@@ -1122,43 +1121,6 @@
       "needsNodeModules": false
     },
     {
-      "name": "create-individual-calendar-events-from-earnings-dates-list",
-      "enabled": true,
-      "disabledReason": "",
-      "authorship": "original",
-      "source": {
-        "type": "repo",
-        "repo": "DracieVajko/Dracievajko-SkillsSet",
-        "ref": "master",
-        "path": "skills/original/create-individual-calendar-events-from-earnings-dates-list"
-      },
-      "author": "DracieVajko",
-      "license": "MIT",
-      "install": {
-        "method": "repository-copy",
-        "root": "opencode",
-        "target": "~/.config/opencode/skills"
-      },
-      "harnesses": [
-        "opencode",
-        "agents",
-        "cindy",
-        "claude",
-        "pi",
-        "qwen"
-      ],
-      "machines": [
-        "dracievajko",
-        "randall"
-      ],
-      "sha256": {
-        "dracievajko": "190a460c75c8065dd851b98ac1f409294e653dd8b08c767cb003a500b401c44a",
-        "randall": "190a460c75c8065dd851b98ac1f409294e653dd8b08c767cb003a500b401c44a"
-      },
-      "drift": false,
-      "needsNodeModules": false
-    },
-    {
       "name": "dcf-valuation",
       "enabled": true,
       "disabledReason": "",
@@ -1530,43 +1492,6 @@
       "sha256": {
         "dracievajko": "0ed41a46595044683ca0e7fd6061a80ff16c665aa34577d39119ee718c9f06be",
         "randall": "0ed41a46595044683ca0e7fd6061a80ff16c665aa34577d39119ee718c9f06be"
-      },
-      "drift": false,
-      "needsNodeModules": false
-    },
-    {
-      "name": "ds-note-formatter",
-      "enabled": true,
-      "disabledReason": "",
-      "authorship": "original",
-      "source": {
-        "type": "repo",
-        "repo": "DracieVajko/Dracievajko-SkillsSet",
-        "ref": "master",
-        "path": "skills/original/ds-note-formatter"
-      },
-      "author": "DracieVajko",
-      "license": "MIT",
-      "install": {
-        "method": "repository-copy",
-        "root": "opencode",
-        "target": "~/.config/opencode/skills"
-      },
-      "harnesses": [
-        "opencode",
-        "agents",
-        "cindy",
-        "claude",
-        "pi",
-        "qwen"
-      ],
-      "machines": [
-        "dracievajko",
-        "randall"
-      ],
-      "sha256": {
-        "dracievajko": "16f3c54765d65ac0d1660ea881bf10e7c85bf8455a3f59da7de56cb7bad3f813",
-        "randall": "16f3c54765d65ac0d1660ea881bf10e7c85bf8455a3f59da7de56cb7bad3f813"
       },
       "drift": false,
       "needsNodeModules": false
@@ -2773,6 +2698,43 @@
       "needsNodeModules": false
     },
     {
+      "name": "lenswright",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "original",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/original/lenswright"
+      },
+      "author": "DracieVajko",
+      "license": "MIT",
+      "install": {
+        "method": "repository-copy",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
+        "dracievajko",
+        "randall"
+      ],
+      "sha256": {
+        "dracievajko": "809de7083eb2679c5f59edc0c6deb3758bc54c268d7c8e56df29585a543d612d",
+        "randall": "809de7083eb2679c5f59edc0c6deb3758bc54c268d7c8e56df29585a543d612d"
+      },
+      "drift": false,
+      "needsNodeModules": false
+    },
+    {
       "name": "make-interfaces-feel-better",
       "enabled": true,
       "disabledReason": "",
@@ -3256,41 +3218,6 @@
       ],
       "sha256": {
         "randall": "9c6f0fafac1384ec7335421ee11c506b39ea215b9c30892655ccf80b2022e923"
-      },
-      "drift": false,
-      "needsNodeModules": false
-    },
-    {
-      "name": "prism",
-      "enabled": true,
-      "disabledReason": "",
-      "authorship": "original",
-      "source": {
-        "type": "repo",
-        "repo": "DracieVajko/Dracievajko-SkillsSet",
-        "ref": "master",
-        "path": "skills/original/prism"
-      },
-      "author": "DracieVajko",
-      "license": "MIT",
-      "install": {
-        "method": "repository-copy",
-        "root": "opencode",
-        "target": "~/.config/opencode/skills"
-      },
-      "harnesses": [
-        "opencode",
-        "agents",
-        "cindy",
-        "claude",
-        "pi",
-        "qwen"
-      ],
-      "machines": [
-        "randall"
-      ],
-      "sha256": {
-        "randall": "0fe83ed6f864dad124a239ad2f539d3eb9cc469500088a124c8b40695442fc8e"
       },
       "drift": false,
       "needsNodeModules": false

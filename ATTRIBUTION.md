@@ -13,9 +13,9 @@ The machine-readable catalog (`catalog/items.json`) tracks:
 | What | Count | Where |
 |------|------:|-------|
 | Catalog records with `authorship: original` | 23 |  |
-| Catalog records with `authorship: link-only` | 245 |  |
-| Catalog records | 268 | `catalog/items.json` |
-| Bundled third-party skills | 6 | `skills/third-party/` - local copies of upstream `SKILL.md` files |
+| Catalog records with `authorship: link-only` | 250 |  |
+| Catalog records | 273 | `catalog/items.json` |
+| Bundled third-party skills | 0 | `skills/third-party/` - local copies of upstream `SKILL.md` files |
 
 <!-- counts:end -->
 

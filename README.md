@@ -80,12 +80,12 @@ by `scripts/update-category-index.py` - they are never maintained by hand.
 | What | Count | Where |
 |------|------:|-------|
 | Original skills | 25 | `skills/original/` - authored and maintained here |
-| Bundled third-party skills | 6 | `skills/third-party/` - local copies of upstream `SKILL.md` files |
+| Bundled third-party skills | 0 | `skills/third-party/` - local copies of upstream `SKILL.md` files |
 | External link-only skills | 245 | referenced by URL; no content copied |
 | Stable-branch links | 200 | `catalog/links/skill-links.txt` |
 | Pinned links | 45 | `catalog/links/pinned-links.txt` |
-| Catalog records | 268 | `catalog/items.json` |
-| System prompts | 10 | `prompts/system/` |
+| Catalog records | 273 | `catalog/items.json` |
+| System prompts | 11 | `prompts/system/` |
 | Personas | 10 | `prompts/personas/` |
 | Image prompts | 4 | `prompts/image/` |
 | Instruction modules | 11 | `instructions/modules/` |
@@ -308,8 +308,6 @@ the single-file `AGENTS-combined.md` - not both in the same project.
 | [`github-code-documentation`](skills/original/github-code-documentation/SKILL.md) | Detailed descriptions and high-quality READMEs for scripts and programs published to GitHub |
 | [`detailed-source-rewrite-guide`](skills/original/detailed-source-rewrite-guide/SKILL.md) | Rewrite an article or paper into a structured, step-by-step guide |
 | [`book-to-skill`](skills/original/book-to-skill/SKILL.md) | Convert a book or article into a reusable skill |
-| [`ds-note-formatter`](skills/original/ds-note-formatter/SKILL.md) | Format content for Synology DS Note / Note Station |
-| [`create-individual-calendar-events-from-earnings-dates-list`](skills/original/create-individual-calendar-events-from-earnings-dates-list/SKILL.md) | One calendar event per ticker, with company name and reminder |
 | [`yfinance-ai`](skills/original/yfinance-ai/SKILL.md) | Yahoo Finance integration: stocks, crypto, forex, commodities and ETFs |
 | [`enable-wake-on-lan-and-auto-shutdown-on-network-loss-for-ras`](skills/original/enable-wake-on-lan-and-auto-shutdown-on-network-loss-for-ras/SKILL.md) | Wake-on-LAN and auto-shutdown on network loss for a Raspberry Pi |
 | [`fix-inconclusive-skills`](skills/original/fix-inconclusive-skills/SKILL.md) | Find and fix skills marked as inconclusive because of missing tools |
@@ -330,11 +328,9 @@ the single-file `AGENTS-combined.md` - not both in the same project.
 | **Software engineering** | `beyond-vibe-coding-autonomous-development`, `github-code-documentation`, `document-editing-general`, `enable-wake-on-lan-and-auto-shutdown-on-network-loss-for-ras`, `fix-inconclusive-skills` | `bruno-coder` persona; `coding`, `debugging`, `testing` modules; `coding-agent`, `debugging-agent` profiles |
 | **Architecture** | `get-more-perspectives` (trade-off stress tests) | `atlas-architect` persona; `planning` module; `planning-agent` profile |
 | **Critical thinking** | `get-more-perspectives`, `generate-fresh-ideas` | `victor-thinker` persona; `thinking-frameworks` external skill category |
-| **Writing** | `match-my-writing-style`, `detailed-source-rewrite-guide`, `ds-note-formatter` | `elias-writer` persona |
+| **Writing** | `match-my-writing-style`, `detailed-source-rewrite-guide` | `elias-writer` persona |
 | **Decision-making** | `get-more-perspectives`, `focus-my-energy` | `marcus-advisor` persona |
-| **Financial analysis** | `yfinance-ai`, `create-individual-calendar-events-from-earnings-dates-list` | `adrian-investor` persona; `investing` module; `investing-agent` profile; day-trader external skills (link-only) |
 | **Security and penetration testing** | `pen-testing` | `security` module |
-| **Task management and productivity** | `ticktick-tasks`, `universal-listing-template`, `focus-my-energy`, `prep-for-meetings`, `match-my-writing-style`, `ds-note-formatter`, `create-individual-calendar-events-from-earnings-dates-list` | `jericho-chef` persona for cooking and meal planning |
 | **Repository upkeep** | `repository-hygiene`, `agent-operating-rules`, `testing-skills`, `fix-inconclusive-skills`, `generate-findings-report-from-pipeline-logs` | `repository-hygiene.md` system prompt |
 
 External link-only skills extend these areas - the `deep-research` link for
