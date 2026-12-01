@@ -1,6 +1,6 @@
 ---
 name: agent-skill-security-audit
-description: Audits AI agent skills, plugins, MCP servers and agent configurations for prompt injection, excessive permissions, data exfiltration, supply-chain risk and provenance problems. Uses SkillSpector and SkillEvaluator where available; never executes untrusted skills during static inspection.
+description: Audit AI skills/plugins/MCP for prompt injection, perms, exfil, supply-chain. Static only.
 version: 1.0.0
 author: DracieVajko
 tags: [security, ai-agents, skills, plugins, mcp, prompt-injection, supply-chain]

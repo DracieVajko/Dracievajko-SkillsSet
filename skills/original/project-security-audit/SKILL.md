@@ -1,6 +1,6 @@
 ---
 name: project-security-audit
-description: "Comprehensive security audit for software repositories. Detects technologies, selects appropriate scanners, performs manual security reasoning, and produces structured findings with remediation recommendations. Non-destructive: reports only, never changes code."
+description: "Security audit for repos: detect stack, run scanners, manual reasoning, structured findings. Read-only."
 version: 1.0.0
 author: DracieVajko
 tags: [security, audit, appsec, sast, sca, secrets, configuration, threat-modeling]
