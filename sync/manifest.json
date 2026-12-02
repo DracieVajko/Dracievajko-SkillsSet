@@ -1152,7 +1152,7 @@
       "authorship": "third-party",
       "source": {
         "type": "github",
-        "repo": "Dvorinka/desloppify",
+        "repo": "peteromallet/desloppify",
         "ref": "main",
         "path": "desloppify/data/global"
       },
@@ -1160,7 +1160,7 @@
       "license": "",
       "sizeKB": 0,
       "needsNodeModules": false,
-      "sha256": "16f16e626af554bb7eef7d062c0051c7d5a68d3bb14c3f28305ce3db9ffab2e0",
+      "sha256": "8a8ad97d4299f476205d68c84368235722007c3f76f336f9ec021efa96f4cacb",
       "machines": [
         "dracievajko",
         "randall"
@@ -1780,7 +1780,7 @@
       "license": "MIT",
       "sizeKB": 0,
       "needsNodeModules": true,
-      "sha256": "804a119e924ac30295b298213e0b71b3e38b2667b8ef4fb7b69e9246369b9045",
+      "sha256": "3013910ef5433dab12f0d2b86d9cf9e3421a253ef986518a68ef07aa29629bdc",
       "machines": [
         "dracievajko",
         "randall"
@@ -1820,7 +1820,7 @@
       "license": "",
       "sizeKB": 0,
       "needsNodeModules": false,
-      "sha256": "12d15997482e6d0734c5f2dcc4f62cea7bcba19953940214cffa5c6a7758aa93",
+      "sha256": "7c06f7835f0aecb31f5a76e80d33db2703679c44e4a93fdf3af6d180f2b7465a",
       "machines": [
         "dracievajko",
         "randall"
@@ -2259,7 +2259,7 @@
       "license": "",
       "sizeKB": 0,
       "needsNodeModules": false,
-      "sha256": "e3d25af74fc3d8d0961569e5c4579ec67d683d49ccb81b45cb5de9e8561c349b",
+      "sha256": "554817f8535aba08f642b0ee3e8bc81bc3046cf82c2afb9fd1ce85a7fd07b471",
       "machines": [
         "dracievajko",
         "randall"
@@ -2299,7 +2299,7 @@
       "license": "",
       "sizeKB": 0,
       "needsNodeModules": false,
-      "sha256": "5a7d5a4306d94538c371c936bc4f543a7158d99ed1d7cc1d892a4050da2b7372",
+      "sha256": "fa08a3d91216403536b9b1ac70d160be6edc28c9497e0b55eddd32f7bb14195f",
       "machines": [
         "dracievajko",
         "randall"
@@ -2319,7 +2319,7 @@
       "license": "",
       "sizeKB": 0,
       "needsNodeModules": false,
-      "sha256": "5a4d53468dcd126e68ece2bdcb81d5e2e355becbc3678301b1fd0573de1f5e07",
+      "sha256": "2d76570363526eabe93f0d073204d34c28eede931485967bc10bab9f4f56ca44",
       "machines": [
         "dracievajko",
         "randall"
@@ -2779,7 +2779,7 @@
       "license": "Free for personal and commercial use; see LICENSE.txt (no redistribution of the library itself)",
       "sizeKB": 0,
       "needsNodeModules": false,
-      "sha256": "8e7ee74377ce03d73fdc1de00c178f63f7a9d2993fd537ce46fd651402d593a5",
+      "sha256": "0fefc70a1254b1945f28f841d73ff6438d21eff937a908e9f96be2f403a76706",
       "machines": [
         "dracievajko",
         "randall"
