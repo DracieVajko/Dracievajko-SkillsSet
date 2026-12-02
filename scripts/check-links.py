@@ -21,6 +21,7 @@ from __future__ import annotations
 import argparse
 import concurrent.futures
 import sys
+import time
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -30,6 +31,9 @@ LINK_FILES = ('skill-links.txt', 'pinned-links.txt')
 USER_AGENT = 'DracieVajko-SkillsSet-LinkCheck/1.0 (+https://github.com/DracieVajko/Dracievajko-SkillsSet)'
 WARNING_CODES = {403, 429}
 ALLOWED_SCHEMES = frozenset({'http', 'https'})
+TRANSIENT_CODES = {429, 500, 502, 503, 504}
+TRANSIENT_RETRIES = 2
+TRANSIENT_BACKOFF_SECONDS = 1.5
 
 
 def read_links(root: Path) -> list[tuple[str, str]]:
@@ -50,7 +54,8 @@ def check_url(url: str, timeout: float) -> tuple[str, int | None, str]:
     """Request one URL and return (url, status, error).
 
     Only http and https URLs are requested; any other scheme is reported as an
-    unsupported scheme without touching the network.
+    unsupported scheme without touching the network. Transient HTTP/network
+    failures are retried a small number of times to reduce flakiness.
     """
     scheme = urllib.parse.urlparse(url).scheme.lower()
     if scheme not in ALLOWED_SCHEMES:
@@ -60,17 +65,29 @@ def check_url(url: str, timeout: float) -> tuple[str, int | None, str]:
         url,
         headers={'User-Agent': USER_AGENT, 'Range': 'bytes=0-0'},
     )
-    try:
-        # nosec B310 - the scheme is validated against ALLOWED_SCHEMES above,
-        # so only http and https URLs ever reach the network layer.
-        with urllib.request.urlopen(request, timeout=timeout) as response:
-            return url, response.status, ''
-    except urllib.error.HTTPError as exc:
-        return url, exc.code, str(exc)
-    except urllib.error.URLError as exc:
-        return url, None, str(exc.reason)
-    except Exception as exc:  # network stack and malformed URL failures
-        return url, None, str(exc)
+    last_status: int | None = None
+    last_error = ''
+    attempts = TRANSIENT_RETRIES + 1
+    for attempt in range(attempts):
+        try:
+            # nosec B310 - the scheme is validated against ALLOWED_SCHEMES above,
+            # so only http and https URLs ever reach the network layer.
+            with urllib.request.urlopen(request, timeout=timeout) as response:
+                return url, response.status, ''
+        except urllib.error.HTTPError as exc:
+            last_status, last_error = exc.code, str(exc)
+            if exc.code not in TRANSIENT_CODES or attempt == attempts - 1:
+                return url, exc.code, str(exc)
+        except urllib.error.URLError as exc:
+            last_status, last_error = None, str(exc.reason)
+            if attempt == attempts - 1:
+                return url, None, str(exc.reason)
+        except Exception as exc:  # network stack and malformed URL failures
+            last_status, last_error = None, str(exc)
+            if attempt == attempts - 1:
+                return url, None, str(exc)
+        time.sleep(TRANSIENT_BACKOFF_SECONDS * (attempt + 1))
+    return url, last_status, last_error
 
 
 def collect_results(

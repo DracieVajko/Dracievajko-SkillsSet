@@ -108,16 +108,16 @@ Total: **245** references.
 ### Jeffallan/claude-skills (12)
 
 - [`code-documenter`](https://raw.githubusercontent.com/Jeffallan/claude-skills/02b05028ba6c93f7aed45314b15c0dd5abead9d6/skills/code-documenter/SKILL.md) — Generates, formats, and validates technical documentation — including docstrings, OpenAPI/Swagger specs, JSDoc annotations, doc portals, and user guides. Use when adding docstrings to functions or classes, creating API documentation, building documentation sites, or writing tutorials and user guides. Invoke for OpenAPI/Swagger specs, JSDoc, doc portals, getting started guides.
-- [`embedded-systems`](https://raw.githubusercontent.com/Jeffallan/claude-skills/main/skills/embedded-systems/SKILL.md)
-- [`fastapi-expert`](https://raw.githubusercontent.com/Jeffallan/claude-skills/main/skills/fastapi-expert/SKILL.md)
+- [`embedded-systems`](https://raw.githubusercontent.com/Jeffallan/claude-skills/main/plugin/skills/embedded-systems/SKILL.md)
+- [`fastapi-expert`](https://raw.githubusercontent.com/Jeffallan/claude-skills/main/plugin/skills/fastapi-expert/SKILL.md)
 - [`fine-tuning-expert`](https://raw.githubusercontent.com/Jeffallan/claude-skills/02b05028ba6c93f7aed45314b15c0dd5abead9d6/skills/fine-tuning-expert/SKILL.md) — Use when fine-tuning LLMs, training custom models, or adapting foundation models for specific tasks. Invoke for configuring LoRA/QLoRA adapters, preparing JSONL training datasets, setting hyperparameters for fine-tuning runs, adapter training, transfer learning, finetuning with Hugging Face PEFT, OpenAI fine-tuning, instruction tuning, RLHF, DPO, or quantizing and deploying fine-tuned models. Trigger terms include: LoRA, QLoRA, PEFT, finetuning, fine-tuning, adapter tuning, LLM training, model training, custom model.
-- [`pandas-pro`](https://raw.githubusercontent.com/Jeffallan/claude-skills/main/skills/pandas-pro/SKILL.md)
-- [`playwright-expert`](https://raw.githubusercontent.com/Jeffallan/claude-skills/main/skills/playwright-expert/SKILL.md)
-- [`python-pro`](https://raw.githubusercontent.com/Jeffallan/claude-skills/main/skills/python-pro/SKILL.md)
-- [`rag-architect`](https://raw.githubusercontent.com/Jeffallan/claude-skills/main/skills/rag-architect/SKILL.md)
-- [`security-reviewer`](https://raw.githubusercontent.com/Jeffallan/claude-skills/main/skills/security-reviewer/SKILL.md)
-- [`test-master`](https://raw.githubusercontent.com/Jeffallan/claude-skills/main/skills/test-master/SKILL.md)
-- [`typescript-pro`](https://raw.githubusercontent.com/Jeffallan/claude-skills/main/skills/typescript-pro/SKILL.md)
+- [`pandas-pro`](https://raw.githubusercontent.com/Jeffallan/claude-skills/main/plugin/skills/pandas-pro/SKILL.md)
+- [`playwright-expert`](https://raw.githubusercontent.com/Jeffallan/claude-skills/main/plugin/skills/playwright-expert/SKILL.md)
+- [`python-pro`](https://raw.githubusercontent.com/Jeffallan/claude-skills/main/plugin/skills/python-pro/SKILL.md)
+- [`rag-architect`](https://raw.githubusercontent.com/Jeffallan/claude-skills/main/plugin/skills/rag-architect/SKILL.md)
+- [`security-reviewer`](https://raw.githubusercontent.com/Jeffallan/claude-skills/main/plugin/skills/security-reviewer/SKILL.md)
+- [`test-master`](https://raw.githubusercontent.com/Jeffallan/claude-skills/main/plugin/skills/test-master/SKILL.md)
+- [`typescript-pro`](https://raw.githubusercontent.com/Jeffallan/claude-skills/main/plugin/skills/typescript-pro/SKILL.md)
 - [`wordpress-pro`](https://raw.githubusercontent.com/Jeffallan/claude-skills/02b05028ba6c93f7aed45314b15c0dd5abead9d6/skills/wordpress-pro/SKILL.md) — Develops custom WordPress themes and plugins, creates and registers Gutenberg blocks and block patterns, configures WooCommerce stores, implements WordPress REST API endpoints, applies security hardening (nonces, sanitization, escaping, capability checks), and optimizes performance through caching and query tuning. Use when building WordPress themes, writing plugins, customizing Gutenberg blocks, extending WooCommerce, working with ACF, using the WordPress REST API, applying hooks and filters, or improving WordPress performance and security.
 
 ### JetBrains/skills (1)
