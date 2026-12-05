@@ -1,6 +1,6 @@
 # Skill Quality Review — Prioritized Improvements
 
-*Review date: 2026-11-12. Scope: all 23 original skills under `skills/original/`, plus the skill tooling.*
+*Historical review dated 2026-11-12. Scope at that time: 23 original skills under `skills/original/` plus the skill tooling. Current counts and descriptions are in [`skills/AGENT-NAVIGATION.md`](../skills/AGENT-NAVIGATION.md) and [`docs/CATEGORY_INDEX.md`](CATEGORY_INDEX.md).*
 
 ## Method
 

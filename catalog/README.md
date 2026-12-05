@@ -4,11 +4,11 @@ Canonical structured catalog of this collection.
 
 ## Contents
 
-- `items.json` - 268 records: 23 original skills and 245 external skills.
+- `items.json` - 275 records: 25 original skills and 250 external skills.
   Each record includes name, category, repository, upstream URL, authorship,
   license and verification status.
 - `links/` - authoritative plain URL lists for external skills.
-  - `skill-links.txt` - 200 stable-branch links.
+  - `skill-links.txt` - 205 stable-branch links.
   - `pinned-links.txt` - 45 pinned commit/release links.
   - `README.md` - provenance and verification note.
 
@@ -52,8 +52,9 @@ part of the link-only count.
 
 ## Link Verification
 
-All 245 external URLs returned HTTP 200 when checked on 2026-11-12; the nine
-text-to-cad and safe-anything links were checked again on 2026-11-23. The check
+All 250 external URLs returned HTTP 200 when checked on 2026-11-12; the nine
+text-to-cad and safe-anything links were checked again on 2026-11-23 and the
+nine Jeffallan links after their upstream move on 2026-12-01. The check
 covers URL availability only. It does not verify upstream content, license,
 security or runtime compatibility.
 

@@ -3,41 +3,45 @@
 This directory separates what this repository authors from what it
 references. Two kinds live here, always clearly labeled:
 
-- `original/` - skills authored and maintained in this repository (**24**)
-- `third-party/` - upstream skills referenced by link only (**236**). No
-  upstream code is bundled except the six reverse-engineering skills copied
-  from `zhaoxuya520/reverse-skill` and `morluto/rea` at your request; see
-  [`third-party/README.md`](third-party/README.md).
+- `original/` - skills authored and maintained in this repository (**25**)
+- `third-party/` - upstream skills referenced by link only (**250**). No
+  upstream code is bundled; see [`third-party/README.md`](third-party/README.md).
 
 ## Original Skills (authored by DracieVajko)
 
-These are the skills written and versioned in this repository. To use one,
-copy its folder into your agent's skill directory.
+These are the skills written and versioned in this repository. To use one
+without installing, open its `SKILL.md` and follow the body; the **task-to-skill
+decision table** for repository-only agents is
+[`AGENT-NAVIGATION.md`](AGENT-NAVIGATION.md). To install locally, copy the folder
+into your agent's skill directory.
 
 | Skill | Purpose | Path |
 |-------|---------|------|
-| `ticktick-tasks` | Manage TickTick tasks, projects, habits and focus via MCP | [`SKILL.md`](original/ticktick-tasks/SKILL.md) |
-| `write-research-projects` | Deep research, academic writing, source verification and complex projects | [`SKILL.md`](original/write-research-projects/SKILL.md) |
-| `pen-testing` | Authorized penetration testing methodology: scope gate, recon, scan, controlled testing, blast radius, report | [`SKILL.md`](original/pen-testing/SKILL.md) |
-| `agent-operating-rules` | Evidence-first project workflow: consent-gated git, root-cause fixes, verification, coverage checklists and test discipline | [`SKILL.md`](original/agent-operating-rules/SKILL.md) |
-| `repository-hygiene` | Repository cleanup: classification, temporary files, generated artifacts, secrets and commit preparation | [`SKILL.md`](original/repository-hygiene/SKILL.md) |
-| `beyond-vibe-coding-autonomous-development` | Practical skill for AI-era software development based on Addy Osmani's 'Beyond Vibe Coding' — intent-driven workflows, prompt engineering, the 70% problem, code review/refinement, AI prototyping, autonomous agents, and production-ready AI-assisted engineering. | [`SKILL.md`](original/beyond-vibe-coding-autonomous-development/SKILL.md) |
-| `document-editing-general` | General-purpose skill for creating, reading, editing and managing documents (markdown, text, code, etc.) in an editor panel. | [`SKILL.md`](original/document-editing-general/SKILL.md) |
-| `github-code-documentation` | Skill for creating detailed descriptions and high-quality README.md files for scripts and programs intended for GitHub upload, push and commit. Includes coding and 'vibe-coding' rules to maximize efficiency and minimize errors. | [`SKILL.md`](original/github-code-documentation/SKILL.md) |
-| `fix-inconclusive-skills` | Identify and fix skills marked as inconclusive due to missing tools or other issues. | [`SKILL.md`](original/fix-inconclusive-skills/SKILL.md) |
-| `generate-findings-report-from-pipeline-logs` | Verify that all expected sections and data are present in generated files by comparing logs and output artifacts, and summarize discrepancies. | [`SKILL.md`](original/generate-findings-report-from-pipeline-logs/SKILL.md) |
-| `testing-skills` | Test skills that enforce discipline, compliance and verification using pressure scenarios and rationalization tables. | [`SKILL.md`](original/testing-skills/SKILL.md) |
-| `yfinance-ai` | World-class AI-powered Yahoo Finance integration: 56+ tools for stocks, crypto, forex, commodities and ETFs. | [`SKILL.md`](original/yfinance-ai/SKILL.md) |
-| `book-to-skill` | Convert a book or article into a reusable skill using AI and web data. | [`SKILL.md`](original/book-to-skill/SKILL.md) |
-| `universal-listing-template` | Generate structured lists (TODO lists, inventory, tables) using AI and file operations. | [`SKILL.md`](original/universal-listing-template/SKILL.md) |
-| `enable-wake-on-lan-and-auto-shutdown-on-network-loss-for-ras` | Enable Wake-on-LAN and auto-shutdown on network loss for Raspberry Pi. | [`SKILL.md`](original/enable-wake-on-lan-and-auto-shutdown-on-network-loss-for-ras/SKILL.md) |
-| `detailed-source-rewrite-guide` | Rewrite a source document (e.g., article, research paper) into a structured, step-by-step guide using AI. | [`SKILL.md`](original/detailed-source-rewrite-guide/SKILL.md) |
-| `focus-my-energy` | Classify tasks by cognitive demand and recommend what to work on now based on energy level | [`SKILL.md`](original/focus-my-energy/SKILL.md) |
-| `generate-fresh-ideas` | Remix source material into five distinct creative content angles | [`SKILL.md`](original/generate-fresh-ideas/SKILL.md) |
-| `get-more-perspectives` | Stress-test decisions across a five-advisor panel | [`SKILL.md`](original/get-more-perspectives/SKILL.md) |
-| `match-my-writing-style` | Draft, reply or rewrite in the user's authentic voice from Gmail/Docs samples | [`SKILL.md`](original/match-my-writing-style/SKILL.md) |
-| `prep-for-meetings` | Pre-meeting brief and 30-second glance card from Workspace sources | [`SKILL.md`](original/prep-for-meetings/SKILL.md) |
-| `frontend-design-resources` | Curated React UI reference sites: React Bits (animated components/backgrounds) and 21st.dev (12k+ shadcn/Tailwind components, templates, themes) | [`SKILL.md`](original/frontend-design-resources/SKILL.md) |
+| `agent-operating-rules` | Evidence-first work, consent-gated git, verification | [`SKILL.md`](original/agent-operating-rules/SKILL.md) |
+| `agent-skill-security-audit` | Static audit of skills/plugins/MCP for injection, permissions and exfiltration | [`SKILL.md`](original/agent-skill-security-audit/SKILL.md) |
+| `beyond-vibe-coding-autonomous-development` | AI-era software development: intent, prompts, 70% problem, review, prototyping | [`SKILL.md`](original/beyond-vibe-coding-autonomous-development/SKILL.md) |
+| `book-to-skill` | Convert a book or article into a reusable skill | [`SKILL.md`](original/book-to-skill/SKILL.md) |
+| `detailed-source-rewrite-guide` | Rewrite a source into a structured step-by-step guide | [`SKILL.md`](original/detailed-source-rewrite-guide/SKILL.md) |
+| `document-editing-general` | Create/read/edit documents in an editor panel | [`SKILL.md`](original/document-editing-general/SKILL.md) |
+| `enable-wake-on-lan-and-auto-shutdown-on-network-loss-for-ras` | Raspberry Pi Wake-on-LAN and auto-shutdown | [`SKILL.md`](original/enable-wake-on-lan-and-auto-shutdown-on-network-loss-for-ras/SKILL.md) |
+| `fix-inconclusive-skills` | Fix skills marked inconclusive due to missing tools | [`SKILL.md`](original/fix-inconclusive-skills/SKILL.md) |
+| `focus-my-energy` | Prioritize by cognitive demand and current energy | [`SKILL.md`](original/focus-my-energy/SKILL.md) |
+| `frontend-design-resources` | React UI references: React Bits and 21st.dev | [`SKILL.md`](original/frontend-design-resources/SKILL.md) |
+| `generate-findings-report-from-pipeline-logs` | Verify generated files against pipeline logs | [`SKILL.md`](original/generate-findings-report-from-pipeline-logs/SKILL.md) |
+| `generate-fresh-ideas` | Remix source material into five creative angles | [`SKILL.md`](original/generate-fresh-ideas/SKILL.md) |
+| `get-more-perspectives` | Stress-test a decision with five advisor lenses | [`SKILL.md`](original/get-more-perspectives/SKILL.md) |
+| `github-code-documentation` | READMEs and technical documentation for scripts/programs | [`SKILL.md`](original/github-code-documentation/SKILL.md) |
+| `lenswright` | Local OpenAI-compatible AI server (images, OCR, VLM, audio) | [`SKILL.md`](original/lenswright/SKILL.md) |
+| `match-my-writing-style` | Draft/reply in the user's authentic voice | [`SKILL.md`](original/match-my-writing-style/SKILL.md) |
+| `pen-testing` | Authorized penetration testing with a written scope | [`SKILL.md`](original/pen-testing/SKILL.md) |
+| `prep-for-meetings` | Pre-meeting brief from Calendar/Gmail/Docs/Tasks | [`SKILL.md`](original/prep-for-meetings/SKILL.md) |
+| `project-security-audit` | Read-only repository security audit with scanners | [`SKILL.md`](original/project-security-audit/SKILL.md) |
+| `repository-hygiene` | Cleanup, temporary files, commit preparation | [`SKILL.md`](original/repository-hygiene/SKILL.md) |
+| `testing-skills` | Test discipline/compliance/verification skills | [`SKILL.md`](original/testing-skills/SKILL.md) |
+| `ticktick-tasks` | TickTick tasks via MCP | [`SKILL.md`](original/ticktick-tasks/SKILL.md) |
+| `universal-listing-template` | Structured TODO/inventory/table lists | [`SKILL.md`](original/universal-listing-template/SKILL.md) |
+| `write-research-projects` | Deep research, academic writing, source verification | [`SKILL.md`](original/write-research-projects/SKILL.md) |
+| `yfinance-ai` | Yahoo Finance data (stocks, crypto, forex, ETFs) | [`SKILL.md`](original/yfinance-ai/SKILL.md) |
 
 Install all original skills (OpenCode):
 
@@ -56,7 +60,7 @@ cp -r skills/original/repository-hygiene ~/.config/opencode/skills/
 
 ## Third-Party Skills (links only)
 
-236 upstream skills are referenced by URL only. Their content is never
+250 upstream skills are referenced by URL only. Their content is never
 copied here, so licenses and provenance stay with the upstream owners.
 
 - Curated list with purpose and license: [`third-party/README.md`](third-party/README.md)

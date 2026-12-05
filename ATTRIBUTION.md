@@ -1,8 +1,8 @@
 # Attribution and Licensing
 
 This is a personal curated collection of AI-agent resources. It contains
-original work, links to third-party work, and six bundled third-party
-reverse-engineering skill copies kept under `skills/third-party/`.
+original work and links to third-party work. Third-party skills are referenced
+by URL only; no third-party skill bodies are bundled in this repository.
 
 ## Authorship
 
@@ -19,49 +19,52 @@ The machine-readable catalog (`catalog/items.json`) tracks:
 
 <!-- counts:end -->
 
-In addition to the catalog records, **6 reverse-engineering skills are bundled**
-as local copies under `skills/third-party/` (from `zhaoxuya520/reverse-skill`
-and `morluto/rea`). They are tracked by the skills tooling test and documented
-in `skills/third-party/README.md`, but are not link-only catalog records.
-Their upstream MIT notices are reproduced in
-[docs/THIRD-PARTY-LICENSES.md](docs/THIRD-PARTY-LICENSES.md).
+All third-party skills, including the six reverse-engineering skills that were
+once bundled locally, are now link-only catalog records pointing at their
+original repositories (including `zhaoxuya520/reverse-skill` and `morluto/rea`).
+No third-party skill body is stored here; upstream licenses stay with their
+owners and are listed in `skills/third-party/README.md`.
 
 ## Original Skills
 
+All 25 authored skills are MIT (© 2026 DracieVajko). Their current descriptions
+and paths are generated from frontmatter in
+[`skills/AGENT-NAVIGATION.md`](skills/AGENT-NAVIGATION.md) and
+[`docs/CATEGORY_INDEX.md`](docs/CATEGORY_INDEX.md).
+
 | Skill | What it is for | Author | License |
 |-------|----------------|--------|---------|
-| `ticktick-tasks` | Manage TickTick tasks, projects, habits and focus via MCP | DracieVajko | MIT |
-| `write-research-projects` | Deep research, academic writing, source verification and complex projects | DracieVajko | MIT |
-| `pen-testing` | Authorized penetration testing methodology: scope gate, recon, scan, controlled testing, blast radius, report | DracieVajko | MIT |
-| `agent-operating-rules` | Evidence-first project workflow: consent-gated git, root-cause fixes, verification, coverage checklists and test discipline | DracieVajko | MIT |
-| `repository-hygiene` | Repository cleanup: classification, temporary files, generated artifacts, secrets and commit preparation | DracieVajko | MIT |
-| `beyond-vibe-coding-autonomous-development` | Practical skill for AI-era software development based on Addy Osmani's 'Beyond Vibe Coding' — intent-driven workflows, prompt engineering, the 70% problem, code review/refinement, AI prototyping, autonomous agents, and production-ready AI-assisted engineering. | DracieVajko | MIT |
-| `document-editing-general` | General-purpose skill for creating, reading, editing and managing documents (markdown, text, code, etc.) in an editor panel. | DracieVajko | MIT |
-| `github-code-documentation` | Skill for creating detailed descriptions and high-quality README.md files for scripts and programs intended for GitHub upload, push and commit. Includes coding and 'vibe-coding' rules to maximize efficiency and minimize errors. | DracieVajko | MIT |
-| `create-individual-calendar-events-from-earnings-dates-list` | Create individual calendar events from an earnings dates list, one event per ticker with company name and reminder. | DracieVajko | MIT |
-| `ds-note-formatter` | Format content for Synology DS Note / Note Station so it pastes cleanly and preserves structure, readability and checklist usability. | DracieVajko | MIT |
-| `fix-inconclusive-skills` | Identify and fix skills marked as inconclusive due to missing tools or other issues. | DracieVajko | MIT |
-| `generate-findings-report-from-pipeline-logs` | Verify that all expected sections and data are present in generated files by comparing logs and output artifacts, and summarize discrepancies. | DracieVajko | MIT |
-| `testing-skills` | Test skills that enforce discipline, compliance and verification using pressure scenarios and rationalization tables. | DracieVajko | MIT |
-| `yfinance-ai` | World-class AI-powered Yahoo Finance integration: 56+ tools for stocks, crypto, forex, commodities and ETFs. | DracieVajko | MIT |
-| `book-to-skill` | Convert a book or article into a reusable skill using AI and web data. | DracieVajko | MIT |
-| `universal-listing-template` | Generate structured lists (TODO lists, inventory, tables) using AI and file operations. | DracieVajko | MIT |
-| `enable-wake-on-lan-and-auto-shutdown-on-network-loss-for-ras` | Enable Wake-on-LAN and auto-shutdown on network loss for Raspberry Pi. | DracieVajko | MIT |
-| `detailed-source-rewrite-guide` | Rewrite a source document (e.g., article, research paper) into a structured, step-by-step guide using AI. | DracieVajko | MIT |
-| `focus-my-energy` | Classify tasks by cognitive demand and recommend what to work on now based on energy level | DracieVajko | MIT |
-| `generate-fresh-ideas` | Remix source material into five distinct creative content angles | DracieVajko | MIT |
-| `get-more-perspectives` | Stress-test decisions across a five-advisor panel | DracieVajko | MIT |
-| `match-my-writing-style` | Draft, reply or rewrite in the user's authentic voice from Gmail/Docs samples | DracieVajko | MIT |
-| `prep-for-meetings` | Pre-meeting brief and 30-second glance card from Workspace sources | DracieVajko | MIT |
+| `agent-operating-rules` | Evidence-first work, consent-gated git, verification | DracieVajko | MIT |
+| `agent-skill-security-audit` | Static audit of skills/plugins/MCP | DracieVajko | MIT |
+| `beyond-vibe-coding-autonomous-development` | AI-era software development workflow | DracieVajko | MIT |
+| `book-to-skill` | Convert a book/article into a reusable skill | DracieVajko | MIT |
+| `detailed-source-rewrite-guide` | Source into a step-by-step guide | DracieVajko | MIT |
+| `document-editing-general` | Create/read/edit documents in an editor panel | DracieVajko | MIT |
+| `enable-wake-on-lan-and-auto-shutdown-on-network-loss-for-ras` | Raspberry Pi WoL and auto-shutdown | DracieVajko | MIT |
+| `fix-inconclusive-skills` | Fix skills blocked by missing tools | DracieVajko | MIT |
+| `focus-my-energy` | Prioritize by cognitive demand and energy | DracieVajko | MIT |
+| `frontend-design-resources` | React UI references (React Bits, 21st.dev) | DracieVajko | MIT |
+| `generate-findings-report-from-pipeline-logs` | Verify generated files vs logs | DracieVajko | MIT |
+| `generate-fresh-ideas` | Remix material into creative angles | DracieVajko | MIT |
+| `get-more-perspectives` | Five-advisor decision stress-test | DracieVajko | MIT |
+| `github-code-documentation` | READMEs and technical documentation | DracieVajko | MIT |
+| `lenswright` | Local OpenAI-compatible AI server | DracieVajko | MIT |
+| `match-my-writing-style` | Draft in the user's authentic voice | DracieVajko | MIT |
+| `pen-testing` | Authorized penetration testing | DracieVajko | MIT |
+| `prep-for-meetings` | Pre-meeting brief | DracieVajko | MIT |
+| `project-security-audit` | Read-only repository security audit | DracieVajko | MIT |
+| `repository-hygiene` | Repository cleanup and commit prep | DracieVajko | MIT |
+| `testing-skills` | Test discipline/compliance skills | DracieVajko | MIT |
+| `ticktick-tasks` | TickTick tasks via MCP | DracieVajko | MIT |
+| `universal-listing-template` | Structured lists | DracieVajko | MIT |
+| `write-research-projects` | Deep research and academic writing | DracieVajko | MIT |
+| `yfinance-ai` | Yahoo Finance data | DracieVajko | MIT |
 
 ## External Skills
 
-The 245 external skills in the catalog are link-only (referenced by URL; no
+The 250 external skills in the catalog are link-only (referenced by URL; no
 content copied). The URL lists live in [`catalog/links/`](catalog/links/), and
 the full human-readable index is [`docs/CATEGORY_INDEX.md`](docs/CATEGORY_INDEX.md).
-
-Six reverse-engineering skills are additionally bundled as local copies under
-`skills/third-party/` (from `zhaoxuya520/reverse-skill` and `morluto/rea`).
 The catalog keeps one record per upstream URL; `context-engineering` has two
 upstream records because it exists in two repositories.
 
@@ -96,8 +99,10 @@ upstream records because it exists in two repositories.
 
 ## Link Verification
 
-All 245 external URLs returned HTTP 200 when checked on 2026-11-12, with the
-nine text-to-cad and safe-anything links re-checked on 2026-11-23.
+All 250 external URLs returned HTTP 200 when checked on 2026-11-12, with the
+nine text-to-cad and safe-anything links re-checked on 2026-11-23 and the nine
+Jeffallan links re-checked after the upstream move to `plugin/skills/` on
+2026-12-01.
 Verification covers URL availability only. It does not verify upstream
 content, license, security or runtime compatibility.
 
@@ -109,8 +114,8 @@ category and never share a license.
 | Content | License | Applies To |
 |---------|---------|------------|
 | Original skills, system prompts, personas, rules, documentation and scripts | MIT (© 2026 DracieVajko) | Material authored by DracieVajko |
-| External skills | Upstream licenses | 245 link-only records; referenced by URL, no content copied |
-| Bundled third-party skills | Upstream MIT licenses (© 2026 zhaoxuya520, © 2026 morluto) | 6 local copies under `skills/third-party/`; full text in [docs/THIRD-PARTY-LICENSES.md](docs/THIRD-PARTY-LICENSES.md) |
+| External skills | Upstream licenses | 250 link-only records; referenced by URL, no content copied |
+| Bundled third-party skills | None | No third-party skill bodies are stored in this repository |
 
 The root [MIT license](LICENSE) applies only to original content. No blanket
 license is applied to external content. A link does not grant a license or
@@ -121,14 +126,11 @@ it - see [docs/THIRD-PARTY-LICENSES.md](docs/THIRD-PARTY-LICENSES.md).
 ## Attribution Statement
 
 > This is a personal curated collection of AI-agent resources. Original work is
-> MIT licensed. Most external third-party skills remain the property of their
-> original authors and are referenced by URL only - no content is copied for
-> those. Separately, six reverse-engineering skills are bundled as local
-> copies under `skills/third-party/`; their upstream MIT copyright notices and
-> license texts are reproduced in
-> [docs/THIRD-PARTY-LICENSES.md](docs/THIRD-PARTY-LICENSES.md), and their
-> provenance is recorded in `skills/third-party/README.md`.
+> MIT licensed. All external third-party skills remain the property of their
+> original authors and are referenced by URL only - no third-party skill content
+> is copied into this repository. Provenance and licenses are recorded in
+> `skills/third-party/README.md` and `docs/THIRD-PARTY-LICENSES.md`.
 
 ---
 
-*Last updated: 2026-10-23*
+*Last updated: 2026-12-05*

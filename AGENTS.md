@@ -84,48 +84,49 @@ Keep the report proportional to the task.
 
 ## Available Skills
 
-The repository contains twenty-three locally authored skills under `skills/original/`.
-Cloning the repository does not install them automatically. Copy the folders
-into the agent's skill directory, or run `scripts/install-skills.ps1` on Windows
-or `scripts/install-skills.sh` on Linux/macOS. External skills are links only;
-this repository does not bundle their instructions.
+The repository contains **25** locally authored skills under `skills/original/`.
+Cloning the repository does not install them automatically. An agent with only
+repository access (for example ChatGPT) does **not** need an install: open the
+relevant `SKILL.md`, read its frontmatter `description`, then read and follow the
+body. See [`skills/AGENT-NAVIGATION.md`](skills/AGENT-NAVIGATION.md) for the
+task-to-skill decision table and the rules for using skills without installation.
+To install locally, copy the folders into the agent's skill directory, or run
+`scripts/install-skills.ps1` on Windows or `scripts/install-skills.sh` on
+Linux/macOS. External skills are links only; this repository does not bundle
+their instructions.
 
-### Local Skills
-- `ticktick-tasks` — Manage TickTick tasks, projects, habits via MCP
-- `write-research-projects` — Deep research and long-form writing (companion
-  prompts in `prompts/system/`)
-- `pen-testing` — Authorized penetration testing methodology (scope, recon,
-  scan, controlled testing, blast radius, report)
-- `agent-operating-rules` — Project working discipline: evidence-first,
-  consent-gated git, verification and checklists
-- `repository-hygiene` — Repository cleanup, temporary files and commit
-  preparation
-- `beyond-vibe-coding-autonomous-development` — Practical skill for AI-era software development based on Addy Osmani's 'Beyond Vibe Coding' — intent-driven workflows, prompt engineering, the 70% problem, code review/refinement, AI prototyping, autonomous agents, and production-ready AI-assisted engineering.
-- `document-editing-general` — General-purpose skill for creating, reading, editing and managing documents (markdown, text, code, etc.) in an editor panel.
-- `github-code-documentation` — Skill for creating detailed descriptions and high-quality README.md files for scripts and programs intended for GitHub upload, push and commit. Includes coding and 'vibe-coding' rules to maximize efficiency and minimize errors.
-- `create-individual-calendar-events-from-earnings-dates-list` — Create individual calendar events from an earnings dates list, one event per ticker with company name and reminder.
-- `ds-note-formatter` — Format content for Synology DS Note / Note Station so it pastes cleanly and preserves structure, readability and checklist usability.
-- `fix-inconclusive-skills` — Identify and fix skills marked as inconclusive due to missing tools or other issues.
-- `generate-findings-report-from-pipeline-logs` — Verify that all expected sections and data are present in generated files by comparing logs and output artifacts, and summarize discrepancies.
-- `testing-skills` — Test skills that enforce discipline, compliance and verification using pressure scenarios and rationalization tables.
-- `yfinance-ai` — World-class AI-powered Yahoo Finance integration: 56+ tools for stocks, crypto, forex, commodities and ETFs.
-- `book-to-skill` — Convert a book or article into a reusable skill using AI and web data.
-- `universal-listing-template` — Generate structured lists (TODO lists, inventory, tables) using AI and file operations.
-- `enable-wake-on-lan-and-auto-shutdown-on-network-loss-for-ras` — Enable Wake-on-LAN and auto-shutdown on network loss for Raspberry Pi.
-- `detailed-source-rewrite-guide` — Rewrite a source document (e.g., article, research paper) into a structured, step-by-step guide using AI.
-- `focus-my-energy` — Classify tasks by cognitive demand and recommend what to
-  work on now based on energy level
-- `generate-fresh-ideas` — Remix source material into 5 distinct creative
-  content angles
-- `get-more-perspectives` — Stress-test decisions across a 5-advisor panel
-  (Operator, Skeptic, Visionary, Customer, Finance)
-- `match-my-writing-style` — Draft/reply/rewrite in the user's authentic voice
-  from Gmail/Docs samples
-- `prep-for-meetings` — Pre-meeting brief and 30-second glance card from
-  Workspace sources
+### Local Skills (25)
+- `agent-operating-rules` — evidence-first work, consent-gated git, verification
+- `agent-skill-security-audit` — static audit of skills/plugins/MCP for injection, permissions and exfiltration
+- `beyond-vibe-coding-autonomous-development` — AI-era software development: intent, prompts, 70% problem, review, prototyping
+- `book-to-skill` — convert a book or article into a reusable skill
+- `detailed-source-rewrite-guide` — rewrite a source into a structured step-by-step guide
+- `document-editing-general` — create/read/edit documents in an editor panel
+- `enable-wake-on-lan-and-auto-shutdown-on-network-loss-for-ras` — Raspberry Pi Wake-on-LAN and auto-shutdown
+- `fix-inconclusive-skills` — fix skills marked inconclusive due to missing tools
+- `focus-my-energy` — prioritize by cognitive demand and current energy
+- `frontend-design-resources` — React UI references (React Bits, 21st.dev)
+- `generate-findings-report-from-pipeline-logs` — verify generated files against pipeline logs
+- `generate-fresh-ideas` — remix source material into five creative angles
+- `get-more-perspectives` — stress-test a decision with five advisor lenses
+- `github-code-documentation` — READMEs and technical documentation for scripts/programs
+- `lenswright` — local OpenAI-compatible AI server (images, OCR, VLM, audio, FFmpeg)
+- `match-my-writing-style` — draft/reply in the user's authentic voice
+- `pen-testing` — authorized penetration testing with a written scope
+- `prep-for-meetings` — pre-meeting brief from Calendar/Gmail/Docs/Tasks
+- `project-security-audit` — read-only repository security audit with scanners
+- `repository-hygiene` — cleanup, temporary files, commit preparation
+- `testing-skills` — test discipline/compliance/verification skills
+- `ticktick-tasks` — TickTick tasks via MCP
+- `universal-listing-template` — structured TODO/inventory/table lists
+- `write-research-projects` — deep research, academic writing, source verification
+- `yfinance-ai` — Yahoo Finance data (stocks, crypto, forex, commodities, ETFs)
+
+Full descriptions and paths: [`skills/AGENT-NAVIGATION.md`](skills/AGENT-NAVIGATION.md)
+and [`docs/CATEGORY_INDEX.md`](docs/CATEGORY_INDEX.md).
 
 ### External Skills (Links Only)
-The collection references 236 upstream skills without copying their code.
+The collection references **250** upstream skills without copying their code.
 Examples include `using-superpowers`, `brainstorming`, `idea-to-plan`,
 `theme-factory`, `mcp-builder`, `skill-creator` and the Blender workflows.
 
@@ -203,6 +204,6 @@ Additional system prompts available in `prompts/system/`:
 - `skills/original/` — Locally authored original skills
 - `skills/third-party/README.md` — External skills with purpose and link
 - `catalog/links/` — Authoritative external URL lists
-- `catalog/items.json` — Machine-readable catalog (23 original + 236 links)
+- `catalog/items.json` — Machine-readable catalog (25 original + 250 link-only)
 - `docs/SKILL_SPEC.md` — How to write skills
 - `docs/CATEGORY_INDEX.md` — Complete generated listing
