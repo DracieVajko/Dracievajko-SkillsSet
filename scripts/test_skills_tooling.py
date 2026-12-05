@@ -327,10 +327,9 @@ class IndexerAuthorityTests(BaseTest):
         self.assertEqual(index_path.stat().st_mtime_ns, mtime_before)
 
 
-# Bundled third-party skills explicitly approved in commit a34dd05
-# (copied from zhaoxuya520/reverse-skill and morluto/rea). These are the only
-# SKILL.md bodies allowed under skills/third-party/. Every other entry there
-# must remain an upstream link only.
+# The allow-list is intentionally empty: all third-party skills are link-only
+# and no SKILL.md body may be bundled under skills/third-party/. See
+# docs/THIRD-PARTY-LICENSES.md for the policy.
 APPROVED_THIRD_PARTY_SKILLS = []
 
 

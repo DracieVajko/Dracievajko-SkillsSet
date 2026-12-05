@@ -212,7 +212,7 @@ is configured in the OpenCode config on each machine
 │   ├── profiles/                # 9 specialized agent profiles
 │   └── opencode/                # OpenCode integration + project template
 ├── prompts/
-│   ├── system/                  # 9 system prompts
+│   ├── system/                  # 12 system prompts
 │   ├── personas/                # 10 chat personas
 │   └── image/                   # 4 image prompts
 ├── scripts/                     # validators, index generator, link checkers, installers, sync, tests
@@ -728,18 +728,24 @@ then read the body. Generated outputs are marked as such.
 | File | What it is |
 |------|------------|
 | [`scripts/README.md`](scripts/README.md) | Developer tooling overview and commands |
-| [`scripts/check-links.py`](scripts/check-links.py) | Check availability of the external skill URLs. |
-| [`scripts/check-markdown-links.py`](scripts/check-markdown-links.py) | Check that relative Markdown links in the repository point to existing files. |
-| [`scripts/check-sync.py`](scripts/check-sync.py) | Check that duplicated rule copies have not drifted. |
+| [`scripts/check-links.py`](scripts/check-links.py) | Compatibility wrapper for `check_links.py`. |
+| [`scripts/check_links.py`](scripts/check_links.py) | Check availability of the external skill URLs. |
+| [`scripts/check-markdown-links.py`](scripts/check-markdown-links.py) | Compatibility wrapper for `check_markdown_links.py`. |
+| [`scripts/check_markdown_links.py`](scripts/check_markdown_links.py) | Check that relative Markdown links in the repository point to existing files. |
+| [`scripts/check-sync.py`](scripts/check-sync.py) | Compatibility wrapper for `check_sync.py`. |
+| [`scripts/check_sync.py`](scripts/check_sync.py) | Check that duplicated rule copies have not drifted. |
 | [`scripts/install-skills.ps1`](scripts/install-skills.ps1) | <# |
 | [`scripts/install-skills.sh`](scripts/install-skills.sh) | Install or remove the original skills in an OpenCode skills directory. |
 | [`scripts/requirements.txt`](scripts/requirements.txt) | Python dependency for validation scripts (PyYAML) |
 | [`scripts/sync-skills.ps1`](scripts/sync-skills.ps1) | Requires -Version 5.1 |
-| [`scripts/test_import_smoke.py`](scripts/test_import_smoke.py) | Smoke tests that import the tooling modules so they are not flagged as untested.""" |
+| [`scripts/_shared.py`](scripts/_shared.py) | Shared author, link-file and repository-root constants for the scripts. |
+| [`scripts/test_sync_tools.py`](scripts/test_sync_tools.py) | Unit tests for the sync pipeline helpers and pure functions. |
 | [`scripts/test_script_units.py`](scripts/test_script_units.py) | Unit tests for the skills tooling modules. |
 | [`scripts/test_skills_tooling.py`](scripts/test_skills_tooling.py) | Focused regression tests for the skills tooling: |
-| [`scripts/update-category-index.py`](scripts/update-category-index.py) | Regenerate docs/CATEGORY_INDEX.md from the local original skill tree and the |
-| [`scripts/validate-frontmatter.py`](scripts/validate-frontmatter.py) | Validate SKILL.md frontmatter across the collection's skill roots. |
+| [`scripts/update-category-index.py`](scripts/update-category-index.py) | Compatibility wrapper for `update_category_index.py`. |
+| [`scripts/update_category_index.py`](scripts/update_category_index.py) | Regenerate docs/CATEGORY_INDEX.md from the local original skill tree and the |
+| [`scripts/validate-frontmatter.py`](scripts/validate-frontmatter.py) | Compatibility wrapper for `validate_frontmatter.py`. |
+| [`scripts/validate_frontmatter.py`](scripts/validate_frontmatter.py) | Validate SKILL.md frontmatter across the collection's skill roots. |
 
 ### Skills index and third-party provenance
 
@@ -785,15 +791,20 @@ then read the body. Generated outputs are marked as such.
 | [`sync/README.md`](sync/README.md) | How to apply the shared collection to a computer |
 | [`sync/CINDY-INSTALL.md`](sync/CINDY-INSTALL.md) | Cindy installation notes |
 | [`sync/UPDATE.md`](sync/UPDATE.md) | Procedure for updating the shared collection |
-| [`sync/build-collection.py`](sync/build-collection.py) | Build the one shared collection from every machine snapshot. |
+| [`sync/_common.py`](sync/_common.py) | Shared roots, JSON loader, CRLF hash and catalog-source translation for the sync pipeline. |
+| [`sync/build-collection.py`](sync/build-collection.py) | Compatibility wrapper for `build_collection.py`. |
+| [`sync/build_collection.py`](sync/build_collection.py) | Build the one shared collection from every machine snapshot. |
 | [`sync/cindy-plugins.json`](sync/cindy-plugins.json) | Cindy plugin marketplace checklist per device |
 | [`sync/collection.json`](sync/collection.json) | Generated shared collection of all skills and plugins |
-| [`sync/generate-manifest.py`](sync/generate-manifest.py) | Record this computer's installed skills as evidence for the collection. |
+| [`sync/generate-manifest.py`](sync/generate-manifest.py) | Compatibility wrapper for `generate_manifest.py`. |
+| [`sync/generate_manifest.py`](sync/generate_manifest.py) | Record this computer's installed skills as evidence for the collection. |
 | [`sync/manifest.json`](sync/manifest.json) | Generated install manifest consumed by sync-skills.ps1 |
 | [`sync/optional.json`](sync/optional.json) | Skills kept in catalog but disabled for installation |
-| [`sync/prune-optional.py`](sync/prune-optional.py) | Move disabled skills out of every agent root. |
+| [`sync/prune-optional.py`](sync/prune-optional.py) | Compatibility wrapper for `prune_optional.py`. |
+| [`sync/prune_optional.py`](sync/prune_optional.py) | Move disabled skills out of every agent root. |
 | [`sync/unresolved.md`](sync/unresolved.md) | Generated list of skills without a verified upstream |
-| [`sync/verify-installed.py`](sync/verify-installed.py) | Check that every installed skill matches the version recorded in the collection. |
+| [`sync/verify-installed.py`](sync/verify-installed.py) | Compatibility wrapper for `verify_installed.py`. |
+| [`sync/verify_installed.py`](sync/verify_installed.py) | Check that every installed skill matches the version recorded in the collection. |
 
 ### Shared collection and machine evidence / machines
 

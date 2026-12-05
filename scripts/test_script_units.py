@@ -10,7 +10,6 @@ Run with:
     python scripts/test_script_units.py
 """
 
-import importlib.util
 import json
 import sys
 import tempfile
@@ -18,6 +17,14 @@ import unittest
 from pathlib import Path
 
 SCRIPTS = Path(__file__).resolve().parent
+sys.path.insert(0, str(SCRIPTS))
+
+import _shared
+import check_links
+import check_markdown_links
+import check_sync
+import update_category_index
+import validate_frontmatter
 
 VALID_FRONTMATTER = """---
 name: {name}
@@ -31,20 +38,6 @@ category: core
 
 Body text.
 """
-
-
-def _load(name, filename):
-    spec = importlib.util.spec_from_file_location(name, SCRIPTS / filename)
-    module = importlib.util.module_from_spec(spec)
-    spec.loader.exec_module(module)
-    return module
-
-
-check_links = _load("check_links", "check-links.py")
-check_markdown_links = _load("check_markdown_links", "check-markdown-links.py")
-check_sync = _load("check_sync", "check-sync.py")
-update_category_index = _load("update_category_index", "update-category-index.py")
-validate_frontmatter = _load("validate_frontmatter", "validate-frontmatter.py")
 
 
 class ToolingFixture:
@@ -85,6 +78,14 @@ class FixtureTestCase(unittest.TestCase):
         self._tmp = tempfile.TemporaryDirectory()
         self.addCleanup(self._tmp.cleanup)
         self.repo = ToolingFixture(self._tmp.name)
+
+
+class SharedConstantsTests(unittest.TestCase):
+    def test_link_files_are_the_two_authoritative_lists(self):
+        self.assertEqual(("skill-links.txt", "pinned-links.txt"), _shared.LINK_FILES)
+
+    def test_default_root_is_the_repository_root(self):
+        self.assertEqual(SCRIPTS.parent.resolve(), _shared.resolve_root(None))
 
 
 class ValidateFrontmatterTests(FixtureTestCase):
@@ -199,7 +200,7 @@ class CheckLinksTests(FixtureTestCase):
             ('https://missing.example', 404, 'not found'),
             ('https://dead.example', None, 'timeout'),
         ]
-        warnings, failures = check_links.classify_results(results)
+        failures, warnings = check_links.classify_results(results)
         self.assertEqual(1, len(warnings))
         self.assertEqual('https://forbidden.example', warnings[0][0])
         self.assertEqual(2, len(failures))
