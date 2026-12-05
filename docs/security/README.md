@@ -22,8 +22,5 @@ See `AUDIT-METHODOLOGY.md`.
 
 ## Findings
 
-Individual findings live in `findings/`. The index is `SECURITY-REGISTER.md`.
-
-## Audit reports
-
-- `AUDIT-REPORT-2026-12-01.md` - first full audit summary.
+Historical findings and dated audit snapshots are not kept in this repository.
+Run the scanners listed in `TOOLING.md` and report current results instead.

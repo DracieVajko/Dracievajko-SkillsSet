@@ -41,7 +41,6 @@ pin a commit hash in your own fork.
 | Licensing and attribution | [Licensing and attribution](#licensing-and-attribution) |
 | Full install guide and troubleshooting | [docs/INSTALL.md](docs/INSTALL.md) |
 | Skill format specification | [docs/SKILL_SPEC.md](docs/SKILL_SPEC.md) |
-| Open improvement backlog | [docs/SKILL-QUALITY-REVIEW.md](docs/SKILL-QUALITY-REVIEW.md) |
 
 ## What this repository is
 
@@ -205,7 +204,6 @@ is configured in the OpenCode config on each machine
 │   ├── INSTALL.md               # installation, updating, uninstalling, troubleshooting
 │   ├── SAFETY-AND-LICENSES.md   # safety notes and license boundaries
 │   ├── SKILL_SPEC.md            # the skill format specification
-│   ├── SKILL-QUALITY-REVIEW.md  # prioritized improvement backlog
 │   ├── THIRD-PARTY-LICENSES.md  # upstream licenses of bundled content
 │   └── templates/               # project, plan, decisions, handoff, sources
 ├── instructions/
@@ -488,8 +486,8 @@ CI runs the repository checks on every push and pull request; the manifest
 check needs a machine with installed skills, so it is not a CI job. A monthly
 workflow checks external link availability.
 
-The current improvement backlog for existing skills is tracked in
-[docs/SKILL-QUALITY-REVIEW.md](docs/SKILL-QUALITY-REVIEW.md).
+Run `python scripts/validate-frontmatter.py` and `desloppify scan` for the
+current quality baseline; historical review snapshots are not kept.
 
 ## Funding
 
@@ -520,8 +518,8 @@ badge.
 
 ## Roadmap
 
-A living list, not a promise of dates. Inputs come from
-[docs/SKILL-QUALITY-REVIEW.md](docs/SKILL-QUALITY-REVIEW.md) and everyday use.
+A living list, not a promise of dates. Inputs come from validation,
+link checks, quality scans and everyday use.
 
 - **Near term** - trim over-length skill descriptions for picker display, align
   the skill heading vocabulary with `docs/SKILL_SPEC.md`, add version history
@@ -550,8 +548,7 @@ A dedicated Security & AppSec division now lives in this collection:
 - Original skills: `project-security-audit`, `agent-skill-security-audit`.
 - Security rule module: `instructions/modules/security.md`.
 - Documentation and findings: `docs/security/` (`README.md`, `TOOLING.md`,
-  `AUDIT-METHODOLOGY.md`, `SECURITY-REGISTER.md`, `AUDIT-REPORT-2026-12-01.md`,
-  `findings/`).
+  `AUDIT-METHODOLOGY.md`, `TOOLING.md`).
 - Curated third-party tooling (link-only): NVIDIA SkillSpector, NVIDIA
   SkillEvaluator, Semgrep, Trivy, Gitleaks, OSV-Scanner, Trail of Bits skills,
   Microsoft Security Skills. See `docs/security/TOOLING.md`.

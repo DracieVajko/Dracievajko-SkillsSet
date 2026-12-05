@@ -29,7 +29,7 @@ supplied for this collection.
 
 None. The six reverse-engineering skills previously bundled here have been
 migrated to link-only references in `catalog/items.json` and are now installed
-only from their upstream repositories. See `docs/security/SECURITY-REGISTER.md`.
+only from their upstream repositories.
 
 |Upstream skill|Catalog alias|What it is for|License|Original|
 |-|-|-|-|-|
