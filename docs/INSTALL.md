@@ -11,8 +11,8 @@ agent's skills directory. It does not install:
 
 - external skills that are referenced by URL only (see
   [docs/CATEGORY_INDEX.md](CATEGORY_INDEX.md)),
-- the bundled third-party copies under `skills/third-party/` (copy those
-  manually if you want them),
+- third-party skills, which are link-only references (open the upstream URL
+  yourself; no third-party skill body is stored here),
 - personas, system prompts or rule modules (they are files you reference
   directly).
 
@@ -22,7 +22,7 @@ agent's skills directory. It does not install:
 |-------------|-----|
 | Git | to clone the repository |
 | PowerShell 5.1+ (Windows) or bash (Linux/macOS) | to run the installer |
-| Python 3.9+ with PyYAML | only for the validation scripts, not for installing |
+| Python 3.10+ with PyYAML `>=6.0.4` | only for the validation scripts, not for installing |
 
 Install Python dependencies for the tooling with:
 

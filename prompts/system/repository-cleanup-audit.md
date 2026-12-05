@@ -264,3 +264,14 @@ Before executing the master prompt, append a short project-specific section desc
 - known CI failures or current priorities.
 
 The project-specific extension takes precedence over generic layout suggestions, but never overrides the safety rules above.
+
+---
+
+## Project-specific extension — Dracievajko-SkillsSet (2026-12-05)
+
+- **Purpose:** a curated collection of AI-agent skills, prompts, personas, rules, catalog metadata and sync tooling — plain Markdown + Python, no application runtime.
+- **Critical functionality:** `catalog/items.json` (275 records: 25 original, 250 link-only), `catalog/links/*.txt` as authoritative URLs, `skills/original/` (25 authored skills), `skills/AGENT-NAVIGATION.md` as the repository-only agent entry point, `scripts/*.py` (validation, index, link check, tooling tests), `sync/build-collection.py` (generates `collection.json`, `manifest.json`, `unresolved.md`), and two GitHub Actions workflows.
+- **Stack:** Python 3.10+ (PyYAML `>=6.0.4` requires `>=3.10`), unittest, PowerShell sync scripts, GitHub Actions (`checkout@v5`, `setup-python@v6`, Node 24), `desloppify`, `bandit`.
+- **Never delete:** `catalog/links/*.txt`, `skills/original/*`, `skills/AGENT-NAVIGATION.md`, `AGENTS.md`/`AGENTS-combined.md`, `README.md`, `ATTRIBUTION.md`, `LICENSE`, `docs/CATEGORY_INDEX.md`, `sync/manifest.json`/`collection.json` (generated but versioned), and all license/attribution files.
+- **Compatibility:** `master` is the only branch and source of truth (no releases); `scripts/update-category-index.py`, `sync/build-collection.py` and `scripts/test_skills_tooling.py` must pass on every push. External skills stay link-only — no third-party `SKILL.md` bodies in this repository.
+- **Current priorities:** keep counts and descriptions synchronized across docs, keep all files reachable from the README Complete file index, avoid re-adding dated audit snapshots, and keep the working tree free of caches (`__pycache__/`, `.ruff_cache/`, `.desloppify/`, `scorecard.png`).

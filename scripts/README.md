@@ -42,14 +42,12 @@ monthly rather than run on every push.
 - **Availability is not trust.** `check-links.py` reports whether a URL
   responds. It says nothing about the license, the content or the security of
   the linked file.
-- **Vendored content keeps upstream links.** Bundled third-party skills under
-  `skills/third-party/` keep the relative links upstream wrote. Links to
-  sibling upstream skills that are not bundled are reported as warnings, not
-  failures.
+- **Third-party skills are link-only.** No upstream `SKILL.md` body is stored
+  under `skills/third-party/`; that directory keeps provenance notes only.
 
 ## Requirements
 
-Python 3.9+ and PyYAML:
+Python 3.10+ and PyYAML `>=6.0.4`:
 
 ```bash
 pip install --requirement scripts/requirements.txt

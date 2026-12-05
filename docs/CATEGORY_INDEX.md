@@ -5,7 +5,7 @@ Validate the tree with `python scripts/validate-frontmatter.py`.
 Check duplicated rule copies with `python scripts/check-sync.py`.
 
 Original skills are discovered on disk. External link skills are reported as upstream URLs only;
-bundled third-party skills are tracked under skills/third-party/. Link availability was verified on
+third-party skills are link-only; skills/third-party/ holds provenance notes only. Link availability was verified on
 2026-11-12 - see `catalog/links/README.md`.
 
 Authoritative source per section:

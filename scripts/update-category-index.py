@@ -193,7 +193,7 @@ def generate(root: Path) -> str:
     lines.append("Check duplicated rule copies with `python scripts/check-sync.py`.")
     lines.append("")
     lines.append("Original skills are discovered on disk. External link skills are reported as upstream URLs only;")
-    lines.append("bundled third-party skills are tracked under skills/third-party/. Link availability was verified on")
+    lines.append("third-party skills are link-only; skills/third-party/ holds provenance notes only. Link availability was verified on")
     lines.append(f"{VERIFIED_DATE} - see `catalog/links/README.md`.")
     lines.append("")
     lines.append("Authoritative source per section:")
@@ -323,7 +323,7 @@ COUNT_TARGETS = {
 
 COUNT_LABELS = {
     'original_skills': ('Original skills', '`skills/original/` - authored and maintained here'),
-    'bundled_third_party': ('Bundled third-party skills', '`skills/third-party/` - local copies of upstream `SKILL.md` files'),
+    'bundled_third_party': ('Bundled third-party skills', 'none; `skills/third-party/` holds provenance only'),
     'external_link_only': ('External link-only skills', 'referenced by URL; no content copied'),
     'stable_links': ('Stable-branch links', '`catalog/links/skill-links.txt`'),
     'pinned_links': ('Pinned links', '`catalog/links/pinned-links.txt`'),

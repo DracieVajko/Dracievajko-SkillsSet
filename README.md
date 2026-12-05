@@ -81,7 +81,7 @@ by `scripts/update-category-index.py` - they are never maintained by hand.
 | What | Count | Where |
 |------|------:|-------|
 | Original skills | 25 | `skills/original/` - authored and maintained here |
-| Bundled third-party skills | 0 | `skills/third-party/` - local copies of upstream `SKILL.md` files |
+| Bundled third-party skills | 0 | none; `skills/third-party/` holds provenance only |
 | External link-only skills | 250 | referenced by URL; no content copied |
 | Stable-branch links | 205 | `catalog/links/skill-links.txt` |
 | Pinned links | 45 | `catalog/links/pinned-links.txt` |
@@ -99,7 +99,7 @@ by `scripts/update-category-index.py` - they are never maintained by hand.
 | Content | Install it? | How |
 |---------|-------------|-----|
 | Original skills | Yes | `scripts/install-skills.ps1` / `scripts/install-skills.sh` |
-| Bundled third-party skills | Optional | Copy the folder from `skills/third-party/` |
+| Bundled third-party skills | N/A | none; third-party skills are link-only references |
 | External link-only skills | By reference | Open the upstream link and copy it yourself |
 | System prompts, personas | Yes | Copy the Markdown file |
 | Agent rules and profiles | Yes | Copy `AGENTS.md` + `instructions/`, or `AGENTS-combined.md` |
@@ -396,9 +396,8 @@ My work and other people's work are never mixed:
   have `author: DracieVajko` and `authorship: original`.
   `scripts/validate-frontmatter.py` fails the build when that is not true, and
   CI runs it on every push.
-- **Bundled third-party skills** live in `skills/third-party/`, keep their
-  upstream copyright and license notices, and are limited to the six
-  reverse-engineering skills listed above.
+- **Third-party skills are link-only.** No upstream `SKILL.md` body is stored
+  here; `skills/third-party/` keeps provenance and license notes only.
 - **Every other foreign skill is a link only.** `catalog/items.json` records the
   repository, branch or commit, the path inside the repository, the direct raw
   `SKILL.md` URL and the license when known. No content is copied.
@@ -540,7 +539,7 @@ link checks, quality scans and everyday use.
 |---------|---------|
 | Original skills, prompts, personas, rules, docs and scripts | MIT (© 2026 DracieVajko) - [LICENSE](LICENSE) |
 | External skills (link-only) | Upstream licenses; no content copied here |
-| Bundled third-party skills | Upstream MIT licenses - [docs/THIRD-PARTY-LICENSES.md](docs/THIRD-PARTY-LICENSES.md) |
+| Bundled third-party skills | None - no third-party bodies are stored here |
 
 [ATTRIBUTION.md](ATTRIBUTION.md) records authorship and provenance for every
 item, and [docs/SAFETY-AND-LICENSES.md](docs/SAFETY-AND-LICENSES.md) covers the
@@ -558,8 +557,7 @@ A dedicated Security & AppSec division now lives in this collection:
   SkillEvaluator, Semgrep, Trivy, Gitleaks, OSV-Scanner, Trail of Bits skills,
   Microsoft Security Skills. See `docs/security/TOOLING.md`.
 - SkillSpector OpenCode extension installed globally (`~/.config/opencode/.opencode/`).
-- Six bundled third-party copies under `skills/third-party/` are flagged as
-  policy conflicts pending migration to link-only references.
+- Third-party skills are link-only; no third-party bodies are stored here.
 
 Reusable verification prompt: `prompts/system/security-project-verify.md`.
 

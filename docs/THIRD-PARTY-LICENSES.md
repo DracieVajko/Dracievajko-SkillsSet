@@ -6,7 +6,7 @@ interchangeable, and this page records the licensing position of each.
 | Content class | Where it lives | Licensing |
 |---------------|----------------|---------------|
 | **Original content** | `skills/original/`, `prompts/`, `instructions/`, `docs/`, `scripts/`, `catalog/` | MIT, © 2026 DracieVajko - see the root [LICENSE](../LICENSE) |
-| **External content referenced by URL** | `catalog/links/*.txt`, `catalog/items.json` (236 `link-only` records) | Upstream licenses apply. No content is copied into this repository. |
+| **External content referenced by URL** | `catalog/links/*.txt`, `catalog/items.json` (250 `link-only` records) | Upstream licenses apply. No content is copied into this repository. |
 | **Third-party content physically bundled** | none (all link-only) | - |
 
 All third-party skills are now link-only. The six reverse-engineering skills
