@@ -40,6 +40,7 @@ pin a commit hash in your own fork.
 | Add or update a skill | [Contributing](#contributing) |
 | Licensing and attribution | [Licensing and attribution](#licensing-and-attribution) |
 | Full install guide and troubleshooting | [docs/INSTALL.md](docs/INSTALL.md) |
+| Every file in the repository | [Complete file index](#complete-file-index) |
 | Skill format specification | [docs/SKILL_SPEC.md](docs/SKILL_SPEC.md) |
 
 ## What this repository is
@@ -413,9 +414,13 @@ The full license texts are in
 ## Prompts and personas
 
 System prompts in `prompts/system/` - including `opendesign-ui-code-audit.md`
-for UI and code audits and the compact `deep-research-writing-short.md` -
-chat personas in `prompts/personas/`, and image prompts in `prompts/image/`.
-All plain Markdown - copy them in.
+for UI and code audits, `repository-cleanup-audit.md` for a full repository
+hygiene/quality pass, `security-project-verify.md` for AppSec verification,
+`frontend-design-resources.md` for React/UI sites, and the compact
+`deep-research-writing-short.md` - chat personas in `prompts/personas/`, and
+image prompts in `prompts/image/`. All plain Markdown - copy them in. The full
+list with links is in the [Complete file index](#complete-file-index); every
+prompt file carries a frontmatter `description`.
 
 | Persona | Role |
 |---------|------|
@@ -557,6 +562,247 @@ A dedicated Security & AppSec division now lives in this collection:
   policy conflicts pending migration to link-only references.
 
 Reusable verification prompt: `prompts/system/security-project-verify.md`.
+
+## Complete file index
+
+Every tracked file in this repository, with a one-line description. This is
+the authoritative map when reading the repo directly (for example in ChatGPT):
+follow the link, read the `description` in frontmatter or the first heading,
+then read the body. Generated outputs are marked as such.
+
+### Root files
+
+| File | What it is |
+|------|------------|
+| [`.gitignore`](.gitignore) | Ignored local/generated paths |
+| [`AGENTS-combined.md`](AGENTS-combined.md) | Single-file variant of the agent rules |
+| [`AGENTS.md`](AGENTS.md) | Modular agent rules entry point and task routing |
+| [`ATTRIBUTION.md`](ATTRIBUTION.md) | Authorship, counts and licensing summary |
+| [`LICENSE`](LICENSE) | Root MIT license for original content |
+| [`SECURITY.md`](SECURITY.md) | Security policy and reporting |
+
+### GitHub automation and templates
+
+| File | What it is |
+|------|------------|
+| [`.github/CODEOWNERS`](.github/CODEOWNERS) | Review ownership rules |
+| [`.github/FUNDING.yml`](.github/FUNDING.yml) | Sponsorship links |
+| [`.github/ISSUE_TEMPLATE/bug_report.md`](.github/ISSUE_TEMPLATE/bug_report.md) | Bug report template |
+| [`.github/ISSUE_TEMPLATE/feature_request.md`](.github/ISSUE_TEMPLATE/feature_request.md) | Feature request template |
+| [`.github/ISSUE_TEMPLATE/skill_submission.md`](.github/ISSUE_TEMPLATE/skill_submission.md) | Skill submission template |
+| [`.github/PULL_REQUEST_TEMPLATE.md`](.github/PULL_REQUEST_TEMPLATE.md) | Pull request template |
+| [`.github/dependabot.yml`](.github/dependabot.yml) | Weekly pip dependency update configuration |
+| [`.github/workflows/link-check.yml`](.github/workflows/link-check.yml) | Monthly external link-check workflow |
+| [`.github/workflows/skills-tooling.yml`](.github/workflows/skills-tooling.yml) | Push/PR validation workflow (test, sync, collection, validate, index, links) |
+
+### Catalog
+
+| File | What it is |
+|------|------------|
+| [`catalog/README.md`](catalog/README.md) | Catalog structure and counts |
+| [`catalog/links/README.md`](catalog/links/README.md) | Provenance and verification note for URL lists |
+| [`catalog/items.json`](catalog/items.json) | Machine-readable catalog of all 275 skill records |
+| [`catalog/links/pinned-links.txt`](catalog/links/pinned-links.txt) | Authoritative pinned commit/release URLs (45) |
+| [`catalog/links/skill-links.txt`](catalog/links/skill-links.txt) | Authoritative stable-branch external URLs (205) |
+
+### Documentation
+
+| File | What it is |
+|------|------------|
+| [`docs/CATEGORY_INDEX.md`](docs/CATEGORY_INDEX.md) | Category Index |
+| [`docs/CONTRIBUTING.md`](docs/CONTRIBUTING.md) | Contributing Guide |
+| [`docs/HELPFUL-WEBSITES.md`](docs/HELPFUL-WEBSITES.md) | Helpful Websites |
+| [`docs/INSTALL.md`](docs/INSTALL.md) | Installation and Usage |
+| [`docs/security/README.md`](docs/security/README.md) | Security architecture overview |
+| [`docs/SAFETY-AND-LICENSES.md`](docs/SAFETY-AND-LICENSES.md) | Safety and Licenses |
+| [`docs/SKILL_SPEC.md`](docs/SKILL_SPEC.md) | Skill Specification — How to Write Skills |
+| [`docs/THIRD-PARTY-LICENSES.md`](docs/THIRD-PARTY-LICENSES.md) | Third-Party Licenses and Notices |
+
+### Documentation / security
+
+| File | What it is |
+|------|------------|
+| [`docs/security/AUDIT-METHODOLOGY.md`](docs/security/AUDIT-METHODOLOGY.md) | Audit Methodology |
+| [`docs/security/TOOLING.md`](docs/security/TOOLING.md) | Security Tooling |
+
+### Documentation / templates
+
+| File | What it is |
+|------|------------|
+| [`docs/templates/DECISIONS.md`](docs/templates/DECISIONS.md) | Decisions |
+| [`docs/templates/HANDOFF.md`](docs/templates/HANDOFF.md) | Session Handoff |
+| [`docs/templates/PLAN.md`](docs/templates/PLAN.md) | Plan |
+| [`docs/templates/PROJECT.md`](docs/templates/PROJECT.md) | Project |
+| [`docs/templates/SKILL-TEMPLATE.md`](docs/templates/SKILL-TEMPLATE.md) | SKILL.md template for new original skills. |
+| [`docs/templates/SOURCES.md`](docs/templates/SOURCES.md) | Sources |
+
+### Instructions — modules
+
+| File | What it is |
+|------|------------|
+| [`instructions/modules/coding.md`](instructions/modules/coding.md) | Coding Rules |
+| [`instructions/modules/debugging.md`](instructions/modules/debugging.md) | Debugging Rules |
+| [`instructions/modules/documents.md`](instructions/modules/documents.md) | Document and OCR Rules |
+| [`instructions/modules/engineering-3d.md`](instructions/modules/engineering-3d.md) | Engineering and 3D Rules |
+| [`instructions/modules/frontend.md`](instructions/modules/frontend.md) | Frontend Rules |
+| [`instructions/modules/investing.md`](instructions/modules/investing.md) | Investment Research Rules |
+| [`instructions/modules/local-ai-infra.md`](instructions/modules/local-ai-infra.md) | Local AI and Infrastructure Rules |
+| [`instructions/modules/planning.md`](instructions/modules/planning.md) | Planning Rules |
+| [`instructions/modules/research-learning.md`](instructions/modules/research-learning.md) | Research and Learning Rules |
+| [`instructions/modules/security.md`](instructions/modules/security.md) | Security Rules |
+| [`instructions/modules/testing.md`](instructions/modules/testing.md) | Testing Rules |
+
+### Instructions — profiles
+
+| File | What it is |
+|------|------------|
+| [`instructions/profiles/coding-agent.md`](instructions/profiles/coding-agent.md) | Agent Operating Rules |
+| [`instructions/profiles/debugging-agent.md`](instructions/profiles/debugging-agent.md) | Agent Operating Rules |
+| [`instructions/profiles/document-agent.md`](instructions/profiles/document-agent.md) | Agent Operating Rules |
+| [`instructions/profiles/engineering-agent.md`](instructions/profiles/engineering-agent.md) | Agent Operating Rules |
+| [`instructions/profiles/frontend-agent.md`](instructions/profiles/frontend-agent.md) | Agent Operating Rules |
+| [`instructions/profiles/investing-agent.md`](instructions/profiles/investing-agent.md) | Agent Operating Rules |
+| [`instructions/profiles/local-ai-agent.md`](instructions/profiles/local-ai-agent.md) | Agent Operating Rules |
+| [`instructions/profiles/planning-agent.md`](instructions/profiles/planning-agent.md) | Agent Operating Rules |
+| [`instructions/profiles/research-agent.md`](instructions/profiles/research-agent.md) | Agent Operating Rules |
+
+### Instructions — OpenCode template
+
+| File | What it is |
+|------|------------|
+| [`instructions/opencode/README.md`](instructions/opencode/README.md) | Modular template and skill list for OpenCode |
+| [`instructions/opencode/project-template/AGENTS.md`](instructions/opencode/project-template/AGENTS.md) | Agent Operating Rules |
+| [`instructions/opencode/project-template/agent-rules/coding.md`](instructions/opencode/project-template/agent-rules/coding.md) | Coding Rules |
+| [`instructions/opencode/project-template/agent-rules/debugging.md`](instructions/opencode/project-template/agent-rules/debugging.md) | Debugging Rules |
+| [`instructions/opencode/project-template/agent-rules/documents.md`](instructions/opencode/project-template/agent-rules/documents.md) | Document and OCR Rules |
+| [`instructions/opencode/project-template/agent-rules/engineering-3d.md`](instructions/opencode/project-template/agent-rules/engineering-3d.md) | Engineering and 3D Rules |
+| [`instructions/opencode/project-template/agent-rules/frontend.md`](instructions/opencode/project-template/agent-rules/frontend.md) | Frontend Rules |
+| [`instructions/opencode/project-template/agent-rules/investing.md`](instructions/opencode/project-template/agent-rules/investing.md) | Investment Research Rules |
+| [`instructions/opencode/project-template/agent-rules/local-ai-infra.md`](instructions/opencode/project-template/agent-rules/local-ai-infra.md) | Local AI and Infrastructure Rules |
+| [`instructions/opencode/project-template/agent-rules/planning.md`](instructions/opencode/project-template/agent-rules/planning.md) | Planning Rules |
+| [`instructions/opencode/project-template/agent-rules/research-learning.md`](instructions/opencode/project-template/agent-rules/research-learning.md) | Research and Learning Rules |
+| [`instructions/opencode/project-template/agent-rules/security.md`](instructions/opencode/project-template/agent-rules/security.md) | Security Rules |
+| [`instructions/opencode/project-template/agent-rules/testing.md`](instructions/opencode/project-template/agent-rules/testing.md) | Testing Rules |
+
+### Prompts — system
+
+| File | What it is |
+|------|------------|
+| [`prompts/system/cad.md`](prompts/system/cad.md) | CAD / 3D Printing Copywriter Instructions |
+| [`prompts/system/coding.md`](prompts/system/coding.md) | Coding AI Instructions |
+| [`prompts/system/combined-personas.md`](prompts/system/combined-personas.md) | Combined Personas System Prompt |
+| [`prompts/system/deep-research-writing-long.md`](prompts/system/deep-research-writing-long.md) | SYSTEM PROMPT — DEEP RESEARCH, ACADEMIC WRITING & COMPLEX PROJECTS (v2.3) |
+| [`prompts/system/deep-research-writing-short.md`](prompts/system/deep-research-writing-short.md) | Senior assistant for deep research, academic/technical writing, hardware/software design, and thesis-level projects. You may be one AI among several:  |
+| [`prompts/system/frontend-design-resources.md`](prompts/system/frontend-design-resources.md) | Frontend Design Resources — Helpful Websites |
+| [`prompts/system/general.md`](prompts/system/general.md) | General AI Instructions |
+| [`prompts/system/opendesign-ui-code-audit.md`](prompts/system/opendesign-ui-code-audit.md) | OpenDesign: UI and Code Audit |
+| [`prompts/system/repository-cleanup-audit.md`](prompts/system/repository-cleanup-audit.md) | Repository Cleanup & Quality Audit |
+| [`prompts/system/repository-hygiene.md`](prompts/system/repository-hygiene.md) | Repository Hygiene |
+| [`prompts/system/security-project-verify.md`](prompts/system/security-project-verify.md) | Security Verification Prompt (paste to agent) |
+| [`prompts/system/trading.md`](prompts/system/trading.md) | Algorithmic Trading System Prompt |
+
+### Prompts — personas
+
+| File | What it is |
+|------|------------|
+| [`prompts/personas/adrian-investor.md`](prompts/personas/adrian-investor.md) | Adrian — Chief Investment Officer |
+| [`prompts/personas/atlas-architect.md`](prompts/personas/atlas-architect.md) | Atlas — Systems Architect |
+| [`prompts/personas/bruno-coder.md`](prompts/personas/bruno-coder.md) | Bruno — Senior Software Engineer |
+| [`prompts/personas/elias-writer.md`](prompts/personas/elias-writer.md) | Elias — Technical Writer |
+| [`prompts/personas/jayce-generalist-expanded.md`](prompts/personas/jayce-generalist-expanded.md) | Jayce — Generalist (Expanded) |
+| [`prompts/personas/jayce-generalist.md`](prompts/personas/jayce-generalist.md) | Jayce — Generalist |
+| [`prompts/personas/jericho-chef.md`](prompts/personas/jericho-chef.md) | Jericho — Personal Chef |
+| [`prompts/personas/marcus-advisor.md`](prompts/personas/marcus-advisor.md) | Marcus — Decision Advisor |
+| [`prompts/personas/orion-researcher.md`](prompts/personas/orion-researcher.md) | Orion — Research Analyst |
+| [`prompts/personas/victor-thinker.md`](prompts/personas/victor-thinker.md) | Victor — Strategic Challenger |
+
+### Prompts — image
+
+| File | What it is |
+|------|------------|
+| [`prompts/image/restoration-coloring.md`](prompts/image/restoration-coloring.md) | Perform a complete restoration of this black-and-white photo. Remove all damage including stains, cracks, and fading. Enhance the clarity and resoluti |
+| [`prompts/image/upscale-basic.md`](prompts/image/upscale-basic.md) | Image Upscale Prompt — Basic |
+| [`prompts/image/upscale-portrait.md`](prompts/image/upscale-portrait.md) | Image Upscale Prompt — Portrait |
+| [`prompts/image/upscale-translate.md`](prompts/image/upscale-translate.md) | Image Upscale + Translate Prompt |
+
+### Developer tooling
+
+| File | What it is |
+|------|------------|
+| [`scripts/README.md`](scripts/README.md) | Developer tooling overview and commands |
+| [`scripts/check-links.py`](scripts/check-links.py) | Check availability of the external skill URLs. |
+| [`scripts/check-markdown-links.py`](scripts/check-markdown-links.py) | Check that relative Markdown links in the repository point to existing files. |
+| [`scripts/check-sync.py`](scripts/check-sync.py) | Check that duplicated rule copies have not drifted. |
+| [`scripts/install-skills.ps1`](scripts/install-skills.ps1) | <# |
+| [`scripts/install-skills.sh`](scripts/install-skills.sh) | Install or remove the original skills in an OpenCode skills directory. |
+| [`scripts/requirements.txt`](scripts/requirements.txt) | Python dependency for validation scripts (PyYAML) |
+| [`scripts/sync-skills.ps1`](scripts/sync-skills.ps1) | Requires -Version 5.1 |
+| [`scripts/test_import_smoke.py`](scripts/test_import_smoke.py) | Smoke tests that import the tooling modules so they are not flagged as untested.""" |
+| [`scripts/test_script_units.py`](scripts/test_script_units.py) | Unit tests for the skills tooling modules. |
+| [`scripts/test_skills_tooling.py`](scripts/test_skills_tooling.py) | Focused regression tests for the skills tooling: |
+| [`scripts/update-category-index.py`](scripts/update-category-index.py) | Regenerate docs/CATEGORY_INDEX.md from the local original skill tree and the |
+| [`scripts/validate-frontmatter.py`](scripts/validate-frontmatter.py) | Validate SKILL.md frontmatter across the collection's skill roots. |
+
+### Skills index and third-party provenance
+
+| File | What it is |
+|------|------------|
+| [`skills/AGENT-NAVIGATION.md`](skills/AGENT-NAVIGATION.md) | Agent Navigation - Skills Without Installation |
+| [`skills/README.md`](skills/README.md) | Skills overview and install instructions |
+| [`skills/original/agent-operating-rules/SKILL.md`](skills/original/agent-operating-rules/SKILL.md) | Project operating rules: evidence-first work, root-cause fixes, consent-gated git, coverage checklists, test discipline. |
+| [`skills/original/agent-skill-security-audit/SKILL.md`](skills/original/agent-skill-security-audit/SKILL.md) | Audit AI skills/plugins/MCP for prompt injection, perms, exfil, supply-chain. Static only. |
+| [`skills/original/beyond-vibe-coding-autonomous-development/SKILL.md`](skills/original/beyond-vibe-coding-autonomous-development/SKILL.md) | AI-era software development: intent-driven workflows, prompting, the 70% problem, review/refinement, prototyping, autonomous agents, production readin |
+| [`skills/original/book-to-skill/SKILL.md`](skills/original/book-to-skill/SKILL.md) | Convert a book or article into a reusable skill using AI and web data. |
+| [`skills/original/detailed-source-rewrite-guide/SKILL.md`](skills/original/detailed-source-rewrite-guide/SKILL.md) | Rewrite a source document (e.g., article, research paper) into a structured, step-by-step guide using AI. |
+| [`skills/original/document-editing-general/SKILL.md`](skills/original/document-editing-general/SKILL.md) | General-purpose skill for creating, reading, editing and managing documents (markdown, text, code, etc.) in an editor panel. |
+| [`skills/original/enable-wake-on-lan-and-auto-shutdown-on-network-loss-for-ras/SKILL.md`](skills/original/enable-wake-on-lan-and-auto-shutdown-on-network-loss-for-ras/SKILL.md) | Enable Wake-on-LAN and auto-shutdown on network loss for Raspberry Pi. |
+| [`skills/original/fix-inconclusive-skills/SKILL.md`](skills/original/fix-inconclusive-skills/SKILL.md) | Identify and fix skills marked as inconclusive due to missing tools or other issues. |
+| [`skills/original/focus-my-energy/SKILL.md`](skills/original/focus-my-energy/SKILL.md) | Prioritize tasks by cognitive demand and recommend one action matched to current energy. Use when asked what to do next, tired/overwhelmed, or setting |
+| [`skills/original/frontend-design-resources/SKILL.md`](skills/original/frontend-design-resources/SKILL.md) | React UI references: animated components/backgrounds from React Bits; 12k+ shadcn/Tailwind components, templates and themes from 21st.dev. |
+| [`skills/original/generate-findings-report-from-pipeline-logs/SKILL.md`](skills/original/generate-findings-report-from-pipeline-logs/SKILL.md) | Verify that all expected sections and data are present in generated files by comparing logs and output artifacts, and summarize discrepancies. |
+| [`skills/original/generate-fresh-ideas/SKILL.md`](skills/original/generate-fresh-ideas/SKILL.md) | Remix articles/posts/briefs/notes into 5 distinct content angles (Contrarian, Personal Story, Data, Playbook, What They Missed). Not for summaries, vo |
+| [`skills/original/get-more-perspectives/SKILL.md`](skills/original/get-more-perspectives/SKILL.md) | Stress-test a decision across 5 advisor lenses (Operator, Skeptic, Visionary, Customer, Finance) with vote split and verdict. Not for Q&A, remixes, me |
+| [`skills/original/github-code-documentation/SKILL.md`](skills/original/github-code-documentation/SKILL.md) | Skill for creating detailed descriptions and high-quality README.md files for scripts and programs intended for GitHub upload, push and commit. Includ |
+| [`skills/original/lenswright/SKILL.md`](skills/original/lenswright/SKILL.md) | Operate Lenswright, a local OpenAI-compatible AI server on PC and Android: images, OCR, VLM, audio, FFmpeg, models, jobs. Port 8101. |
+| [`skills/original/match-my-writing-style/SKILL.md`](skills/original/match-my-writing-style/SKILL.md) | Draft/reply/rewrite in the user's voice by inferring tone, greetings, sign-offs and registers from sent Gmail and Docs. Also builds a Voice Card. Not  |
+| [`skills/original/pen-testing/SKILL.md`](skills/original/pen-testing/SKILL.md) | Authorized penetration testing: scoping, recon, scanning, controlled testing, reporting. Refuses targets without written approval. |
+| [`skills/original/prep-for-meetings/SKILL.md`](skills/original/prep-for-meetings/SKILL.md) | Prep for a meeting/1:1: scan Calendar, Gmail, Docs, Tasks for what you owe and need to know; deliver a 30-second glance card + TL;DR (Must Do, Must Kn |
+| [`skills/original/project-security-audit/SKILL.md`](skills/original/project-security-audit/SKILL.md) | Security audit for repos: detect stack, run scanners, manual reasoning, structured findings. Read-only. |
+| [`skills/original/repository-hygiene/SKILL.md`](skills/original/repository-hygiene/SKILL.md) | Clean a repository, prepare a commit, remove temporary/generated files and ad-hoc fix scripts. |
+| [`skills/original/testing-skills/SKILL.md`](skills/original/testing-skills/SKILL.md) | Test skills that enforce discipline, compliance and verification using pressure scenarios and rationalization tables. |
+| [`skills/original/ticktick-tasks/SKILL.md`](skills/original/ticktick-tasks/SKILL.md) | Manage TickTick tasks, projects, tags, habits, comments and focus through a connected MCP server. |
+| [`skills/original/universal-listing-template/SKILL.md`](skills/original/universal-listing-template/SKILL.md) | Generate structured lists (TODO lists, inventory, tables) using AI and file operations. |
+| [`skills/original/write-research-projects/SKILL.md`](skills/original/write-research-projects/SKILL.md) | Deep research, academic writing, source verification, hardware/software design, experiments, presentations, multi-AI workflows. |
+| [`skills/original/write-research-projects/references/ai-collaboration.md`](skills/original/write-research-projects/references/ai-collaboration.md) | Cooperation with AI Agents |
+| [`skills/original/write-research-projects/references/engineering-hardware.md`](skills/original/write-research-projects/references/engineering-hardware.md) | Engineering and Hardware |
+| [`skills/original/write-research-projects/references/experiments-data.md`](skills/original/write-research-projects/references/experiments-data.md) | Quantitative Work and Data |
+| [`skills/original/write-research-projects/references/presentation.md`](skills/original/write-research-projects/references/presentation.md) | Presentation and Defense |
+| [`skills/original/write-research-projects/references/software-embedded.md`](skills/original/write-research-projects/references/software-embedded.md) | Software and Embedded Systems |
+| [`skills/original/yfinance-ai/SKILL.md`](skills/original/yfinance-ai/SKILL.md) | World-class AI-powered Yahoo Finance integration: 56+ tools for stocks, crypto, forex, commodities and ETFs. |
+
+### Shared collection and machine evidence
+
+| File | What it is |
+|------|------------|
+| [`sync/README.md`](sync/README.md) | How to apply the shared collection to a computer |
+| [`sync/CINDY-INSTALL.md`](sync/CINDY-INSTALL.md) | Cindy installation notes |
+| [`sync/UPDATE.md`](sync/UPDATE.md) | Procedure for updating the shared collection |
+| [`sync/build-collection.py`](sync/build-collection.py) | Build the one shared collection from every machine snapshot. |
+| [`sync/cindy-plugins.json`](sync/cindy-plugins.json) | Cindy plugin marketplace checklist per device |
+| [`sync/collection.json`](sync/collection.json) | Generated shared collection of all skills and plugins |
+| [`sync/generate-manifest.py`](sync/generate-manifest.py) | Record this computer's installed skills as evidence for the collection. |
+| [`sync/manifest.json`](sync/manifest.json) | Generated install manifest consumed by sync-skills.ps1 |
+| [`sync/optional.json`](sync/optional.json) | Skills kept in catalog but disabled for installation |
+| [`sync/prune-optional.py`](sync/prune-optional.py) | Move disabled skills out of every agent root. |
+| [`sync/unresolved.md`](sync/unresolved.md) | Generated list of skills without a verified upstream |
+| [`sync/verify-installed.py`](sync/verify-installed.py) | Check that every installed skill matches the version recorded in the collection. |
+
+### Shared collection and machine evidence / machines
+
+| File | What it is |
+|------|------------|
+| [`sync/machines/dracievajko.json`](sync/machines/dracievajko.json) | Evidence snapshot: machine dracievajko |
+| [`sync/machines/randall.json`](sync/machines/randall.json) | Evidence snapshot: machine randall |
 
 ## Related repositories
 
