@@ -36,9 +36,9 @@ error. It never falls back to an empty collection.
 
 | What | Count | Where |
 |------|------:|-------|
-| Catalog records | 268 | `catalog/items.json` |
-| Catalog records with `authorship: original` | 23 |  |
-| Catalog records with `authorship: link-only` | 245 |  |
+| Catalog records | 275 | `catalog/items.json` |
+| Catalog records with `authorship: original` | 25 |  |
+| Catalog records with `authorship: link-only` | 250 |  |
 | Stable-branch links | 205 | `catalog/links/skill-links.txt` |
 | Pinned links | 45 | `catalog/links/pinned-links.txt` |
 | Bundled third-party skills | 0 | `skills/third-party/` - local copies of upstream `SKILL.md` files |

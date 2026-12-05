@@ -1152,7 +1152,7 @@
       "authorship": "third-party",
       "source": {
         "type": "github",
-        "repo": "peteromallet/desloppify",
+        "repo": "Dvorinka/desloppify",
         "ref": "main",
         "path": "desloppify/data/global"
       },
@@ -1160,7 +1160,7 @@
       "license": "",
       "sizeKB": 0,
       "needsNodeModules": false,
-      "sha256": "8a8ad97d4299f476205d68c84368235722007c3f76f336f9ec021efa96f4cacb",
+      "sha256": "16f16e626af554bb7eef7d062c0051c7d5a68d3bb14c3f28305ce3db9ffab2e0",
       "machines": [
         "dracievajko",
         "randall"
