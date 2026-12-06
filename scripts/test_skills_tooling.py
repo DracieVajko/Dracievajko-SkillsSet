@@ -16,7 +16,7 @@ Run with:
 """
 
 import json
-import subprocess
+import subprocess  # nosec B404 - test harness runs this repository's own scripts only
 import sys
 import tempfile
 import unittest
@@ -77,7 +77,7 @@ class RepoFixture:
 
 
 def run(script, root, *args):
-    return subprocess.run(
+    return subprocess.run(  # nosec B603 - fixed interpreter and script paths, no shell
         [sys.executable, str(script), '--root', str(root), *args],
         capture_output=True, text=True, encoding='utf-8', cwd=str(root),
         timeout=120,
