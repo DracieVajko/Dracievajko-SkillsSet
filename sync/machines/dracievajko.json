@@ -35,31 +35,31 @@
       "id": "opencode",
       "dir": "~\\.config\\opencode\\skills",
       "role": "install",
-      "skills": 107
+      "skills": 118
     },
     {
       "id": "agents",
       "dir": "~\\.agents\\skills",
       "role": "install",
-      "skills": 108
+      "skills": 118
     },
     {
       "id": "claude",
       "dir": "~\\.claude\\skills",
       "role": "mirror",
-      "skills": 108
+      "skills": 118
     },
     {
       "id": "pi",
       "dir": "~\\.pi\\agent\\skills",
       "role": "mirror",
-      "skills": 107
+      "skills": 118
     },
     {
       "id": "qwen",
       "dir": "~\\.qwen\\skills",
       "role": "harness",
-      "skills": 107
+      "skills": 118
     },
     {
       "id": "cindy-managed",
@@ -97,6 +97,7 @@
         "brainstorming",
         "browser-automation",
         "building-mcp-servers",
+        "cad",
         "code-documenter",
         "code-review",
         "context-engineering",
@@ -114,10 +115,13 @@
         "ds-note-formatter",
         "editor-v1",
         "enable-wake-on-lan-and-auto-shutdown-on-network-loss-for-ras",
+        "engineering-drawing",
+        "fea",
         "fine-tuning-expert",
         "fix-inconclusive-skills",
         "focus-my-energy",
         "frontend-design",
+        "frontend-design-resources",
         "frontend-design-systems",
         "generate-findings-report-from-pipeline-logs",
         "generate-fresh-ideas",
@@ -148,18 +152,24 @@
         "minimax-docx",
         "mobile-reverse",
         "orchestrate",
+        "pcb",
         "pdf",
         "pen-testing",
         "playwright-skill",
         "prep-for-meetings",
+        "print3d",
         "proactive-self-improving-agent",
         "project-butler",
         "rea-analysis-optimization",
         "rea-changelog-update",
         "rea-ci-tests-audit",
         "rea-tool-design",
+        "render",
         "repository-hygiene",
         "reverse-engineer-anything",
+        "robot-simulation",
+        "safe-anything",
+        "sendcutsend",
         "skill-creator",
         "spreadsheet",
         "systematic-debugging",
@@ -210,6 +220,7 @@
         "brainstorming",
         "browser-automation",
         "building-mcp-servers",
+        "cad",
         "code-documenter",
         "code-review",
         "context-engineering",
@@ -227,10 +238,13 @@
         "ds-note-formatter",
         "editor-v1",
         "enable-wake-on-lan-and-auto-shutdown-on-network-loss-for-ras",
+        "engineering-drawing",
+        "fea",
         "fine-tuning-expert",
         "fix-inconclusive-skills",
         "focus-my-energy",
         "frontend-design",
+        "frontend-design-resources",
         "frontend-design-systems",
         "generate-findings-report-from-pipeline-logs",
         "generate-fresh-ideas",
@@ -261,19 +275,26 @@
         "minimax-docx",
         "mobile-reverse",
         "orchestrate",
+        "pcb",
         "pdf",
         "pen-testing",
         "playwright-skill",
         "prep-for-meetings",
+        "print3d",
         "proactive-self-improving-agent",
         "project-butler",
         "rea-analysis-optimization",
         "rea-changelog-update",
         "rea-ci-tests-audit",
         "rea-tool-design",
+        "render",
         "repository-hygiene",
         "reverse-engineer-anything",
+        "robot-simulation",
+        "safe-anything",
+        "sendcutsend",
         "skill-creator",
+        "spreadsheet",
         "systematic-debugging",
         "testing-skills",
         "ticktick-tasks",
@@ -310,6 +331,7 @@
         "api-and-interface-design",
         "avoid-ai-design",
         "browser-automation",
+        "cad",
         "code-review",
         "dcf-valuation",
         "deep-agents-memory",
@@ -318,6 +340,8 @@
         "design-taste-frontend",
         "doc",
         "editor-v1",
+        "engineering-drawing",
+        "fea",
         "frontend-design",
         "gsap-core",
         "gsap-frameworks",
@@ -339,10 +363,17 @@
         "meeting-notes",
         "minimax-docx",
         "orchestrate",
+        "pcb",
         "pdf",
+        "print3d",
         "proactive-self-improving-agent",
         "project-butler",
+        "render",
+        "robot-simulation",
+        "safe-anything",
+        "sendcutsend",
         "skill-creator",
+        "spreadsheet",
         "systematic-debugging",
         "trader-alerts",
         "trader-analyst",
@@ -390,6 +421,7 @@
         "fine-tuning-expert",
         "fix-inconclusive-skills",
         "focus-my-energy",
+        "frontend-design-resources",
         "frontend-design-systems",
         "generate-findings-report-from-pipeline-logs",
         "generate-fresh-ideas",
@@ -441,10 +473,10 @@
       "root": "opencode",
       "authorship": "third-party",
       "source": {
-        "type": "repo",
-        "repo": "DracieVajko/Dracievajko-SkillsSet",
-        "ref": "master",
-        "path": "skills/third-party/apk-reverse"
+        "type": "github",
+        "repo": "zhaoxuya520/reverse-skill",
+        "ref": "main",
+        "path": "skills/apk-reverse"
       },
       "author": "",
       "license": "",
@@ -489,10 +521,10 @@
       "root": "opencode",
       "authorship": "third-party",
       "source": {
-        "type": "repo",
-        "repo": "DracieVajko/Dracievajko-SkillsSet",
-        "ref": "master",
-        "path": "skills/third-party/binary-diff"
+        "type": "github",
+        "repo": "zhaoxuya520/reverse-skill",
+        "ref": "main",
+        "path": "skills/binary-diff"
       },
       "author": "",
       "license": "",
@@ -645,6 +677,22 @@
       "sha256": "8b736cb9e55b82b265ab6ff78349c0e826e8a6df550deddf665b7fb3ff858b63"
     },
     {
+      "name": "create-individual-calendar-events-from-earnings-dates-list",
+      "root": "opencode",
+      "authorship": "unknown",
+      "source": {
+        "type": "unresolved",
+        "repo": null,
+        "ref": null,
+        "path": null
+      },
+      "author": "DracieVajko",
+      "license": "MIT",
+      "sizeKB": 2,
+      "needsNodeModules": false,
+      "sha256": "190a460c75c8065dd851b98ac1f409294e653dd8b08c767cb003a500b401c44a"
+    },
+    {
       "name": "deep-research",
       "root": "opencode",
       "authorship": "third-party",
@@ -666,9 +714,10 @@
       "authorship": "third-party",
       "source": {
         "type": "github",
-        "repo": "peteromallet/desloppify",
+        "repo": "Dvorinka/desloppify",
         "ref": "main",
-        "path": "desloppify/data/global"
+        "path": "desloppify/data/global",
+        "sha256": "16f16e626af554bb7eef7d062c0051c7d5a68d3bb14c3f28305ce3db9ffab2e0"
       },
       "author": "",
       "license": "",
@@ -707,6 +756,22 @@
       "sizeKB": 2,
       "needsNodeModules": false,
       "sha256": "0ed41a46595044683ca0e7fd6061a80ff16c665aa34577d39119ee718c9f06be"
+    },
+    {
+      "name": "ds-note-formatter",
+      "root": "opencode",
+      "authorship": "unknown",
+      "source": {
+        "type": "unresolved",
+        "repo": null,
+        "ref": null,
+        "path": null
+      },
+      "author": "DracieVajko",
+      "license": "MIT",
+      "sizeKB": 2,
+      "needsNodeModules": false,
+      "sha256": "16f3c54765d65ac0d1660ea881bf10e7c85bf8455a3f59da7de56cb7bad3f813"
     },
     {
       "name": "enable-wake-on-lan-and-auto-shutdown-on-network-loss-for-ras",
@@ -771,6 +836,22 @@
       "sizeKB": 15,
       "needsNodeModules": false,
       "sha256": "b06faa4ebced560eb3c29da9d3b6c30ce68e2f3e96fafd7b3646e6fa523e1c85"
+    },
+    {
+      "name": "frontend-design-resources",
+      "root": "opencode",
+      "authorship": "original",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/original/frontend-design-resources"
+      },
+      "author": "DracieVajko",
+      "license": "MIT",
+      "sizeKB": 6,
+      "needsNodeModules": false,
+      "sha256": "3785fe0ec84d878c8f7ad574ee7617b571d91291a394325bc419918067f193ac"
     },
     {
       "name": "frontend-design-systems",
@@ -841,10 +922,10 @@
       "root": "opencode",
       "authorship": "third-party",
       "source": {
-        "type": "repo",
-        "repo": "DracieVajko/Dracievajko-SkillsSet",
-        "ref": "master",
-        "path": "skills/third-party/ghidra-reverse"
+        "type": "github",
+        "repo": "zhaoxuya520/reverse-skill",
+        "ref": "main",
+        "path": "skills/ghidra-reverse"
       },
       "author": "",
       "license": "",
@@ -889,10 +970,10 @@
       "root": "opencode",
       "authorship": "third-party",
       "source": {
-        "type": "repo",
-        "repo": "DracieVajko/Dracievajko-SkillsSet",
-        "ref": "master",
-        "path": "skills/third-party/js-reverse"
+        "type": "github",
+        "repo": "zhaoxuya520/reverse-skill",
+        "ref": "main",
+        "path": "skills/js-reverse"
       },
       "author": "",
       "license": "",
@@ -921,10 +1002,10 @@
       "root": "opencode",
       "authorship": "third-party",
       "source": {
-        "type": "repo",
-        "repo": "DracieVajko/Dracievajko-SkillsSet",
-        "ref": "master",
-        "path": "skills/third-party/mobile-reverse"
+        "type": "github",
+        "repo": "zhaoxuya520/reverse-skill",
+        "ref": "main",
+        "path": "skills/mobile-reverse"
       },
       "author": "",
       "license": "",
@@ -1065,10 +1146,10 @@
       "root": "opencode",
       "authorship": "third-party",
       "source": {
-        "type": "repo",
-        "repo": "DracieVajko/Dracievajko-SkillsSet",
-        "ref": "master",
-        "path": "skills/third-party/reverse-engineer-anything"
+        "type": "github",
+        "repo": "morluto/rea",
+        "ref": "main",
+        "path": ".agents/skills/reverse-engineer-anything"
       },
       "author": "",
       "license": "",
@@ -1285,6 +1366,23 @@
       "sha256": "9aa7c602a7004e53beb99c4399ec61773395d328b0faf64b968086d44b4c59b5"
     },
     {
+      "name": "cad",
+      "root": "agents",
+      "authorship": "third-party",
+      "source": {
+        "type": "github",
+        "repo": "earthtojake/text-to-cad",
+        "ref": "main",
+        "path": "skills/cad",
+        "sha256": "2f165c8a749a150cbf044a5ac4d78b74d3fa00ef813990fab490de4a1a87456e"
+      },
+      "author": "",
+      "license": "MIT",
+      "sizeKB": 193,
+      "needsNodeModules": false,
+      "sha256": "9e7e6277950eccd99c00736e89fbf3a382eaff638957ee530ab1671fcee8ac0b"
+    },
+    {
       "name": "code-review",
       "root": "agents",
       "authorship": "third-party",
@@ -1413,6 +1511,40 @@
       "sizeKB": 746,
       "needsNodeModules": false,
       "sha256": "6776d425dbb625b432c08fcc3768d974c415b91442d852626736861047e2dbcb"
+    },
+    {
+      "name": "engineering-drawing",
+      "root": "agents",
+      "authorship": "third-party",
+      "source": {
+        "type": "github",
+        "repo": "earthtojake/text-to-cad",
+        "ref": "main",
+        "path": "skills/engineering-drawing",
+        "sha256": "a1160c6c73c6636e7f99f9c8efbb814295a5ae2d486cd138743caaf01acdb864"
+      },
+      "author": "",
+      "license": "MIT",
+      "sizeKB": 12,
+      "needsNodeModules": false,
+      "sha256": "a3a4d46279fe745702887be2b6663faea5ee241d3ed5219e3ed5285a7c7efc57"
+    },
+    {
+      "name": "fea",
+      "root": "agents",
+      "authorship": "third-party",
+      "source": {
+        "type": "github",
+        "repo": "earthtojake/text-to-cad",
+        "ref": "main",
+        "path": "skills/fea",
+        "sha256": "1ec08694fe6ed6623f154c8316cebe0563c3b879952ae9b3c6f86e136c9c42b4"
+      },
+      "author": "",
+      "license": "MIT",
+      "sizeKB": 33,
+      "needsNodeModules": false,
+      "sha256": "d43787a1d51fe9d1122b05ef54f8e13b3a154725b478b98c20b81abe02ebef7d"
     },
     {
       "name": "frontend-design",
@@ -1614,7 +1746,8 @@
         "type": "github",
         "repo": "blader/humanizer",
         "ref": "main",
-        "path": "."
+        "path": ".",
+        "sha256": "3013910ef5433dab12f0d2b86d9cf9e3421a253ef986518a68ef07aa29629bdc"
       },
       "author": "",
       "license": "MIT",
@@ -1630,7 +1763,8 @@
         "type": "github",
         "repo": "pbakaus/impeccable",
         "ref": "main",
-        "path": ".agents/skills/impeccable"
+        "path": ".agents/skills/impeccable",
+        "sha256": "7c06f7835f0aecb31f5a76e80d33db2703679c44e4a93fdf3af6d180f2b7465a"
       },
       "author": "",
       "license": "",
@@ -1752,6 +1886,23 @@
       "sha256": "0f9bee80237d991ff173dca498a6efa9d942b05659013a1211df55bd620d2faa"
     },
     {
+      "name": "pcb",
+      "root": "agents",
+      "authorship": "third-party",
+      "source": {
+        "type": "github",
+        "repo": "earthtojake/text-to-cad",
+        "ref": "main",
+        "path": "skills/pcb",
+        "sha256": "e6497d2b936c4411d05de9e7b61438ed3385de6dd2275206293bcb4fcd065f30"
+      },
+      "author": "",
+      "license": "MIT",
+      "sizeKB": 88,
+      "needsNodeModules": false,
+      "sha256": "f71139ab61d30307eb9a8f0cc2dad0413fa4416faa522ca1409e3d93ea614b07"
+    },
+    {
       "name": "pdf",
       "root": "agents",
       "authorship": "third-party",
@@ -1766,6 +1917,23 @@
       "sizeKB": 69,
       "needsNodeModules": false,
       "sha256": "d1c7caf5f35eb7d37877dd7fc33a095037be2b34fb5d2f7f4d43bde3165bb4ee"
+    },
+    {
+      "name": "print3d",
+      "root": "agents",
+      "authorship": "third-party",
+      "source": {
+        "type": "github",
+        "repo": "earthtojake/text-to-cad",
+        "ref": "main",
+        "path": "skills/print3d",
+        "sha256": "9c6f0fafac1384ec7335421ee11c506b39ea215b9c30892655ccf80b2022e923"
+      },
+      "author": "",
+      "license": "MIT",
+      "sizeKB": 9,
+      "needsNodeModules": false,
+      "sha256": "5543988a96043d47ed16b553e66cd01a9293b8bdb1b8492dfe17f7b0560ad49f"
     },
     {
       "name": "proactive-self-improving-agent",
@@ -1798,6 +1966,74 @@
       "sizeKB": 355,
       "needsNodeModules": false,
       "sha256": "86ec318c8e329fff399225f148d0ce3b0e4c8247501c5ad23ac42293bc05d52a"
+    },
+    {
+      "name": "render",
+      "root": "agents",
+      "authorship": "third-party",
+      "source": {
+        "type": "github",
+        "repo": "earthtojake/text-to-cad",
+        "ref": "main",
+        "path": "skills/render",
+        "sha256": "b480f3ccfe8581903f3f3c1be239e98842d808c0c99276dac4ef6c3ddc89b1bc"
+      },
+      "author": "",
+      "license": "MIT",
+      "sizeKB": 22,
+      "needsNodeModules": false,
+      "sha256": "ed6b2067576fef4d918a759ae18a2c5c1f0142e6376462042f3ce3c9377874cb"
+    },
+    {
+      "name": "robot-simulation",
+      "root": "agents",
+      "authorship": "third-party",
+      "source": {
+        "type": "github",
+        "repo": "earthtojake/text-to-cad",
+        "ref": "main",
+        "path": "skills/robot-simulation",
+        "sha256": "5deed8bd7a27fb296b4fdca07c1b70f62238a50d293b000c58f61a4c231c641c"
+      },
+      "author": "",
+      "license": "MIT",
+      "sizeKB": 138,
+      "needsNodeModules": false,
+      "sha256": "a4e90a7da285fa763a58466c6003515874085c8f67a5bdadd44cc7d72ee1bd34"
+    },
+    {
+      "name": "safe-anything",
+      "root": "agents",
+      "authorship": "third-party",
+      "source": {
+        "type": "github",
+        "repo": "erkamyaman/safe-anything",
+        "ref": "main",
+        "path": "skills/safe-anything",
+        "sha256": "073df3b6823100cb2e8f184812b6080c7e4c40148f924a04f42f143b49ab8298"
+      },
+      "author": "",
+      "license": "",
+      "sizeKB": 3,
+      "needsNodeModules": false,
+      "sha256": "cacfb8f3c0b0d821ebaaad6cc13e350a888494ffcf103b83a57a101a9bc32178"
+    },
+    {
+      "name": "sendcutsend",
+      "root": "agents",
+      "authorship": "third-party",
+      "source": {
+        "type": "github",
+        "repo": "earthtojake/text-to-cad",
+        "ref": "main",
+        "path": "skills/sendcutsend",
+        "sha256": "6be176dcee81cca6c92507e5a6bb1508e33aef102bd7324b8f0eef6c54983f0c"
+      },
+      "author": "",
+      "license": "MIT",
+      "sizeKB": 13,
+      "needsNodeModules": false,
+      "sha256": "dc31eb77e1eaa39372bab02168bc3d35ca43c971284e0f7b192bd8741fe50052"
     },
     {
       "name": "skill-creator",
@@ -2031,7 +2267,8 @@
         "type": "github",
         "repo": "Jakubantalik/transitions.dev",
         "ref": "main",
-        "path": "skills/transitions-dev"
+        "path": "skills/transitions-dev",
+        "sha256": "0fefc70a1254b1945f28f841d73ff6438d21eff937a908e9f96be2f403a76706"
       },
       "author": "",
       "license": "Free for personal and commercial use; see LICENSE.txt (no redistribution of the library itself)",
@@ -2118,22 +2355,6 @@
       "sizeKB": 10,
       "needsNodeModules": false,
       "sha256": "a6c67c1900064347c2a329990dd3c555657c51c3ec53b259a08aa01a2c26139a"
-    },
-    {
-      "name": "lenswright",
-      "root": "opencode",
-      "authorship": "original",
-      "source": {
-        "type": "repo",
-        "repo": "DracieVajko/Dracievajko-SkillsSet",
-        "ref": "master",
-        "path": "skills/original/lenswright"
-      },
-      "author": "DracieVajko",
-      "license": "MIT",
-      "sizeKB": 25,
-      "needsNodeModules": false,
-      "sha256": "809de7083eb2679c5f59edc0c6deb3758bc54c268d7c8e56df29585a543d612d"
     }
   ]
 }

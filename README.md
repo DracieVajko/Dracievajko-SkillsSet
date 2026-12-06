@@ -118,6 +118,7 @@ truth.
 |------|---------|
 | `sync/collection.json` | **The collection**: every skill and plugin, how it installs, which agents see it, where it was seen, plus coverage gaps and hash drift. |
 | `sync/manifest.json` | The same collection in the schema the installer reads. This is the only install manifest, never a per-computer snapshot. |
+| `sync/source-hashes.json` | Local, gitignored upstream-hash cache for rebuilds; `--check` never reads or writes it. |
 | `sync/cindy-plugins.json` | Plugins for Cindy, OpenCode and OpenDesign, with what each needs to be authorized again. |
 | `sync/optional.json` | Disabled skills (not installed); empty when everything is enabled. |
 | `sync/prune-optional.py` | Moves disabled skills out of every agent root into `~/.config/opencode/skills-disabled/`. |
@@ -137,6 +138,11 @@ python sync\prune-optional.py       # move disabled skills out of every root
 python sync\generate-manifest.py    # record this computer as evidence
 python sync\build-collection.py     # refresh the shared collection
 ```
+
+`build-collection.py --check` is a pure read: it never calls `gh`, never writes
+the hash cache, and checks committed outputs rather than upstream freshness.
+Use `--require-upstream-hashes` for a release rebuild that must not fall back
+to a machine hash.
 
 The script never overwrites an existing skill folder without `-Force`, and it
 reports upstream drift, unresolved skills and failures instead of guessing.

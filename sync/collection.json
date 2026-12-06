@@ -284,20 +284,8 @@
   },
   "gaps": {
     "dracievajko": [
-      "cad",
-      "create-individual-calendar-events-from-earnings-dates-list",
-      "ds-note-formatter",
-      "engineering-drawing",
-      "fea",
-      "frontend-design-resources",
-      "pcb",
-      "print3d",
       "prism",
-      "prism-local",
-      "render",
-      "robot-simulation",
-      "safe-anything",
-      "sendcutsend"
+      "prism-local"
     ],
     "randall": []
   },
@@ -1003,12 +991,14 @@
         "roo"
       ],
       "machines": [
+        "dracievajko",
         "randall"
       ],
       "sha256": {
-        "randall": "2f165c8a749a150cbf044a5ac4d78b74d3fa00ef813990fab490de4a1a87456e"
+        "randall": "2f165c8a749a150cbf044a5ac4d78b74d3fa00ef813990fab490de4a1a87456e",
+        "dracievajko": "9e7e6277950eccd99c00736e89fbf3a382eaff638957ee530ab1671fcee8ac0b"
       },
-      "drift": false,
+      "drift": true,
       "needsNodeModules": false
     },
     {
@@ -1150,10 +1140,12 @@
         "qwen"
       ],
       "machines": [
+        "dracievajko",
         "randall"
       ],
       "sha256": {
-        "randall": "190a460c75c8065dd851b98ac1f409294e653dd8b08c767cb003a500b401c44a"
+        "randall": "190a460c75c8065dd851b98ac1f409294e653dd8b08c767cb003a500b401c44a",
+        "dracievajko": "190a460c75c8065dd851b98ac1f409294e653dd8b08c767cb003a500b401c44a"
       },
       "drift": false,
       "needsNodeModules": false
@@ -1394,7 +1386,8 @@
         "type": "github",
         "repo": "Dvorinka/desloppify",
         "ref": "main",
-        "path": "desloppify/data/global"
+        "path": "desloppify/data/global",
+        "sha256": "16f16e626af554bb7eef7d062c0051c7d5a68d3bb14c3f28305ce3db9ffab2e0"
       },
       "author": "",
       "license": "",
@@ -1561,10 +1554,12 @@
         "qwen"
       ],
       "machines": [
+        "dracievajko",
         "randall"
       ],
       "sha256": {
-        "randall": "16f3c54765d65ac0d1660ea881bf10e7c85bf8455a3f59da7de56cb7bad3f813"
+        "randall": "16f3c54765d65ac0d1660ea881bf10e7c85bf8455a3f59da7de56cb7bad3f813",
+        "dracievajko": "16f3c54765d65ac0d1660ea881bf10e7c85bf8455a3f59da7de56cb7bad3f813"
       },
       "drift": false,
       "needsNodeModules": false
@@ -1675,12 +1670,14 @@
         "roo"
       ],
       "machines": [
+        "dracievajko",
         "randall"
       ],
       "sha256": {
-        "randall": "a1160c6c73c6636e7f99f9c8efbb814295a5ae2d486cd138743caaf01acdb864"
+        "randall": "a1160c6c73c6636e7f99f9c8efbb814295a5ae2d486cd138743caaf01acdb864",
+        "dracievajko": "a3a4d46279fe745702887be2b6663faea5ee241d3ed5219e3ed5285a7c7efc57"
       },
-      "drift": false,
+      "drift": true,
       "needsNodeModules": false
     },
     {
@@ -1712,12 +1709,14 @@
         "roo"
       ],
       "machines": [
+        "dracievajko",
         "randall"
       ],
       "sha256": {
-        "randall": "1ec08694fe6ed6623f154c8316cebe0563c3b879952ae9b3c6f86e136c9c42b4"
+        "randall": "1ec08694fe6ed6623f154c8316cebe0563c3b879952ae9b3c6f86e136c9c42b4",
+        "dracievajko": "d43787a1d51fe9d1122b05ef54f8e13b3a154725b478b98c20b81abe02ebef7d"
       },
-      "drift": false,
+      "drift": true,
       "needsNodeModules": false
     },
     {
@@ -1896,10 +1895,12 @@
         "qwen"
       ],
       "machines": [
+        "dracievajko",
         "randall"
       ],
       "sha256": {
-        "randall": "3785fe0ec84d878c8f7ad574ee7617b571d91291a394325bc419918067f193ac"
+        "randall": "3785fe0ec84d878c8f7ad574ee7617b571d91291a394325bc419918067f193ac",
+        "dracievajko": "3785fe0ec84d878c8f7ad574ee7617b571d91291a394325bc419918067f193ac"
       },
       "drift": false,
       "needsNodeModules": false
@@ -2553,7 +2554,8 @@
         "type": "github",
         "repo": "blader/humanizer",
         "ref": "main",
-        "path": "."
+        "path": ".",
+        "sha256": "3013910ef5433dab12f0d2b86d9cf9e3421a253ef986518a68ef07aa29629bdc"
       },
       "author": "",
       "license": "MIT",
@@ -2628,7 +2630,8 @@
         "type": "github",
         "repo": "pbakaus/impeccable",
         "ref": "main",
-        "path": ".agents/skills/impeccable"
+        "path": ".agents/skills/impeccable",
+        "sha256": "7c06f7835f0aecb31f5a76e80d33db2703679c44e4a93fdf3af6d180f2b7465a"
       },
       "author": "",
       "license": "",
@@ -3101,12 +3104,14 @@
         "roo"
       ],
       "machines": [
+        "dracievajko",
         "randall"
       ],
       "sha256": {
-        "randall": "e6497d2b936c4411d05de9e7b61438ed3385de6dd2275206293bcb4fcd065f30"
+        "randall": "e6497d2b936c4411d05de9e7b61438ed3385de6dd2275206293bcb4fcd065f30",
+        "dracievajko": "f71139ab61d30307eb9a8f0cc2dad0413fa4416faa522ca1409e3d93ea614b07"
       },
-      "drift": false,
+      "drift": true,
       "needsNodeModules": false
     },
     {
@@ -3287,12 +3292,14 @@
         "roo"
       ],
       "machines": [
+        "dracievajko",
         "randall"
       ],
       "sha256": {
-        "randall": "9c6f0fafac1384ec7335421ee11c506b39ea215b9c30892655ccf80b2022e923"
+        "randall": "9c6f0fafac1384ec7335421ee11c506b39ea215b9c30892655ccf80b2022e923",
+        "dracievajko": "5543988a96043d47ed16b553e66cd01a9293b8bdb1b8492dfe17f7b0560ad49f"
       },
-      "drift": false,
+      "drift": true,
       "needsNodeModules": false
     },
     {
@@ -3450,7 +3457,8 @@
         "type": "github",
         "repo": "morluto/rea",
         "ref": "main",
-        "path": ".agents/skills/rea-analysis-optimization"
+        "path": ".agents/skills/rea-analysis-optimization",
+        "sha256": "554817f8535aba08f642b0ee3e8bc81bc3046cf82c2afb9fd1ce85a7fd07b471"
       },
       "author": "",
       "license": "",
@@ -3524,7 +3532,8 @@
         "type": "github",
         "repo": "morluto/rea",
         "ref": "main",
-        "path": ".agents/skills/rea-ci-tests-audit"
+        "path": ".agents/skills/rea-ci-tests-audit",
+        "sha256": "fa08a3d91216403536b9b1ac70d160be6edc28c9497e0b55eddd32f7bb14195f"
       },
       "author": "",
       "license": "",
@@ -3561,7 +3570,8 @@
         "type": "github",
         "repo": "morluto/rea",
         "ref": "main",
-        "path": ".agents/skills/rea-tool-design"
+        "path": ".agents/skills/rea-tool-design",
+        "sha256": "2d76570363526eabe93f0d073204d34c28eede931485967bc10bab9f4f56ca44"
       },
       "author": "",
       "license": "",
@@ -3618,12 +3628,14 @@
         "roo"
       ],
       "machines": [
+        "dracievajko",
         "randall"
       ],
       "sha256": {
-        "randall": "b480f3ccfe8581903f3f3c1be239e98842d808c0c99276dac4ef6c3ddc89b1bc"
+        "randall": "b480f3ccfe8581903f3f3c1be239e98842d808c0c99276dac4ef6c3ddc89b1bc",
+        "dracievajko": "ed6b2067576fef4d918a759ae18a2c5c1f0142e6376462042f3ce3c9377874cb"
       },
-      "drift": false,
+      "drift": true,
       "needsNodeModules": false
     },
     {
@@ -3729,12 +3741,14 @@
         "roo"
       ],
       "machines": [
+        "dracievajko",
         "randall"
       ],
       "sha256": {
-        "randall": "5deed8bd7a27fb296b4fdca07c1b70f62238a50d293b000c58f61a4c231c641c"
+        "randall": "5deed8bd7a27fb296b4fdca07c1b70f62238a50d293b000c58f61a4c231c641c",
+        "dracievajko": "a4e90a7da285fa763a58466c6003515874085c8f67a5bdadd44cc7d72ee1bd34"
       },
-      "drift": false,
+      "drift": true,
       "needsNodeModules": false
     },
     {
@@ -3766,12 +3780,14 @@
         "roo"
       ],
       "machines": [
+        "dracievajko",
         "randall"
       ],
       "sha256": {
-        "randall": "073df3b6823100cb2e8f184812b6080c7e4c40148f924a04f42f143b49ab8298"
+        "randall": "073df3b6823100cb2e8f184812b6080c7e4c40148f924a04f42f143b49ab8298",
+        "dracievajko": "cacfb8f3c0b0d821ebaaad6cc13e350a888494ffcf103b83a57a101a9bc32178"
       },
-      "drift": false,
+      "drift": true,
       "needsNodeModules": false
     },
     {
@@ -3803,12 +3819,14 @@
         "roo"
       ],
       "machines": [
+        "dracievajko",
         "randall"
       ],
       "sha256": {
-        "randall": "6be176dcee81cca6c92507e5a6bb1508e33aef102bd7324b8f0eef6c54983f0c"
+        "randall": "6be176dcee81cca6c92507e5a6bb1508e33aef102bd7324b8f0eef6c54983f0c",
+        "dracievajko": "dc31eb77e1eaa39372bab02168bc3d35ca43c971284e0f7b192bd8741fe50052"
       },
-      "drift": false,
+      "drift": true,
       "needsNodeModules": false
     },
     {
@@ -4426,7 +4444,8 @@
         "type": "github",
         "repo": "Jakubantalik/transitions.dev",
         "ref": "main",
-        "path": "skills/transitions-dev"
+        "path": "skills/transitions-dev",
+        "sha256": "0fefc70a1254b1945f28f841d73ff6438d21eff937a908e9f96be2f403a76706"
       },
       "author": "",
       "license": "Free for personal and commercial use; see LICENSE.txt (no redistribution of the library itself)",

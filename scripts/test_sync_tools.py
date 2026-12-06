@@ -149,6 +149,23 @@ class BuildCollectionManifestTests(unittest.TestCase):
         self.assertEqual("upstream", manifest["skills"][0]["sha256"])
         upstream.assert_called_once()
 
+    def test_require_upstream_raises_when_hash_is_unresolved(self):
+        with mock.patch.object(build_collection, "upstream_skill_hash", return_value=""):
+            with self.assertRaises(common.DataError) as caught:
+                build_collection.install_manifest(
+                    self._collection(), require_upstream=True
+                )
+        self.assertIn("demo", str(caught.exception))
+
+    def test_require_upstream_accepts_resolved_hash(self):
+        with mock.patch.object(
+            build_collection, "upstream_skill_hash", return_value="upstream"
+        ):
+            manifest = build_collection.install_manifest(
+                self._collection(), require_upstream=True
+            )
+        self.assertEqual("upstream", manifest["skills"][0]["sha256"])
+
 
 class CheckModeTests(unittest.TestCase):
     """--check must be a pure read, even when manifest.json is missing."""
@@ -225,6 +242,13 @@ class CheckModeTests(unittest.TestCase):
             self.assertEqual(data, path.read_bytes())
         self.assertFalse(self.cache.exists())
 
+    def test_check_does_not_read_hash_cache(self):
+        self.write_outputs()
+        with mock.patch.object(
+            build_collection, "load_hash_cache", side_effect=AssertionError("cache read")
+        ):
+            self.assertEqual(0, self.run_main("--check"))
+
     def test_check_without_manifest_is_stale_and_writes_nothing(self):
         self.write_outputs()
         self.manifest.unlink()
@@ -250,6 +274,23 @@ class CheckModeTests(unittest.TestCase):
                 self.assertEqual(1, self.run_main("--check"))
         self.assertIn("manifest.json", output.getvalue())
         self.assertFalse(self.cache.exists())
+
+    def test_check_rejects_require_upstream_flag(self):
+        with mock.patch.object(
+            sys,
+            "argv",
+            ["build-collection.py", "--check", "--require-upstream-hashes"],
+        ):
+            with contextlib.redirect_stderr(io.StringIO()):
+                with self.assertRaises(SystemExit):
+                    build_collection.main()
+
+    def test_require_upstream_flag_fails_without_upstream(self):
+        with mock.patch.object(build_collection, "upstream_skill_hash", return_value=""):
+            error = io.StringIO()
+            with contextlib.redirect_stderr(error):
+                self.assertEqual(1, self.run_main("--require-upstream-hashes"))
+        self.assertIn("cannot resolve upstream hashes", error.getvalue())
 
     def test_check_reports_each_stale_output(self):
         self.write_outputs()

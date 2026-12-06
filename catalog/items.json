@@ -1494,7 +1494,8 @@
     "required_tools": "unknown",
     "required_sidecar_files": "none",
     "runtime_requirements": "N/A (link-only)",
-    "compatibility_notes": "Link-only reference"
+    "compatibility_notes": "Link-only reference",
+    "sha256": "7c06f7835f0aecb31f5a76e80d33db2703679c44e4a93fdf3af6d180f2b7465a"
   },
   {
     "id": "jakubkrehel/make-interfaces-feel-better:make-interfaces-feel-better",
@@ -1536,7 +1537,8 @@
     "required_tools": "unknown",
     "required_sidecar_files": "none",
     "runtime_requirements": "N/A (link-only)",
-    "compatibility_notes": "Link-only reference"
+    "compatibility_notes": "Link-only reference",
+    "sha256": "0fefc70a1254b1945f28f841d73ff6438d21eff937a908e9f96be2f403a76706"
   },
   {
     "id": "Jakubantalik/transitions.dev:transitions-polish",
@@ -4788,7 +4790,8 @@
     "required_tools": "unknown",
     "required_sidecar_files": "none",
     "runtime_requirements": "N/A (link-only)",
-    "compatibility_notes": "Link-only reference; SKILL.md byte-identical to the installed copy (verified 2026-11-18)."
+    "compatibility_notes": "Link-only reference; SKILL.md byte-identical to the installed copy (verified 2026-11-18).",
+    "sha256": "554817f8535aba08f642b0ee3e8bc81bc3046cf82c2afb9fd1ce85a7fd07b471"
   },
   {
     "id": "morluto/rea:rea-changelog-update",
@@ -4830,7 +4833,8 @@
     "required_tools": "unknown",
     "required_sidecar_files": "none",
     "runtime_requirements": "N/A (link-only)",
-    "compatibility_notes": "Link-only reference; SKILL.md byte-identical to the installed copy (verified 2026-11-18)."
+    "compatibility_notes": "Link-only reference; SKILL.md byte-identical to the installed copy (verified 2026-11-18).",
+    "sha256": "fa08a3d91216403536b9b1ac70d160be6edc28c9497e0b55eddd32f7bb14195f"
   },
   {
     "id": "morluto/rea:rea-tool-design",
@@ -4851,7 +4855,8 @@
     "required_tools": "unknown",
     "required_sidecar_files": "none",
     "runtime_requirements": "N/A (link-only)",
-    "compatibility_notes": "Link-only reference; SKILL.md byte-identical to the installed copy (verified 2026-11-18)."
+    "compatibility_notes": "Link-only reference; SKILL.md byte-identical to the installed copy (verified 2026-11-18).",
+    "sha256": "2d76570363526eabe93f0d073204d34c28eede931485967bc10bab9f4f56ca44"
   },
   {
     "id": "langchain-ai/design-agent:deep-agents-memory",
@@ -5418,7 +5423,8 @@
     "required_tools": "unknown",
     "required_sidecar_files": "none",
     "runtime_requirements": "N/A (link-only)",
-    "compatibility_notes": "Link-only reference to the canonical desloppify repository. The installed copy was aligned to the public desloppify/data/global/SKILL.md on 2026-11-18."
+    "compatibility_notes": "Link-only reference to the canonical desloppify repository. The installed copy was aligned to the public desloppify/data/global/SKILL.md on 2026-11-18.",
+    "sha256": "16f16e626af554bb7eef7d062c0051c7d5a68d3bb14c3f28305ce3db9ffab2e0"
   },
   {
     "id": "blader/humanizer:humanizer",
@@ -5439,7 +5445,8 @@
     "required_tools": "unknown",
     "required_sidecar_files": "none",
     "runtime_requirements": "N/A (link-only)",
-    "compatibility_notes": "Link-only reference; upstream v4.0.0 installed on this computer on 2026-11-18 (hash-verified). The skill is the repository root."
+    "compatibility_notes": "Link-only reference; upstream v4.0.0 installed on this computer on 2026-11-18 (hash-verified). The skill is the repository root.",
+    "sha256": "3013910ef5433dab12f0d2b86d9cf9e3421a253ef986518a68ef07aa29629bdc"
   },
   {
     "id": "HenokCodez/Motion-Studio:editor-v1",

@@ -18,6 +18,7 @@ python sync\build-collection.py     # all evidence -> collection.json, manifest.
 |------|---------|
 | `collection.json` | **The collection**: every skill and plugin, how it installs, which agents see it, where it was seen, coverage gaps and hash drift. |
 | `manifest.json` | The same collection in the schema `scripts/sync-skills.ps1` installs from. This is the only install manifest. |
+| `source-hashes.json` | Local, gitignored cache of upstream `SKILL.md` hashes used by a rebuild. `--check` never reads or writes it; catalog `sha256` is the committed authority. |
 | `machines/<machineId>.json` | Raw evidence from one computer: installed skills, harness roots, app-managed skills, junctions, drift. Never edited by hand. |
 | `cindy-plugins.json` | Plugins for Cindy, OpenCode and OpenDesign, with what each one needs to be authorized again. |
 | `optional.json` | Disabled skills (not installed); empty when everything is enabled. |
@@ -117,8 +118,22 @@ python sync\generate-manifest.py --check   # this computer's evidence is current
 python sync\build-collection.py --check    # collection.json, manifest.json, unresolved.md are current
 ```
 
-`build-collection.py --check` runs in CI. It is deterministic: the same
-evidence files always produce the same collection.
+`build-collection.py --check` runs in CI. It is a pure read: it never calls
+`gh` and never reads or writes `source-hashes.json`. It verifies that the three generated
+files match the committed evidence; it does not verify that upstream hashes are
+still current. Run a normal rebuild deliberately to refresh them.
+
+A GitHub skill's `sha256` in `catalog/items.json` is authoritative, so any
+computer can reproduce the manifest without network access. For a release
+rebuild, require it:
+
+```powershell
+python sync\build-collection.py --require-upstream-hashes
+```
+
+That flag fails instead of falling back to a machine hash when a GitHub skill
+has no catalog `sha256` and no resolvable upstream hash. Resolve it with
+`gh auth login`, a warmed `source-hashes.json`, or a catalog `sha256`.
 
 The merge is monotonic. If a computer's evidence file is missing, its skills
 stay in `collection.json`; the correct fix is to restore the evidence, not to

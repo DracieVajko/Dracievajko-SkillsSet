@@ -18,6 +18,14 @@ only adds its own evidence file and cannot overwrite the shared collection.
 Usage
     python sync/build-collection.py
     python sync/build-collection.py --check
+    python sync/build-collection.py --require-upstream-hashes
+
+``--check`` is a pure read: it never calls ``gh`` and never reads or writes
+``source-hashes.json``. It verifies that the three generated files match the
+committed evidence, not that upstream hashes are still current; run a normal
+rebuild deliberately to refresh them. ``--require-upstream-hashes`` makes a
+rebuild fail instead of falling back to a machine hash when a GitHub skill has
+no authoritative hash (catalog ``sha256`` or a resolvable upstream one).
 """
 
 from __future__ import annotations
@@ -403,17 +411,21 @@ def install_manifest(
     collection: CollectionDocument,
     existing_manifest: ManifestDocument | None = None,
     allow_network: bool = True,
+    require_upstream: bool = False,
 ) -> ManifestDocument:
     """The collection in the schema scripts/sync-skills.ps1 already understands.
 
     When ``existing_manifest`` is supplied, hashes already recorded there are
     reused before any upstream lookup. ``allow_network=False`` guarantees the
     network is never consulted, even when a skill has no recorded hash yet;
-    ``--check`` always sets it, so a check is a pure read.
+    ``--check`` always sets it, so a check is a pure read. ``require_upstream``
+    raises DataError rather than silently falling back when a GitHub skill has
+    no authoritative hash.
     """
     names_by_root: dict[str, list[str]] = {}
     union_skills = []
-    hash_cache = load_hash_cache()
+    unresolved_hashes: list[str] = []
+    hash_cache = load_hash_cache() if allow_network else {}
     existing_hashes = {
         skill["name"]: skill.get("sha256", "")
         for skill in (existing_manifest or {}).get("skills", [])
@@ -426,10 +438,16 @@ def install_manifest(
         canonical = source.get("sha256") or repo_hash(source)
         if not canonical:
             canonical = existing_hashes.get(skill["name"], "")
-        if not canonical and source.get("type") == "github" and allow_network:
-            canonical = upstream_skill_hash(
-                skill["source"], hash_cache, write_cache=existing_manifest is None
-            )
+        if not canonical and source.get("type") == "github":
+            if allow_network:
+                canonical = upstream_skill_hash(
+                    skill["source"], hash_cache, write_cache=existing_manifest is None
+                )
+            if not canonical and require_upstream:
+                unresolved_hashes.append(
+                    f"{skill['name']} ({source.get('repo') or '?'}@"
+                    f"{source.get('ref') or 'main'}:{source.get('path') or '.'})"
+                )
         if not canonical and hashes:
             counts = Counter(hashes.values())
             canonical = sorted(counts, key=lambda h: (-counts[h], h))[0]
@@ -448,6 +466,14 @@ def install_manifest(
             }
         )
         names_by_root.setdefault(skill["install"]["root"], []).append(skill["name"])
+
+    if unresolved_hashes:
+        raise DataError(
+            "cannot resolve upstream hashes for: "
+            + ", ".join(unresolved_hashes)
+            + "; run gh auth login, warm sync/source-hashes.json, or add sha256 to "
+            "the catalog record"
+        )
 
     all_names = [skill["name"] for skill in union_skills]
     return {
@@ -543,7 +569,14 @@ def unresolved_markdown(collection: dict) -> str:
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--check", action="store_true", help="fail if a shared file is stale")
+    parser.add_argument(
+        "--require-upstream-hashes",
+        action="store_true",
+        help="fail instead of falling back when a GitHub skill has no authoritative hash",
+    )
     args = parser.parse_args()
+    if args.check and args.require_upstream_hashes:
+        parser.error("--require-upstream-hashes cannot be combined with --check")
 
     try:
         collection = build()
@@ -554,7 +587,10 @@ def main() -> int:
         manifest_text = (
             json.dumps(
                 install_manifest(
-                    collection, existing_manifest, allow_network=not args.check
+                    collection,
+                    existing_manifest,
+                    allow_network=not args.check,
+                    require_upstream=args.require_upstream_hashes,
                 ),
                 indent=2,
                 ensure_ascii=False,
