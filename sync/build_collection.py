@@ -402,12 +402,14 @@ def upstream_skill_hash(source: dict, cache: dict[str, str], write_cache: bool =
 def install_manifest(
     collection: CollectionDocument,
     existing_manifest: ManifestDocument | None = None,
+    allow_network: bool = True,
 ) -> ManifestDocument:
     """The collection in the schema scripts/sync-skills.ps1 already understands.
 
-    When ``existing_manifest`` is supplied (the --check path), hashes already
-    recorded there are reused and the network is never consulted, so a check
-    is a pure read.
+    When ``existing_manifest`` is supplied, hashes already recorded there are
+    reused before any upstream lookup. ``allow_network=False`` guarantees the
+    network is never consulted, even when a skill has no recorded hash yet;
+    ``--check`` always sets it, so a check is a pure read.
     """
     names_by_root: dict[str, list[str]] = {}
     union_skills = []
@@ -424,7 +426,7 @@ def install_manifest(
         canonical = source.get("sha256") or repo_hash(source)
         if not canonical:
             canonical = existing_hashes.get(skill["name"], "")
-        if not canonical and source.get("type") == "github":
+        if not canonical and source.get("type") == "github" and allow_network:
             canonical = upstream_skill_hash(
                 skill["source"], hash_cache, write_cache=existing_manifest is None
             )
@@ -551,7 +553,9 @@ def main() -> int:
         collection_text = json.dumps(collection, indent=2, ensure_ascii=False) + "\n"
         manifest_text = (
             json.dumps(
-                install_manifest(collection, existing_manifest),
+                install_manifest(
+                    collection, existing_manifest, allow_network=not args.check
+                ),
                 indent=2,
                 ensure_ascii=False,
             )

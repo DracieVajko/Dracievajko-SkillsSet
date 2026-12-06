@@ -1,9 +1,14 @@
 #!/usr/bin/env python3
 """Unit tests for the sync/ pipeline helpers and pure functions."""
 
+import contextlib
+import io
+import json
 import sys
+import tempfile
 import unittest
 from pathlib import Path
+from unittest import mock
 
 ROOT = Path(__file__).resolve().parent.parent
 SYNC = ROOT / "sync"
@@ -126,6 +131,137 @@ class BuildCollectionManifestTests(unittest.TestCase):
             collection, {"skills": [{"name": "demo", "sha256": "old"}]}
         )
         self.assertEqual("from-catalog", manifest["skills"][0]["sha256"])
+
+    def test_allow_network_false_never_resolves_upstream(self):
+        with mock.patch.object(
+            build_collection, "upstream_skill_hash", side_effect=AssertionError("network")
+        ):
+            manifest = build_collection.install_manifest(
+                self._collection(), {"skills": []}, allow_network=False
+            )
+        self.assertEqual("", manifest["skills"][0]["sha256"])
+
+    def test_network_is_used_when_allowed(self):
+        with mock.patch.object(
+            build_collection, "upstream_skill_hash", return_value="upstream"
+        ) as upstream:
+            manifest = build_collection.install_manifest(self._collection())
+        self.assertEqual("upstream", manifest["skills"][0]["sha256"])
+        upstream.assert_called_once()
+
+
+class CheckModeTests(unittest.TestCase):
+    """--check must be a pure read, even when manifest.json is missing."""
+
+    def setUp(self):
+        self._tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(self._tmp.cleanup)
+        root = Path(self._tmp.name)
+        sync = root / "sync"
+        (sync / "machines").mkdir(parents=True)
+        (root / "catalog").mkdir()
+        (root / "catalog" / "items.json").write_text("[]\n", encoding="utf-8")
+        snapshot = {
+            "machineId": "m1",
+            "skills": [
+                {
+                    "name": "demo",
+                    "sha256": "",
+                    "authorship": "third-party",
+                    "source": {
+                        "type": "github",
+                        "repo": "o/r",
+                        "ref": "main",
+                        "path": "skills/demo",
+                    },
+                    "root": "opencode",
+                }
+            ],
+        }
+        (sync / "machines" / "m1.json").write_text(
+            json.dumps(snapshot), encoding="utf-8"
+        )
+        self.collection = sync / "collection.json"
+        self.manifest = sync / "manifest.json"
+        self.unresolved = sync / "unresolved.md"
+        self.cache = sync / "source-hashes.json"
+        self._patches = [
+            mock.patch.object(build_collection, "SYNC_DIR", sync),
+            mock.patch.object(build_collection, "MACHINES_DIR", sync / "machines"),
+            mock.patch.object(build_collection, "COLLECTION", self.collection),
+            mock.patch.object(build_collection, "MANIFEST", self.manifest),
+            mock.patch.object(build_collection, "UNRESOLVED", self.unresolved),
+            mock.patch.object(build_collection, "PLUGINS", sync / "cindy-plugins.json"),
+            mock.patch.object(build_collection, "OPTIONAL", sync / "optional.json"),
+            mock.patch.object(build_collection, "HASH_CACHE", self.cache),
+        ]
+        for patcher in self._patches:
+            patcher.start()
+            self.addCleanup(patcher.stop)
+
+    def run_main(self, *args):
+        with mock.patch.object(sys, "argv", ["build-collection.py", *args]):
+            return build_collection.main()
+
+    def write_outputs(self):
+        with mock.patch.object(
+            build_collection, "upstream_skill_hash", return_value="upstream"
+        ):
+            with contextlib.redirect_stdout(io.StringIO()):
+                self.assertEqual(0, self.run_main())
+
+    def test_check_with_manifest_is_pure_and_repeatable(self):
+        self.write_outputs()
+        before = {
+            path: path.read_bytes()
+            for path in (self.collection, self.manifest, self.unresolved)
+        }
+        with mock.patch.object(
+            build_collection, "upstream_skill_hash", side_effect=AssertionError("network")
+        ):
+            self.assertEqual(0, self.run_main("--check"))
+            self.assertEqual(0, self.run_main("--check"))
+        for path, data in before.items():
+            self.assertEqual(data, path.read_bytes())
+        self.assertFalse(self.cache.exists())
+
+    def test_check_without_manifest_is_stale_and_writes_nothing(self):
+        self.write_outputs()
+        self.manifest.unlink()
+        with mock.patch.object(
+            build_collection, "upstream_skill_hash", side_effect=AssertionError("network")
+        ):
+            output = io.StringIO()
+            with contextlib.redirect_stdout(output):
+                self.assertEqual(1, self.run_main("--check"))
+        self.assertIn("manifest.json", output.getvalue())
+        self.assertFalse(self.cache.exists())
+
+    def test_check_with_incomplete_manifest_does_not_call_network(self):
+        self.write_outputs()
+        data = json.loads(self.manifest.read_text(encoding="utf-8"))
+        data["skills"] = []
+        self.manifest.write_text(json.dumps(data), encoding="utf-8")
+        with mock.patch.object(
+            build_collection, "upstream_skill_hash", side_effect=AssertionError("network")
+        ):
+            output = io.StringIO()
+            with contextlib.redirect_stdout(output):
+                self.assertEqual(1, self.run_main("--check"))
+        self.assertIn("manifest.json", output.getvalue())
+        self.assertFalse(self.cache.exists())
+
+    def test_check_reports_each_stale_output(self):
+        self.write_outputs()
+        for path in (self.collection, self.manifest, self.unresolved):
+            original = path.read_text(encoding="utf-8")
+            path.write_text(original + " ", encoding="utf-8")
+            output = io.StringIO()
+            with contextlib.redirect_stdout(output):
+                self.assertEqual(1, self.run_main("--check"))
+            self.assertIn(path.name, output.getvalue())
+            path.write_text(original, encoding="utf-8")
+            self.assertEqual(0, self.run_main("--check"))
 
 
 class GenerateManifestSourceTests(unittest.TestCase):
