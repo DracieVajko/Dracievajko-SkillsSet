@@ -7,7 +7,10 @@ live here, always clearly labeled:
 copied here. Their licenses and provenance stay with the upstream owners.
 The curated table below (purpose and license) and the direct upstream link
 list cover these link-only references.
-* **Bundled third-party skills** - none. All third-party skills are link-only.
+* **Bundled third-party skills** - Android and mobile UI/UX skills stored under
+  this directory with their upstream files intact. See
+  [`PROVENANCE.md`](PROVENANCE.md) for upstream repositories, pinned commits and
+  licenses.
 
 The catalog's complete list of external link-only skills is generated at
 [`docs/CATEGORY\\\_INDEX.md`](../../docs/CATEGORY_INDEX.md).
@@ -17,7 +20,7 @@ The catalog's complete list of external link-only skills is generated at
 | What | Count | Where |
 |------|------:|-------|
 | External link-only skills | 250 | referenced by URL; no content copied |
-| Bundled third-party skills | 0 | none; `skills/third-party/` holds provenance only |
+| Bundled third-party skills | 91 | `skills/third-party/` - upstream content with provenance |
 
 <!-- counts:end -->
 
@@ -27,9 +30,12 @@ supplied for this collection.
 
 ## Bundled third-party skills (local copies)
 
-None. The six reverse-engineering skills previously bundled here have been
-migrated to link-only references in `catalog/items.json` and are now installed
-only from their upstream repositories.
+Android and mobile UI/UX skills are bundled under this directory. Each keeps
+its upstream `SKILL.md`, reference files and license; see
+[`PROVENANCE.md`](PROVENANCE.md) for the upstream repository, pinned commit and
+license of every copy.
+
+## Curated third-party references (link-only)
 
 |Upstream skill|Catalog alias|What it is for|License|Original|
 |-|-|-|-|-|

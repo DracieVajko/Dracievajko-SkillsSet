@@ -110,7 +110,7 @@ their instructions.
 - `generate-fresh-ideas` — remix source material into five creative angles
 - `get-more-perspectives` — stress-test a decision with five advisor lenses
 - `github-code-documentation` — READMEs and technical documentation for scripts/programs
-- `lenswright` — local OpenAI-compatible AI server (images, OCR, VLM, audio, FFmpeg)
+- `lenswright` - Android-first local OpenAI-compatible AI server (images, OCR, VLM, audio, FFmpeg); the PC desktop build is legacy
 - `match-my-writing-style` — draft/reply in the user's authentic voice
 - `pen-testing` — authorized penetration testing with a written scope
 - `prep-for-meetings` — pre-meeting brief from Calendar/Gmail/Docs/Tasks

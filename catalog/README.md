@@ -12,10 +12,10 @@ Canonical structured catalog of this collection.
   - `pinned-links.txt` - 45 pinned commit/release links.
   - `README.md` - provenance and verification note.
 
-External skills are listed by name and link only; their code is not stored
-here. Six reverse-engineering skills are additionally bundled as local copies
-under `skills/third-party/` (from `zhaoxuya520/reverse-skill` and `morluto/rea`)
-and are tracked separately from the link catalog.
+External skills are listed by name and link only. Android and mobile UI/UX
+skills are additionally bundled under `skills/third-party/` with their upstream
+licenses and provenance in `skills/third-party/PROVENANCE.md`; they are tracked
+separately from the link catalog.
 
 ## Authority
 
@@ -41,14 +41,13 @@ error. It never falls back to an empty collection.
 | Catalog records with `authorship: link-only` | 250 |  |
 | Stable-branch links | 205 | `catalog/links/skill-links.txt` |
 | Pinned links | 45 | `catalog/links/pinned-links.txt` |
-| Bundled third-party skills | 0 | none; `skills/third-party/` holds provenance only |
+| Bundled third-party skills | 91 | `skills/third-party/` - upstream content with provenance |
 
 <!-- counts:end -->
 
-The link-only records cover the stable and the pinned link files. The
-reverse-engineering skills that are bundled as local copies under
-`skills/third-party/` are tracked separately from the link catalog and are not
-part of the link-only count.
+The link-only records cover the stable and the pinned link files. The bundled
+Android and mobile UI/UX skills under `skills/third-party/` are tracked
+separately from the link catalog and are not part of the link-only count.
 
 ## Link Verification
 

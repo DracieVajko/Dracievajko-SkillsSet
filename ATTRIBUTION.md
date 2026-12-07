@@ -1,8 +1,9 @@
 # Attribution and Licensing
 
 This is a personal curated collection of AI-agent resources. It contains
-original work and links to third-party work. Third-party skills are referenced
-by URL only; no third-party skill bodies are bundled in this repository.
+original work, link-only references and bundled third-party skills.
+Third-party content keeps its upstream license and is never relabeled as
+original.
 
 ## Authorship
 
@@ -15,15 +16,15 @@ The machine-readable catalog (`catalog/items.json`) tracks:
 | Catalog records with `authorship: original` | 25 |  |
 | Catalog records with `authorship: link-only` | 250 |  |
 | Catalog records | 275 | `catalog/items.json` |
-| Bundled third-party skills | 0 | none; `skills/third-party/` holds provenance only |
+| Bundled third-party skills | 91 | `skills/third-party/` - upstream content with provenance |
 
 <!-- counts:end -->
 
-All third-party skills, including the six reverse-engineering skills that were
-once bundled locally, are now link-only catalog records pointing at their
-original repositories (including `zhaoxuya520/reverse-skill` and `morluto/rea`).
-No third-party skill body is stored here; upstream licenses stay with their
-owners and are listed in `skills/third-party/README.md`.
+Third-party skills are either link-only catalog records pointing at their
+original repositories, or bundled under `skills/third-party/` with their
+upstream license texts. The six reverse-engineering skills that were once
+bundled locally (including `zhaoxuya520/reverse-skill` and `morluto/rea`) are
+now link-only. See `skills/third-party/PROVENANCE.md`.
 
 ## Original Skills
 
@@ -115,7 +116,7 @@ category and never share a license.
 |---------|---------|------------|
 | Original skills, system prompts, personas, rules, documentation and scripts | MIT (© 2026 DracieVajko) | Material authored by DracieVajko |
 | External skills | Upstream licenses | 250 link-only records; referenced by URL, no content copied |
-| Bundled third-party skills | None | No third-party skill bodies are stored in this repository |
+| Bundled third-party skills | Upstream licenses (Apache-2.0/MIT) | Skills under `skills/third-party/`; texts in `skills/third-party/_licenses/` |
 
 The root [MIT license](LICENSE) applies only to original content. No blanket
 license is applied to external content. A link does not grant a license or
@@ -126,11 +127,11 @@ it - see [docs/THIRD-PARTY-LICENSES.md](docs/THIRD-PARTY-LICENSES.md).
 ## Attribution Statement
 
 > This is a personal curated collection of AI-agent resources. Original work is
-> MIT licensed. All external third-party skills remain the property of their
-> original authors and are referenced by URL only - no third-party skill content
-> is copied into this repository. Provenance and licenses are recorded in
+> MIT licensed. All third-party skills remain the property of their original
+> authors: they are either referenced by URL only or bundled with their upstream
+> license and provenance. Provenance and licenses are recorded in
 > `skills/third-party/README.md` and `docs/THIRD-PARTY-LICENSES.md`.
 
 ---
 
-*Last updated: 2026-12-05*
+*Last updated: 2026-12-07*

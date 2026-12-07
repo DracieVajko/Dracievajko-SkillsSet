@@ -42,8 +42,9 @@ monthly rather than run on every push.
 - **Availability is not trust.** `check-links.py` reports whether a URL
   responds. It says nothing about the license, the content or the security of
   the linked file.
-- **Third-party skills are link-only.** No upstream `SKILL.md` body is stored
-  under `skills/third-party/`; that directory keeps provenance notes only.
+- **Third-party skills are never relabeled.** Bundled copies under
+  `skills/third-party/` keep their upstream frontmatter, license and provenance;
+  the rest stay link-only.
 
 ## Requirements
 

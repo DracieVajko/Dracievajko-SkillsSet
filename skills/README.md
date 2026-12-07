@@ -31,7 +31,7 @@ into your agent's skill directory.
 | `generate-fresh-ideas` | Remix source material into five creative angles | [`SKILL.md`](original/generate-fresh-ideas/SKILL.md) |
 | `get-more-perspectives` | Stress-test a decision with five advisor lenses | [`SKILL.md`](original/get-more-perspectives/SKILL.md) |
 | `github-code-documentation` | READMEs and technical documentation for scripts/programs | [`SKILL.md`](original/github-code-documentation/SKILL.md) |
-| `lenswright` | Local OpenAI-compatible AI server (images, OCR, VLM, audio) | [`SKILL.md`](original/lenswright/SKILL.md) |
+| `lenswright` | Android-first local OpenAI-compatible AI server (PC build legacy) | [`SKILL.md`](original/lenswright/SKILL.md) |
 | `match-my-writing-style` | Draft/reply in the user's authentic voice | [`SKILL.md`](original/match-my-writing-style/SKILL.md) |
 | `pen-testing` | Authorized penetration testing with a written scope | [`SKILL.md`](original/pen-testing/SKILL.md) |
 | `prep-for-meetings` | Pre-meeting brief from Calendar/Gmail/Docs/Tasks | [`SKILL.md`](original/prep-for-meetings/SKILL.md) |
@@ -58,18 +58,17 @@ Install all original skills (OpenCode):
 cp -r skills/original/repository-hygiene ~/.config/opencode/skills/
 ```
 
-## Third-Party Skills (links only)
+## Third-Party Skills
 
-250 upstream skills are referenced by URL only. Their content is never
-copied here, so licenses and provenance stay with the upstream owners.
+250 upstream skills are referenced by URL only, and a gallery of Android and
+mobile UI/UX skills is bundled under `third-party/` with their upstream license
+texts. Third-party content is never relabeled as original.
 
 - Curated list with purpose and license: [`third-party/README.md`](third-party/README.md)
+- Bundled copies, upstream commits and licenses: [`third-party/PROVENANCE.md`](third-party/PROVENANCE.md)
 - Complete generated list: [`docs/CATEGORY_INDEX.md`](../docs/CATEGORY_INDEX.md)
 - Raw URL lists: [`catalog/links/`](../catalog/links/)
 - Safety notes before installing external skills: [`docs/SAFETY-AND-LICENSES.md`](../docs/SAFETY-AND-LICENSES.md)
-- All third-party skills are link-only; the six reverse-engineering skills
-  previously bundled have been migrated to link-only references in
-  `catalog/items.json`.
 
 A link is not a license grant; check the upstream license before reusing
 external content.

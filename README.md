@@ -81,7 +81,7 @@ by `scripts/update-category-index.py` - they are never maintained by hand.
 | What | Count | Where |
 |------|------:|-------|
 | Original skills | 25 | `skills/original/` - authored and maintained here |
-| Bundled third-party skills | 0 | none; `skills/third-party/` holds provenance only |
+| Bundled third-party skills | 91 | `skills/third-party/` - upstream content with provenance |
 | External link-only skills | 250 | referenced by URL; no content copied |
 | Stable-branch links | 205 | `catalog/links/skill-links.txt` |
 | Pinned links | 45 | `catalog/links/pinned-links.txt` |
@@ -99,7 +99,7 @@ by `scripts/update-category-index.py` - they are never maintained by hand.
 | Content | Install it? | How |
 |---------|-------------|-----|
 | Original skills | Yes | `scripts/install-skills.ps1` / `scripts/install-skills.sh` |
-| Bundled third-party skills | N/A | none; third-party skills are link-only references |
+| Bundled third-party skills | Yes | Copy the folder from `skills/third-party/` (Android/mobile UI gallery) |
 | External link-only skills | By reference | Open the upstream link and copy it yourself |
 | System prompts, personas | Yes | Copy the Markdown file |
 | Agent rules and profiles | Yes | Copy `AGENTS.md` + `instructions/`, or `AGENTS-combined.md` |
@@ -212,6 +212,7 @@ is configured in the OpenCode config on each machine
 │   ├── SAFETY-AND-LICENSES.md   # safety notes and license boundaries
 │   ├── SKILL_SPEC.md            # the skill format specification
 │   ├── THIRD-PARTY-LICENSES.md  # upstream licenses of bundled content
+│   ├── LOCAL-MCP-AND-CONNECTORS.md # local MCP servers and connector sign-in
 │   └── templates/               # project, plan, decisions, handoff, sources
 ├── instructions/
 │   ├── modules/                 # 11 domain rule modules
@@ -318,7 +319,7 @@ the single-file `AGENTS-combined.md` - not both in the same project.
 | [`generate-fresh-ideas`](skills/original/generate-fresh-ideas/SKILL.md) | Remix articles/posts/briefs/notes into 5 distinct content angles (Contrarian, Personal Story, Data, Playbook, What They Missed) |
 | [`get-more-perspectives`](skills/original/get-more-perspectives/SKILL.md) | Stress-test a decision across 5 advisor lenses (Operator, Skeptic, Visionary, Customer, Finance) with vote split and verdict |
 | [`github-code-documentation`](skills/original/github-code-documentation/SKILL.md) | Skill for creating detailed descriptions and high-quality README |
-| [`lenswright`](skills/original/lenswright/SKILL.md) | Operate Lenswright, a local OpenAI-compatible AI server on PC and Android: images, OCR, VLM, audio, FFmpeg, models, jobs |
+| [`lenswright`](skills/original/lenswright/SKILL.md) | Operate Lenswright, an Android-first local OpenAI-compatible AI server: images, OCR, VLM, audio, FFmpeg, models, jobs. The PC desktop build is legacy |
 | [`match-my-writing-style`](skills/original/match-my-writing-style/SKILL.md) | Draft/reply/rewrite in the user's voice by inferring tone, greetings, sign-offs and registers from sent Gmail and Docs |
 | [`pen-testing`](skills/original/pen-testing/SKILL.md) | Authorized penetration testing: scoping, recon, scanning, controlled testing, reporting |
 | [`prep-for-meetings`](skills/original/prep-for-meetings/SKILL.md) | Prep for a meeting/1:1: scan Calendar, Gmail, Docs, Tasks for what you owe and need to know; deliver a 30-second glance card +... |
@@ -402,8 +403,11 @@ My work and other people's work are never mixed:
   have `author: DracieVajko` and `authorship: original`.
   `scripts/validate-frontmatter.py` fails the build when that is not true, and
   CI runs it on every push.
-- **Third-party skills are link-only.** No upstream `SKILL.md` body is stored
-  here; `skills/third-party/` keeps provenance and license notes only.
+- **Third-party skills stay third-party.** Link-only references live in the
+  catalog; the Android and mobile UI/UX gallery is bundled under
+  `skills/third-party/` with upstream license texts and
+  [`PROVENANCE.md`](skills/third-party/PROVENANCE.md). Nothing is promoted to
+  `skills/original/`.
 - **Every other foreign skill is a link only.** `catalog/items.json` records the
   repository, branch or commit, the path inside the repository, the direct raw
   `SKILL.md` URL and the license when known. No content is copied.
@@ -545,7 +549,7 @@ link checks, quality scans and everyday use.
 |---------|---------|
 | Original skills, prompts, personas, rules, docs and scripts | MIT (© 2026 DracieVajko) - [LICENSE](LICENSE) |
 | External skills (link-only) | Upstream licenses; no content copied here |
-| Bundled third-party skills | None - no third-party bodies are stored here |
+| Bundled third-party skills | Upstream licenses (Apache-2.0/MIT); texts in `skills/third-party/_licenses/` |
 
 [ATTRIBUTION.md](ATTRIBUTION.md) records authorship and provenance for every
 item, and [docs/SAFETY-AND-LICENSES.md](docs/SAFETY-AND-LICENSES.md) covers the
@@ -563,7 +567,7 @@ A dedicated Security & AppSec division now lives in this collection:
   SkillEvaluator, Semgrep, Trivy, Gitleaks, OSV-Scanner, Trail of Bits skills,
   Microsoft Security Skills. See `docs/security/TOOLING.md`.
 - SkillSpector OpenCode extension installed globally (`~/.config/opencode/.opencode/`).
-- Third-party skills are link-only; no third-party bodies are stored here.
+- Third-party skills are either bundled with provenance under `skills/third-party/` or link-only.
 
 Reusable verification prompt: `prompts/system/security-project-verify.md`.
 
@@ -617,6 +621,8 @@ then read the body. Generated outputs are marked as such.
 | [`docs/CONTRIBUTING.md`](docs/CONTRIBUTING.md) | Contributing Guide |
 | [`docs/HELPFUL-WEBSITES.md`](docs/HELPFUL-WEBSITES.md) | Helpful Websites |
 | [`docs/INSTALL.md`](docs/INSTALL.md) | Installation and Usage |
+| [`docs/LOCAL-MCP-AND-CONNECTORS.md`](docs/LOCAL-MCP-AND-CONNECTORS.md) | Local MCP Servers and Connectors |
+| [`docs/UI-UX-RESOURCES.md`](docs/UI-UX-RESOURCES.md) | UI/UX and Mobile Design Resources |
 | [`docs/security/README.md`](docs/security/README.md) | Security architecture overview |
 | [`docs/SAFETY-AND-LICENSES.md`](docs/SAFETY-AND-LICENSES.md) | Safety and Licenses |
 | [`docs/SKILL_SPEC.md`](docs/SKILL_SPEC.md) | Skill Specification — How to Write Skills |

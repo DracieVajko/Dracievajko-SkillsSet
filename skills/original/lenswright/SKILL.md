@@ -1,7 +1,7 @@
 ---
 name: lenswright
-description: "Operate Lenswright, a local OpenAI-compatible AI server on PC and Android: images, OCR, VLM, audio, FFmpeg, models, jobs. Port 8101."
-version: 1.0.0
+description: "Operate Lenswright, an Android-first local OpenAI-compatible AI server (images, OCR, VLM, audio, FFmpeg, models, jobs) on port 8101. The PC desktop build is legacy and unmaintained."
+version: 1.1.0
 author: DracieVajko
 tags: [lenswright, local-ai, server, android, image-generation, ocr, asr, adb]
 category: custom
@@ -15,13 +15,22 @@ authorship: original
 
 # Lenswright — agent guide
 
-Two products, one API contract on port 8101 (OpenAI-compatible, binds `0.0.0.0`,
+## Status (2026-12)
+
+- **Android (`android/`) is the only actively maintained product.** It is the
+  functional target for all work.
+- **PC desktop (`pc/`) is legacy** - outdated and effectively abandoned.
+  PC-only material below is kept for the shared API contract and historical
+  reference, not as current guidance.
+- When PC and Android guidance differ, Android wins.
+
+The API contract is shared on port 8101 (OpenAI-compatible, binds `0.0.0.0`,
 local/offline after model download; weights never bundled):
 
-| Product | Folder | Stack | UI | Use |
+| Product | Folder | Stack | UI | Status |
 |---|---|---|---|---|
-| PC server | `pc/` | Python, FastAPI, Uvicorn | `/webui` | Heavy models, CUDA, FFmpeg, batch |
-| Android app | `android/` | Kotlin, Ktor, ONNX, whisper.cpp | native tabs | Fully offline, small models |
+| Android app | `android/` | Kotlin, Ktor, ONNX, whisper.cpp | native tabs | **Active** - the only maintained product; fully offline, small models |
+| PC server | `pc/` | Python, FastAPI, Uvicorn | `/webui` | **Legacy** - outdated and abandoned; historical desktop reference |
 
 Core rules:
 - One heavy model resident at a time; switching releases the previous.
@@ -52,13 +61,13 @@ Core rules:
 | Outputs / jobs / models | Both | `/v1/outputs`, `/v1/jobs`, `/v1/models/*` |
 | Secrets / updates | Both/PC | `/v1/settings/secrets`, `/v1/update/*` |
 
-PC for CUDA/heavy work; Android for offline phone work. Android has
+Android is the active target; PC-only heavy work is legacy. Android has
 Local/Remote/Auto mode: `local` = on-device; `remote` = forward to PC;
 `auto` = try PC first, fall back local. Remote/auto need a non-blank host.
 
 ## 2. Lifecycle
 
-PC start:
+PC start (legacy desktop build):
 ```powershell
 .\Start-Lenswright.bat                 # WebUI
 .\Start-Lenswright.bat -Remote         # 0.0.0.0; warns without token
@@ -71,7 +80,7 @@ Scripts: `pc/scripts/start-Lenswright.sh`, `start-Lenswright-autostart.ps1`,
 The PS1 finds Python with fastapi/uvicorn/onnxruntime (prefers `pc/.venv`),
 falls back to 8102 if busy, opens WebUI unless `-NoBrowser`.
 
-PC stop:
+PC stop (legacy desktop build):
 ```powershell
 powershell -ExecutionPolicy Bypass -File pc\scripts\Stop-Lenswright.ps1 -Port 8101
 # or: Stop-Service OdysseusDiffusion; kill PID from Get-NetTCPConnection -LocalPort 8101 -State Listen
@@ -222,7 +231,9 @@ Claude Code/Codex voice cannot use custom ASR.
 3. Run one real request; inspect output (text, PNG size, engine name).
 4. Confirm output file exists when needed.
 5. Android via ADB: `adb forward tcp:8101 tcp:8101`, same checks.
-6. Tests: `cd pc && python -m pytest -q`; `cd android && .\gradlew.bat test connectedAndroidTest`.
+6. Tests: `cd android && .\gradlew.bat test connectedAndroidTest`; the PC suite
+   (`cd pc && python -m pytest -q`) is legacy.
 
-Keep the two-product architecture, English-only text, honest errors. Update
+Keep the shared API contract, English-only text and honest errors. Treat the
+Android app as the maintained product and the PC build as legacy. Update
 `docs/CHECKLIST.md` after changes.

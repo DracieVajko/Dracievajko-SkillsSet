@@ -4,103 +4,40 @@ This repository contains **three different kinds of content**. They are never
 interchangeable, and this page records the licensing position of each.
 
 | Content class | Where it lives | Licensing |
-|---------------|----------------|---------------|
+|---------------|----------------|-----------|
 | **Original content** | `skills/original/`, `prompts/`, `instructions/`, `docs/`, `scripts/`, `catalog/` | MIT, © 2026 DracieVajko - see the root [LICENSE](../LICENSE) |
 | **External content referenced by URL** | `catalog/links/*.txt`, `catalog/items.json` (250 `link-only` records) | Upstream licenses apply. No content is copied into this repository. |
-| **Third-party content physically bundled** | none (all link-only) | - |
+| **Third-party content bundled** | `skills/third-party/` (91 Android and mobile UI/UX skills) | Upstream Apache-2.0 or MIT; full texts in `skills/third-party/_licenses/` |
 
-All third-party skills are now link-only. The six reverse-engineering skills
-previously bundled were migrated to link-only references in catalog/items.json.
+Third-party work is always labeled third-party. It is never placed in
+`skills/original/`, and its upstream `name` and author fields are left intact.
 
 ## Bundled third-party skills
 
-None. All third-party skills are link-only.
+91 skills from nine upstream projects are bundled under `skills/third-party/`.
+The upstream repository, pinned commit, license and per-skill mapping for every
+copy are recorded in
+[`skills/third-party/PROVENANCE.md`](../skills/third-party/PROVENANCE.md).
 
-| Bundled skill | Upstream project | Upstream license | Copyright |
-|---------------|------------------|------------------|-----------|
-| `apk-reverse` | [zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill) | MIT | © 2026 zhaoxuya520 |
-| `binary-diff` | [zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill) | MIT | © 2026 zhaoxuya520 |
-| `ghidra-reverse` | [zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill) | MIT | © 2026 zhaoxuya520 |
-| `js-reverse` | [zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill) | MIT | © 2026 zhaoxuya520 |
-| `mobile-reverse` | [zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill) | MIT | © 2026 zhaoxuya520 |
-| `reverse-engineer-anything` | [morluto/rea](https://github.com/morluto/rea) | MIT | © 2026 morluto |
+| Upstream project | License | Skills |
+|------------------|---------|--------|
+| [android/skills](https://github.com/android/skills) | Apache-2.0 | `adaptive`, `android-cli`, `android-for-cars-parked-apps`, `android-intent-security`, `android-jni-security`, `android-permissions-security`, `android-profiler`, `anr-audit-and-fix`, `appfunctions`, `camerax`, `credential-holder`, `credential-issuer`, `credential-verifier`, `display-glasses-with-jetpack-compose-glimmer`, `edge-to-edge`, `engage-sdk-integration`, `glance-appwidget-updates-and-memory`, `glance-canonical-layouts`, `ink-app-builder`, `ink-custom-brush-builder`, `ios-to-android`, `jetpack-compose-performance`, `leanback-to-compose-tv-migration`, `litert-lm`, `litert-runtime`, `media3-cast-integration`, `migrate-xml-views-to-jetpack-compose`, `ml-kit-genai-prompt-api`, `mlkit-agent-api`, `navigation-3`, `navigation-event`, `phone-number-verification`, `play-billing-library-version-upgrade`, `play-policy-insights`, `projected-hardware`, `r8-analyzer`, `restore-credentials`, `testing-setup`, `verified-email`, `wear-compose-m3`, `wear-widgets`, `agp-9-upgrade` |
+| [wshobson/agents](https://github.com/wshobson/agents) | MIT | `accessibility-compliance`, `design-system-patterns`, `interaction-design`, `mobile-android-design`, `mobile-ios-design`, `react-native-design`, `responsive-design`, `visual-design-foundations` |
+| [chrisbanes/skills](https://github.com/chrisbanes/skills) | Apache-2.0 | `compose-animations`, `compose-component-design`, `compose-focus-navigation`, `compose-performance`, `compose-state-and-effects`, `compose-ui-testing-patterns` |
+| [anhvt52/jetpack-compose-skills](https://github.com/anhvt52/jetpack-compose-skills) | MIT | `modern-jetpack-compose` |
+| [saschb2b/skills](https://github.com/saschb2b/skills) | MIT | `android-compose`, `ask-ux`, `theme-colors`, `visual-consistency` |
+| [ceorkm/mobile-app-ui-design](https://github.com/ceorkm/mobile-app-ui-design) | MIT (stated in README; no LICENSE file upstream) | `mobile-app-ui-design` |
+| [jakubkrehel/skills](https://github.com/jakubkrehel/skills) | MIT | `better-accessibility`, `better-colors`, `better-interface`, `better-layout`, `better-motion`, `better-typography`, `better-ui`, `better-writing`, `break`, `build-design`, `explain-interface`, `interface-review`, `state-machine`, `variant` |
+| [emilkowalski/skills](https://github.com/emilkowalski/skills) | MIT | `animate`, `animation-performance`, `animation-vocabulary`, `apple-design`, `choreograph`, `emil-design-eng`, `fix-layout-shift`, `gestures`, `improve-animations`, `mobile-native`, `prototype`, `review-animations` |
+| [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | MIT | `brand`, `design`, `ui-ux-pro-max` |
 
-Each bundled file carries a short provenance notice directly under its
-frontmatter. No functional content was changed. Two skills previously
-shipped their companion notes as vendored copies; those copies were removed
-so that only the `SKILL.md` bodies are redistributed, and their companion
-links now point at the upstream files.
-
-Companion notes are **linked, not bundled**. They used to be vendored next to
-the large reverse-engineering skills; they are now referenced by absolute
-GitHub URL, so no third-party prose beyond the six `SKILL.md` bodies is
-redistributed here:
-
-| Bundled skill | Companion files linked upstream |
-|---------------|----------------------------------|
-| `reverse-engineer-anything` | `references/` - 8 files under [morluto/rea](https://github.com/morluto/rea/tree/main/.agents/skills/reverse-engineer-anything/references) |
-
-A few upstream links point at **sibling skills that are not vendored here**
-(for example `dotnet-reverse`, `field-journal` and `ops/`). Those links are
-kept exactly as upstream wrote them and are reported by
-`scripts/check-markdown-links.py` as warnings. Fetch the missing files from
-the upstream repository if you need them.
-
-## License text - zhaoxuya520/reverse-skill
-
-```
-MIT License
-
-Copyright (c) 2026 zhaoxuya520
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
-```
-
-## License text - morluto/rea
-
-```
-MIT License
-
-Copyright (c) 2026 morluto
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
-```
+No functional content was changed. The skills are installed as real folders in
+`~/.config/opencode/skills/` and mirrored into `~/.agents/skills/` as Windows
+directory junctions, so OpenCode, Cindy and Unsloth read the same copies.
 
 ## External skills referenced by URL
 
-The other 236 external skills are **not copied** into this repository. They are
+The 250 link-only records are **not copied** into this repository. They are
 recorded in [`catalog/links/`](../catalog/links/) and
 [`catalog/items.json`](../catalog/items.json) with `authorship: link-only`, and
 their licenses stay with their upstream authors.
@@ -113,16 +50,18 @@ anything it contains.
 ## Adding third-party content
 
 1. Confirm the upstream license permits redistribution.
-2. Record the copyright holder and the full license text on this page.
-3. Add the file to the approved bundled list in
-   `scripts/test_skills_tooling.py` (`APPROVED_THIRD_PARTY_SKILLS`).
-4. Add the provenance notice under the file's frontmatter.
+2. Record the copyright holder, upstream commit and full license text in
+   `skills/third-party/PROVENANCE.md` and `skills/third-party/_licenses/`.
+3. Add the `SKILL.md` path to `APPROVED_THIRD_PARTY_SKILLS` in
+   `scripts/test_skills_tooling.py`.
+4. Keep the upstream frontmatter and author fields; never claim original
+   authorship.
 5. Update [ATTRIBUTION.md](../ATTRIBUTION.md) and
    [skills/third-party/README.md](../skills/third-party/README.md).
+6. Regenerate the index with `python scripts/update-category-index.py`.
 
 Everything else stays link-only.
 
 ---
 
-*Upstream licenses were read from the `LICENSE` files of
-`zhaoxuya520/reverse-skill` and `morluto/rea` on 2026-11-12.*
+*Upstream licenses were read from each repository's LICENSE file on 2026-12-07.*

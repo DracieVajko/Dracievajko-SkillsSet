@@ -38,7 +38,7 @@ follow the body. The body is the operating procedure, not marketing text.
 | Remix source material into creative angles | [`generate-fresh-ideas`](original/generate-fresh-ideas/SKILL.md) |
 | Stress-test a decision with five advisor lenses | [`get-more-perspectives`](original/get-more-perspectives/SKILL.md) |
 | Write a README or detailed technical documentation | [`github-code-documentation`](original/github-code-documentation/SKILL.md) |
-| Operate the local Lenswright AI server (images, OCR, VLM, audio) | [`lenswright`](original/lenswright/SKILL.md) |
+| Operate the Android-first Lenswright AI server (images, OCR, VLM, audio) | [`lenswright`](original/lenswright/SKILL.md) |
 | Draft/reply in the user’s voice | [`match-my-writing-style`](original/match-my-writing-style/SKILL.md) |
 | Authorized penetration test with written approval | [`pen-testing`](original/pen-testing/SKILL.md) |
 | Pre-meeting brief from Calendar/Gmail/Docs/Tasks | [`prep-for-meetings`](original/prep-for-meetings/SKILL.md) |
@@ -68,7 +68,7 @@ follow the body. The body is the operating procedure, not marketing text.
 | `generate-fresh-ideas` | `thinking-frameworks` | Remix articles/posts/briefs/notes into 5 distinct content angles (Contrarian, Personal Story, Data, Playbook, What They Missed). Not for summaries, voice drafting, decision panels or meeting briefs. | [`SKILL.md`](original/generate-fresh-ideas/SKILL.md) |
 | `get-more-perspectives` | `thinking-frameworks` | Stress-test a decision across 5 advisor lenses (Operator, Skeptic, Visionary, Customer, Finance) with vote split and verdict. Not for Q&A, remixes, meeting briefs or task triage. | [`SKILL.md`](original/get-more-perspectives/SKILL.md) |
 | `github-code-documentation` | `development` | Skill for creating detailed descriptions and high-quality README.md files for scripts and programs intended for GitHub upload, push and commit. Includes coding and 'vibe-coding' rules to maximize efficiency and minimize errors. | [`SKILL.md`](original/github-code-documentation/SKILL.md) |
-| `lenswright` | `custom` | Operate Lenswright, a local OpenAI-compatible AI server on PC and Android: images, OCR, VLM, audio, FFmpeg, models, jobs. Port 8101. | [`SKILL.md`](original/lenswright/SKILL.md) |
+| `lenswright` | `custom` | Operate Lenswright, an Android-first local OpenAI-compatible AI server: images, OCR, VLM, audio, FFmpeg, models, jobs. Port 8101. The PC desktop build is legacy and unmaintained. | [`SKILL.md`](original/lenswright/SKILL.md) |
 | `match-my-writing-style` | `writing-docs` | Draft/reply/rewrite in the user's voice by inferring tone, greetings, sign-offs and registers from sent Gmail and Docs. Also builds a Voice Card. Not for Q&A, code, translation, remixes or meeting briefs. | [`SKILL.md`](original/match-my-writing-style/SKILL.md) |
 | `pen-testing` | `custom` | Authorized penetration testing: scoping, recon, scanning, controlled testing, reporting. Refuses targets without written approval. | [`SKILL.md`](original/pen-testing/SKILL.md) |
 | `prep-for-meetings` | `productivity` | Prep for a meeting/1:1: scan Calendar, Gmail, Docs, Tasks for what you owe and need to know; deliver a 30-second glance card + TL;DR (Must Do, Must Know, Watch Out). Not for booking, task triage, drafting or decision panels. | [`SKILL.md`](original/prep-for-meetings/SKILL.md) |
