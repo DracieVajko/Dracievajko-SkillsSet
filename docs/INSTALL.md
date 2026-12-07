@@ -11,8 +11,9 @@ agent's skills directory. It does not install:
 
 - external skills that are referenced by URL only (see
   [docs/CATEGORY_INDEX.md](CATEGORY_INDEX.md)),
-- third-party skills, which are link-only references (open the upstream URL
-  yourself; no third-party skill body is stored here),
+- third-party skills that are not bundled: open the upstream URL yourself
+  (the bundled Android/mobile UI/UX gallery in `skills/third-party/` is copied
+  by hand together with its upstream license text from `_licenses/`),
 - personas, system prompts or rule modules (they are files you reference
   directly).
 

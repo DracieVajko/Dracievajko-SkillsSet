@@ -3,9 +3,11 @@
 This directory separates what this repository authors from what it
 references. Two kinds live here, always clearly labeled:
 
-- `original/` - skills authored and maintained in this repository (**25**)
-- `third-party/` - upstream skills referenced by link only (**250**). No
-  upstream code is bundled; see [`third-party/README.md`](third-party/README.md).
+- `original/` - skills authored and maintained in this repository (**31**)
+- `third-party/` - upstream content in two forms: **250** link-only references
+  (no content copied) and **91** bundled Android/mobile UI/UX skills with
+  provenance and upstream license texts; see
+  [`third-party/README.md`](third-party/README.md).
 
 ## Original Skills (authored by DracieVajko)
 

@@ -16,7 +16,7 @@ The files in `project-template/agent-rules/` are self-contained copies of
 
 ## Skills
 
-This repository bundles **25** original skills under `skills/original/`.
+This repository bundles **31** original skills under `skills/original/`.
 For agents with repository access only (no installer), open the relevant
 `SKILL.md` and follow its body. The task-to-skill table is
 [`skills/AGENT-NAVIGATION.md`](../../skills/AGENT-NAVIGATION.md).
@@ -47,13 +47,14 @@ For agents with repository access only (no installer), open the relevant
 - [`write-research-projects`](../../skills/original/write-research-projects/SKILL.md) - Deep research, academic writing, source verification, hardware/software design, experiments, presentations, multi-AI...
 - [`yfinance-ai`](../../skills/original/yfinance-ai/SKILL.md) - World-class AI-powered Yahoo Finance integration: 56+ tools for stocks, crypto, forex, commodities and ETFs
 
-External skills are links only; use the catalog and the generated index:
+External link-only skills are references; the bundled third-party gallery is
+in `skills/third-party/`. Use the catalog and the generated index:
 
 - [`catalog/links/`](../../catalog/links/)
 - [`docs/CATEGORY_INDEX.md`](../../docs/CATEGORY_INDEX.md)
 - [`skills/third-party/README.md`](../../skills/third-party/README.md)
 
-No upstream skill implementation is installed by this repository. If you want to
+No link-only upstream skill is installed by this repository. If you want to
 use an external skill, install it from its original repository and keep the
 complete upstream folder, including dependencies. Do not install different
 skills with the same `name` without resolving the collision.

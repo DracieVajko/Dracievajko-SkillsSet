@@ -4,7 +4,7 @@ Canonical structured catalog of this collection.
 
 ## Contents
 
-- `items.json` - 275 records: 25 original skills and 250 external skills.
+- `items.json` - 281 records: 31 original skills and 250 external skills.
   Each record includes name, category, repository, upstream URL, authorship,
   license and verification status.
 - `links/` - authoritative plain URL lists for external skills.
@@ -36,8 +36,8 @@ error. It never falls back to an empty collection.
 
 | What | Count | Where |
 |------|------:|-------|
-| Catalog records | 275 | `catalog/items.json` |
-| Catalog records with `authorship: original` | 25 |  |
+| Catalog records | 281 | `catalog/items.json` |
+| Catalog records with `authorship: original` | 31 |  |
 | Catalog records with `authorship: link-only` | 250 |  |
 | Stable-branch links | 205 | `catalog/links/skill-links.txt` |
 | Pinned links | 45 | `catalog/links/pinned-links.txt` |

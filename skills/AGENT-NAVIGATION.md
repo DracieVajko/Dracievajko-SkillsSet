@@ -39,15 +39,21 @@ follow the body. The body is the operating procedure, not marketing text.
 | Stress-test a decision with five advisor lenses | [`get-more-perspectives`](original/get-more-perspectives/SKILL.md) |
 | Write a README or detailed technical documentation | [`github-code-documentation`](original/github-code-documentation/SKILL.md) |
 | Operate the Android-first Lenswright AI server (images, OCR, VLM, audio) | [`lenswright`](original/lenswright/SKILL.md) |
+| Tune or speed up a local LLM (VRAM, quant, offload, prompts) | [`local-llm-optimization`](original/local-llm-optimization/SKILL.md) |
+| Choose a UI stack / cut app RAM, startup, CPU or size | [`low-memory-app-architecture`](original/low-memory-app-architecture/SKILL.md) |
 | Draft/reply in the user’s voice | [`match-my-writing-style`](original/match-my-writing-style/SKILL.md) |
+| Undervolt / overclock / tune PC thermals and power safely | [`pc-hardware-tuning`](original/pc-hardware-tuning/SKILL.md) |
 | Authorized penetration test with written approval | [`pen-testing`](original/pen-testing/SKILL.md) |
 | Pre-meeting brief from Calendar/Gmail/Docs/Tasks | [`prep-for-meetings`](original/prep-for-meetings/SKILL.md) |
 | Audit a repository with scanners and manual reasoning | [`project-security-audit`](original/project-security-audit/SKILL.md) |
 | Clean a repository, prepare a commit | [`repository-hygiene`](original/repository-hygiene/SKILL.md) |
+| Clean/repair a PC or phone: storage, DISM/SFC, BSOD, Android debloat | [`system-maintenance-repair`](original/system-maintenance-repair/SKILL.md) |
 | Test a discipline/compliance/verification skill | [`testing-skills`](original/testing-skills/SKILL.md) |
 | Manage TickTick tasks via MCP | [`ticktick-tasks`](original/ticktick-tasks/SKILL.md) |
 | Generate a structured TODO/inventory/table list | [`universal-listing-template`](original/universal-listing-template/SKILL.md) |
+| Pick the right UI/UX skill for Android, desktop or web | [`ui-ux-design-router`](original/ui-ux-design-router/SKILL.md) |
 | Deep research, academic writing, source verification | [`write-research-projects`](original/write-research-projects/SKILL.md) |
+| Diagnose a slow Windows PC with read-only evidence | [`windows-performance-diagnostics`](original/windows-performance-diagnostics/SKILL.md) |
 | Yahoo Finance data: stocks, crypto, forex, commodities, ETFs | [`yfinance-ai`](original/yfinance-ai/SKILL.md) |
 
 ## All authored skills (descriptions from frontmatter)
@@ -69,14 +75,20 @@ follow the body. The body is the operating procedure, not marketing text.
 | `get-more-perspectives` | `thinking-frameworks` | Stress-test a decision across 5 advisor lenses (Operator, Skeptic, Visionary, Customer, Finance) with vote split and verdict. Not for Q&A, remixes, meeting briefs or task triage. | [`SKILL.md`](original/get-more-perspectives/SKILL.md) |
 | `github-code-documentation` | `development` | Skill for creating detailed descriptions and high-quality README.md files for scripts and programs intended for GitHub upload, push and commit. Includes coding and 'vibe-coding' rules to maximize efficiency and minimize errors. | [`SKILL.md`](original/github-code-documentation/SKILL.md) |
 | `lenswright` | `custom` | Operate Lenswright, an Android-first local OpenAI-compatible AI server: images, OCR, VLM, audio, FFmpeg, models, jobs. Port 8101. The PC desktop build is legacy and unmaintained. | [`SKILL.md`](original/lenswright/SKILL.md) |
+| `local-llm-optimization` | `local-ai-infra` | Use when running or tuning local LLMs (LM Studio, Ollama, llama.cpp): VRAM/KV cache, quantization, GPU offload, speed, or better answers without a bigger model. | [`SKILL.md`](original/local-llm-optimization/SKILL.md) |
+| `low-memory-app-architecture` | `development` | Use when choosing a UI stack or cutting an app's RAM, startup time, CPU or size: Tauri vs Electron, Slint, egui, Rust profiling, measurement. | [`SKILL.md`](original/low-memory-app-architecture/SKILL.md) |
 | `match-my-writing-style` | `writing-docs` | Draft/reply/rewrite in the user's voice by inferring tone, greetings, sign-offs and registers from sent Gmail and Docs. Also builds a Voice Card. Not for Q&A, code, translation, remixes or meeting briefs. | [`SKILL.md`](original/match-my-writing-style/SKILL.md) |
+| `pc-hardware-tuning` | `engineering-3d` | Use when tuning or diagnosing PC hardware: undervolt, overclock, power limits, fan curves, thermals, stability. Audit first, change one variable, validate, roll back. | [`SKILL.md`](original/pc-hardware-tuning/SKILL.md) |
 | `pen-testing` | `custom` | Authorized penetration testing: scoping, recon, scanning, controlled testing, reporting. Refuses targets without written approval. | [`SKILL.md`](original/pen-testing/SKILL.md) |
 | `prep-for-meetings` | `productivity` | Prep for a meeting/1:1: scan Calendar, Gmail, Docs, Tasks for what you owe and need to know; deliver a 30-second glance card + TL;DR (Must Do, Must Know, Watch Out). Not for booking, task triage, drafting or decision panels. | [`SKILL.md`](original/prep-for-meetings/SKILL.md) |
 | `project-security-audit` | `security` | Security audit for repos: detect stack, run scanners, manual reasoning, structured findings. Read-only. | [`SKILL.md`](original/project-security-audit/SKILL.md) |
 | `repository-hygiene` | `development` | Clean a repository, prepare a commit, remove temporary/generated files and ad-hoc fix scripts. | [`SKILL.md`](original/repository-hygiene/SKILL.md) |
+| `system-maintenance-repair` | `custom` | Use when cleaning, repairing or troubleshooting a Windows PC or Android phone: temp/cache cleanup, disk space, DISM/SFC, boot and update repair, BSOD triage, ADB storage and battery checks. | [`SKILL.md`](original/system-maintenance-repair/SKILL.md) |
 | `testing-skills` | `testing` | Test skills that enforce discipline, compliance and verification using pressure scenarios and rationalization tables. | [`SKILL.md`](original/testing-skills/SKILL.md) |
 | `ticktick-tasks` | `productivity` | Manage TickTick tasks, projects, tags, habits, comments and focus through a connected MCP server. | [`SKILL.md`](original/ticktick-tasks/SKILL.md) |
+| `ui-ux-design-router` | `design` | Use when starting any UI/UX task on Android, desktop or web to pick the right design, motion, accessibility and review skills instead of stacking overlapping ones. | [`SKILL.md`](original/ui-ux-design-router/SKILL.md) |
 | `universal-listing-template` | `productivity` | Generate structured lists (TODO lists, inventory, tables) using AI and file operations. | [`SKILL.md`](original/universal-listing-template/SKILL.md) |
+| `windows-performance-diagnostics` | `development` | Use when Windows is slow, laggy, stuttering or high on RAM, CPU or disk. Gather read-only evidence from processes, startup, drivers, ETW and event logs before changing anything. | [`SKILL.md`](original/windows-performance-diagnostics/SKILL.md) |
 | `write-research-projects` | `writing-docs` | Deep research, academic writing, source verification, hardware/software design, experiments, presentations, multi-AI workflows. | [`SKILL.md`](original/write-research-projects/SKILL.md) |
 | `yfinance-ai` | `investing` | World-class AI-powered Yahoo Finance integration: 56+ tools for stocks, crypto, forex, commodities and ETFs. | [`SKILL.md`](original/yfinance-ai/SKILL.md) |
 
@@ -84,9 +96,9 @@ follow the body. The body is the operating procedure, not marketing text.
 
 `AGENTS.md`, `skills/README.md`, `ATTRIBUTION.md`, `README.md`,
 `catalog/README.md` and `instructions/opencode/README.md` must agree with the
-frontmatter descriptions and the 25/250/275 catalog counts. When adding or
+frontmatter descriptions and the 31/250/281 catalog counts. When adding or
 removing an authored skill: update this file plus those indexes, then run
 `python scripts/update-category-index.py`, `python sync/build-collection.py`,
 `python scripts/test_skills_tooling.py` and `python scripts/check-markdown-links.py`.
 
-Generated from 25 `skills/original/*/SKILL.md` frontmatter blocks.
+Generated from 31 `skills/original/*/SKILL.md` frontmatter blocks.

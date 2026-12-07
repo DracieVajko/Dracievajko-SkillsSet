@@ -84,7 +84,7 @@ Keep the report proportional to the task.
 
 ## Available Skills
 
-The repository contains **25** locally authored skills under `skills/original/`.
+The repository contains **31** locally authored skills under `skills/original/`.
 Cloning the repository does not install them automatically. An agent with only
 repository access (for example ChatGPT) does **not** need an install: open the
 relevant `SKILL.md`, read its frontmatter `description`, then read and follow the
@@ -92,10 +92,10 @@ body. See [`skills/AGENT-NAVIGATION.md`](skills/AGENT-NAVIGATION.md) for the
 task-to-skill decision table and the rules for using skills without installation.
 To install locally, copy the folders into the agent's skill directory, or run
 `scripts/install-skills.ps1` on Windows or `scripts/install-skills.sh` on
-Linux/macOS. External skills are links only; this repository does not bundle
-their instructions.
+Linux/macOS. External link-only skills stay references; the bundled
+third-party gallery in `skills/third-party/` keeps its upstream licenses.
 
-### Local Skills (25)
+### Local Skills (31)
 - `agent-operating-rules` — evidence-first work, consent-gated git, verification
 - `agent-skill-security-audit` — static audit of skills/plugins/MCP for injection, permissions and exfiltration
 - `beyond-vibe-coding-autonomous-development` — AI-era software development: intent, prompts, 70% problem, review, prototyping
@@ -111,14 +111,20 @@ their instructions.
 - `get-more-perspectives` — stress-test a decision with five advisor lenses
 - `github-code-documentation` — READMEs and technical documentation for scripts/programs
 - `lenswright` - Android-first local OpenAI-compatible AI server (images, OCR, VLM, audio, FFmpeg); the PC desktop build is legacy
+- `local-llm-optimization` — VRAM/KV cache, quantization, GPU offload and prompt tuning for local LLMs
+- `low-memory-app-architecture` — pick a UI stack and cut RAM/startup/CPU/size by measurement
 - `match-my-writing-style` — draft/reply in the user's authentic voice
+- `pc-hardware-tuning` — audit-first undervolt/overclock/power-limit/fan tuning with rollback
 - `pen-testing` — authorized penetration testing with a written scope
 - `prep-for-meetings` — pre-meeting brief from Calendar/Gmail/Docs/Tasks
 - `project-security-audit` — read-only repository security audit with scanners
 - `repository-hygiene` — cleanup, temporary files, commit preparation
+- `system-maintenance-repair` — cleanup, DISM/SFC, boot/update repair and Android maintenance
 - `testing-skills` — test discipline/compliance/verification skills
 - `ticktick-tasks` — TickTick tasks via MCP
+- `ui-ux-design-router` — pick complementary UI/UX skills for Android, desktop or web
 - `universal-listing-template` — structured TODO/inventory/table lists
+- `windows-performance-diagnostics` — read-only evidence workflow for a slow Windows PC
 - `write-research-projects` — deep research, academic writing, source verification
 - `yfinance-ai` — Yahoo Finance data (stocks, crypto, forex, commodities, ETFs)
 
@@ -204,6 +210,6 @@ Additional system prompts available in `prompts/system/`:
 - `skills/original/` — Locally authored original skills
 - `skills/third-party/README.md` — External skills with purpose and link
 - `catalog/links/` — Authoritative external URL lists
-- `catalog/items.json` — Machine-readable catalog (25 original + 250 link-only)
+- `catalog/items.json` — Machine-readable catalog (31 original + 250 link-only)
 - `docs/SKILL_SPEC.md` — How to write skills
 - `docs/CATEGORY_INDEX.md` — Complete generated listing

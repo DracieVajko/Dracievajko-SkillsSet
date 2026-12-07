@@ -13,9 +13,9 @@ The machine-readable catalog (`catalog/items.json`) tracks:
 
 | What | Count | Where |
 |------|------:|-------|
-| Catalog records with `authorship: original` | 25 |  |
+| Catalog records with `authorship: original` | 31 |  |
 | Catalog records with `authorship: link-only` | 250 |  |
-| Catalog records | 275 | `catalog/items.json` |
+| Catalog records | 281 | `catalog/items.json` |
 | Bundled third-party skills | 91 | `skills/third-party/` - upstream content with provenance |
 
 <!-- counts:end -->
@@ -28,7 +28,7 @@ now link-only. See `skills/third-party/PROVENANCE.md`.
 
 ## Original Skills
 
-All 25 authored skills are MIT (© 2026 DracieVajko). Their current descriptions
+All 31 authored skills are MIT (© 2026 DracieVajko). Their current descriptions
 and paths are generated from frontmatter in
 [`skills/AGENT-NAVIGATION.md`](skills/AGENT-NAVIGATION.md) and
 [`docs/CATEGORY_INDEX.md`](docs/CATEGORY_INDEX.md).
