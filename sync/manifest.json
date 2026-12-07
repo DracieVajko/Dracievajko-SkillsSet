@@ -1909,7 +1909,7 @@
       "license": "MIT",
       "sizeKB": 0,
       "needsNodeModules": false,
-      "sha256": "a7092fdb8c2896b401218d2bb9e81cd5e0c6aeefc0de7eef8b66b0841ce4657a",
+      "sha256": "71d4691b7b41927946888c9f5005ffa83b5a51415e676dcd650ff50c423a1092",
       "machines": [
         "dracievajko",
         "randall"
