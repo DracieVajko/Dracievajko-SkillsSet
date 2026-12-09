@@ -219,7 +219,7 @@ is configured in the OpenCode config on each machine
 │   ├── profiles/                # 9 specialized agent profiles
 │   └── opencode/                # OpenCode integration + project template
 ├── prompts/
-│   ├── system/                  # 12 system prompts
+│   ├── system/                  # 13 system prompts
 │   ├── personas/                # 10 chat personas
 │   └── image/                   # 4 image prompts
 ├── scripts/                     # validators, index generator, link checkers, installers, sync, tests
