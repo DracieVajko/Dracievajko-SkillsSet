@@ -35,6 +35,14 @@ its upstream `SKILL.md`, reference files and license; see
 [`PROVENANCE.md`](PROVENANCE.md) for the upstream repository, pinned commit and
 license of every copy.
 
+## Security notes for bundled code
+
+Bundled skills keep upstream code unchanged. Two reviewed findings stay upstream:
+`android-cli` documents `curl ... | bash` installers (read the script before running it),
+and `play-policy-insights` has an optional unverified-TLS branch that no default caller
+enables. Report issues in these files to their upstream maintainers; see
+[`PROVENANCE.md`](PROVENANCE.md).
+
 ## Curated third-party references (link-only)
 
 |Upstream skill|Catalog alias|What it is for|License|Original|

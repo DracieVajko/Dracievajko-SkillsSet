@@ -1,6 +1,6 @@
 ---
 name: ui-ux-design-router
-description: "Use when starting any UI/UX task on Android, desktop or web to pick the right design, motion, accessibility and review skills instead of stacking overlapping ones."
+description: "Route a UI/UX task on Android, desktop or web to the right design, motion, accessibility and review skills instead of stacking overlapping ones."
 version: 1.0.0
 author: DracieVajko
 authorship: original

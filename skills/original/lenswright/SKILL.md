@@ -1,6 +1,6 @@
 ---
 name: lenswright
-description: "Operate Lenswright, an Android-first local OpenAI-compatible AI server (images, OCR, VLM, audio, FFmpeg, models, jobs) on port 8101. The PC desktop build is legacy and unmaintained."
+description: "Operate Lenswright, an Android-first local OpenAI-compatible AI server on port 8101: images, OCR, VLM, audio, FFmpeg, models, jobs. PC build is legacy."
 version: 1.1.0
 author: DracieVajko
 tags: [lenswright, local-ai, server, android, image-generation, ocr, asr, adb]

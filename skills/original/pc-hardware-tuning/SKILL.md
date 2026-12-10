@@ -1,6 +1,6 @@
 ---
 name: pc-hardware-tuning
-description: "Use when tuning or diagnosing PC hardware: undervolt, overclock, power limits, fan curves, thermals, stability. Audit first, change one variable, validate, roll back."
+description: "Tune or diagnose PC hardware: undervolt, overclock, power limits, fan curves, thermals, stability. Audit first, change one variable, validate, roll back."
 version: 1.2.0
 author: DracieVajko
 authorship: original

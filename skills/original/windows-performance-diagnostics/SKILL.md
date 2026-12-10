@@ -1,6 +1,6 @@
 ---
 name: windows-performance-diagnostics
-description: Use when Windows is slow, laggy, stuttering or high on RAM, CPU or disk. Gather read-only evidence from processes, startup, drivers, ETW and event logs before changing anything.
+description: "Diagnose a slow Windows PC: gather read-only evidence from processes, startup, drivers, ETW and event logs before tuning RAM, CPU or disk."
 version: 1.0.0
 author: DracieVajko
 authorship: original

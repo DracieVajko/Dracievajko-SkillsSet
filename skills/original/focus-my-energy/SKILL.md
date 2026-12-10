@@ -1,6 +1,6 @@
 ---
 name: focus-my-energy
-description: "Prioritize tasks by cognitive demand and recommend one action matched to current energy. Use when asked what to do next, tired/overwhelmed, or setting an energy profile. Not for scheduling, medical advice, meeting briefs, decision panels or drafting."
+description: "Prioritize tasks by cognitive demand and pick one action for your current energy. Use when tired or overwhelmed; not for scheduling or medical advice."
 version: 1.1.0
 author: DracieVajko
 tags: [energy, tasks, productivity, triage, workspace]

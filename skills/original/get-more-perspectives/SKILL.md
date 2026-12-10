@@ -1,6 +1,6 @@
 ---
 name: get-more-perspectives
-description: "Stress-test a decision across 5 advisor lenses (Operator, Skeptic, Visionary, Customer, Finance) with vote split and verdict. Not for Q&A, remixes, meeting briefs or task triage."
+description: "Stress-test a decision with 5 advisor lenses (Operator, Skeptic, Visionary, Customer, Finance), a vote split and a verdict. Not for Q&A or task triage."
 version: 1.1.0
 author: DracieVajko
 tags: [decisions, perspectives, panel, strategy, workspace]

@@ -1,6 +1,6 @@
 ---
 name: github-code-documentation
-description: "Skill for creating detailed descriptions and high-quality README.md files for scripts and programs intended for GitHub upload, push and commit. Includes coding and 'vibe-coding' rules to maximize efficiency and minimize errors."
+description: "Write detailed descriptions and high-quality README.md files for GitHub scripts and programs, with coding rules that reduce errors."
 version: 1.0.0
 author: DracieVajko
 tags: [github, documentation, readme, coding, rules]

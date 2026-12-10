@@ -1,6 +1,6 @@
 ---
 name: system-maintenance-repair
-description: "Use when cleaning, repairing or troubleshooting a Windows PC or Android phone: temp/cache cleanup, disk space, DISM/SFC, boot and update repair, BSOD triage, ADB storage and battery checks."
+description: "Clean, repair or troubleshoot a Windows PC or Android phone: temp cleanup, disk space, DISM/SFC, boot/update repair, BSOD triage, ADB storage and battery."
 version: 1.0.0
 author: DracieVajko
 authorship: original
