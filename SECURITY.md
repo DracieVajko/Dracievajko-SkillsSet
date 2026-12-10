@@ -10,7 +10,7 @@ Please do **not** open a public issue for a security vulnerability.
 
 Use one of these channels:
 
-1. GitHub private vulnerability reporting: `Security` tab → `Report a vulnerability`
+1. GitHub private vulnerability reporting: `Security` tab ? `Report a vulnerability`
 2. If that is unavailable, contact the maintainer through GitHub: [@DracieVajko](https://github.com/DracieVajko)
 
 Please include:
@@ -22,10 +22,10 @@ Please include:
 ## Scope
 
 This repository contains original documentation, prompts, rules, catalogs and
-validation scripts. Six reverse-engineering skills are bundled as local copies
-under `skills/third-party/` (from `zhaoxuya520/reverse-skill` and `morluto/rea`);
-all other external skills are links only. Report vulnerabilities in external
-projects to their maintainers.
+validation scripts. A curated set of third-party skills is bundled under
+`skills/third-party/` with upstream notices and licenses; the remaining
+external skills are links only. Report vulnerabilities in external projects to
+their maintainers.
 
 ## Response
 

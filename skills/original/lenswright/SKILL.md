@@ -217,8 +217,12 @@ Android upscale cap 1536 px; Android releases engines ~45 s idle, PC ~10 min.
 ## 7. Clients
 
 ```python
+import os
 from openai import OpenAI
-client = OpenAI(base_url="http://<host>:8101/v1", api_key="not-needed")
+client = OpenAI(
+    base_url="http://<host>:8101/v1",
+    api_key=os.environ.get("LENSWRIGHT_API_TOKEN", "not-needed"),
+)
 client.images.generate(model="lcm-dreamshaper-int8-onnx", prompt="a red cube", size="512x512")
 ```
 Cindy → `/v1/realtime`; Odysseus → `/v1/audio/transcriptions`; OpenAI SDK → `/v1/*`.

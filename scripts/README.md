@@ -1,8 +1,9 @@
 # Scripts
 
-Small, standard-library-only tools that keep the repository honest. Every
-script runs standalone from the repository root and exits `0` on success, `1`
-on failure, so CI can call them directly.
+Small Python tools that keep the repository honest. Most are
+standard-library-only; frontmatter validation and the category-index generator
+need PyYAML. Every script runs standalone from the repository root and exits `0`
+on success, `1` on failure, so CI can call them directly.
 
 | Script | Purpose |
 |--------|---------|
@@ -14,7 +15,8 @@ on failure, so CI can call them directly.
 | `install-skills.ps1` / `install-skills.sh` | Install or remove the original skills in an agent's skills directory, with timestamped backups |
 | `test_skills_tooling.py` | Regression tests that drive the scripts as subprocesses against a throwaway repository |
 | `test_script_units.py` | Unit tests that call the tooling functions directly |
-| `test_import_smoke.py` | Smoke test that the tooling modules stay importable |
+| `test_sync_tools.py` | Unit tests for the sync pipeline helpers and pure functions |
+| `_shared.py` | Shared constants and root/link-file helpers used by the scripts |
 
 ## Running them
 
@@ -31,11 +33,12 @@ monthly rather than run on every push.
 
 ## Design decisions
 
-- **Each script stands alone.** No script imports another. They are copied
-  around and run by hand, and a shared helper module would break that. The
-  cost is that a few constants (for example the catalog link file names) and
-  the link-file parsing appear in more than one script. That duplication is
-  deliberate: it keeps every tool runnable on its own.
+- **Canonical modules plus CLI wrappers.** The implementation lives in the
+  underscore modules (`check_links.py`, `update_category_index.py`, and so on);
+  the hyphen-named files are intentionally small compatibility wrappers for
+  the commands documented above. `_shared.py` holds the common author, link-file
+  and repository-root constants. Every command still runs from the repository
+  root without an installed package.
 - **The catalog is the single source of truth.** `catalog/items.json` and the
   filesystem drive the generated index and the generated counts. No script
   keeps a second copy of the numbers.

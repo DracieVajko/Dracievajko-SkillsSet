@@ -18,13 +18,14 @@
 4. Manual review of authentication, authorization, input handling, crypto,
    secrets, config, CI/CD, business logic.
 5. Triage: confirmed / suspicious / weak practice / false positive.
-6. Write persistent findings and a summary report.
+6. Report current findings and a summary; do not commit dated snapshots
+   (see the repository policy in `README.md`).
 7. List not-tested areas and missing tools.
 
 ## Finding format
 
-See the prompt's specified YAML frontmatter format. Each finding is a
-Markdown file under `findings/` with id SEC-YYYY-NNN.
+Use IDs in the form SEC-YYYY-NNN in the current report. Findings are not
+committed as dated snapshots; rerun the scanners and report current results.
 
 ## Severity and confidence
 

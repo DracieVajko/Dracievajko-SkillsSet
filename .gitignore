@@ -4,3 +4,7 @@ scorecard.png
 sync/source-hashes.json
 sync/research/
 .ruff_cache/
+.pytest_cache/
+.coverage
+.mypy_cache/
+NVIDIA Corporation/

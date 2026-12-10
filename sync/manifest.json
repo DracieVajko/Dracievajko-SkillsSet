@@ -741,7 +741,7 @@
       "license": "MIT",
       "sizeKB": 0,
       "needsNodeModules": false,
-      "sha256": "95ec1ee0c40e457c6f5816bad72ac903d68071cc22ff572d54aedd600274be19",
+      "sha256": "7c3b01afd2f428bab5ccaa780fd8b84b86d57588323706f4a5154108c38710a9",
       "machines": [
         "dracievajko",
         "randall"
@@ -1909,7 +1909,7 @@
       "license": "MIT",
       "sizeKB": 0,
       "needsNodeModules": false,
-      "sha256": "71d4691b7b41927946888c9f5005ffa83b5a51415e676dcd650ff50c423a1092",
+      "sha256": "6eca0458b27fedf3c9e51db058d9442c9476197a91920a7af1c9e35cba17952c",
       "machines": [
         "dracievajko",
         "randall"

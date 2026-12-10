@@ -586,7 +586,10 @@ Reusable verification prompt: `prompts/system/security-project-verify.md`.
 
 ## Complete file index
 
-Every tracked file in this repository, with a one-line description. This is
+Every first-party tracked file in this repository, with a one-line description.
+Bundled third-party files stay grouped under
+[`skills/third-party/`](skills/third-party/README.md) with their upstream
+licenses; they are not repeated here. This is
 the authoritative map when reading the repo directly (for example in ChatGPT):
 follow the link, read the `description` in frontmatter or the first heading,
 then read the body. Generated outputs are marked as such.
@@ -601,6 +604,7 @@ then read the body. Generated outputs are marked as such.
 | [`ATTRIBUTION.md`](ATTRIBUTION.md) | Authorship, counts and licensing summary |
 | [`LICENSE`](LICENSE) | Root MIT license for original content |
 | [`SECURITY.md`](SECURITY.md) | Security policy and reporting |
+| [`README.md`](README.md) | This overview, navigation and complete file index |
 
 ### GitHub automation and templates
 
@@ -760,18 +764,40 @@ then read the body. Generated outputs are marked as such.
 | [`scripts/check_markdown_links.py`](scripts/check_markdown_links.py) | Check that relative Markdown links in the repository point to existing files. |
 | [`scripts/check-sync.py`](scripts/check-sync.py) | Compatibility wrapper for `check_sync.py`. |
 | [`scripts/check_sync.py`](scripts/check_sync.py) | Check that duplicated rule copies have not drifted. |
-| [`scripts/install-skills.ps1`](scripts/install-skills.ps1) | <# |
+| [`scripts/install-skills.ps1`](scripts/install-skills.ps1) | Install or remove the original skills in an OpenCode skills directory (PowerShell). |
 | [`scripts/install-skills.sh`](scripts/install-skills.sh) | Install or remove the original skills in an OpenCode skills directory. |
 | [`scripts/requirements.txt`](scripts/requirements.txt) | Python dependency for validation scripts (PyYAML) |
-| [`scripts/sync-skills.ps1`](scripts/sync-skills.ps1) | Requires -Version 5.1 |
+| [`scripts/sync-skills.ps1`](scripts/sync-skills.ps1) | Install missing collection skills and recreate directory junctions (PowerShell 5.1+). |
 | [`scripts/_shared.py`](scripts/_shared.py) | Shared author, link-file and repository-root constants for the scripts. |
 | [`scripts/test_sync_tools.py`](scripts/test_sync_tools.py) | Unit tests for the sync pipeline helpers and pure functions. |
 | [`scripts/test_script_units.py`](scripts/test_script_units.py) | Unit tests for the skills tooling modules. |
-| [`scripts/test_skills_tooling.py`](scripts/test_skills_tooling.py) | Focused regression tests for the skills tooling: |
+| [`scripts/test_skills_tooling.py`](scripts/test_skills_tooling.py) | Focused regression tests for the skills tooling. |
 | [`scripts/update-category-index.py`](scripts/update-category-index.py) | Compatibility wrapper for `update_category_index.py`. |
-| [`scripts/update_category_index.py`](scripts/update_category_index.py) | Regenerate docs/CATEGORY_INDEX.md from the local original skill tree and the |
+| [`scripts/update_category_index.py`](scripts/update_category_index.py) | Regenerate `docs/CATEGORY_INDEX.md` and the generated count blocks. |
 | [`scripts/validate-frontmatter.py`](scripts/validate-frontmatter.py) | Compatibility wrapper for `validate_frontmatter.py`. |
 | [`scripts/validate_frontmatter.py`](scripts/validate_frontmatter.py) | Validate SKILL.md frontmatter across the collection's skill roots. |
+
+### Original skill support files
+
+| File | What it is |
+|------|------------|
+| [`skills/original/local-llm-optimization/references/inference-tuning.md`](skills/original/local-llm-optimization/references/inference-tuning.md) | Local inference tuning reference (KV cache math, quantization, offload). |
+| [`skills/original/local-llm-optimization/templates/Modelfile`](skills/original/local-llm-optimization/templates/Modelfile) | Ollama Modelfile template for a local assistant. |
+| [`skills/original/local-llm-optimization/templates/system-prompt.md`](skills/original/local-llm-optimization/templates/system-prompt.md) | System prompts for small local models. |
+| [`skills/original/low-memory-app-architecture/references/framework-selection.md`](skills/original/low-memory-app-architecture/references/framework-selection.md) | Desktop and mobile UI framework selection reference. |
+| [`skills/original/low-memory-app-architecture/scripts/measure-process.ps1`](skills/original/low-memory-app-architecture/scripts/measure-process.ps1) | Read-only process memory/CPU sampler. |
+| [`skills/original/pc-hardware-tuning/references/app-usage.md`](skills/original/pc-hardware-tuning/references/app-usage.md) | Per-app tuning usage and rollback notes. |
+| [`skills/original/pc-hardware-tuning/references/optimization-rules.md`](skills/original/pc-hardware-tuning/references/optimization-rules.md) | Optimization rules, capability matrix and tuning playbooks. |
+| [`skills/original/pc-hardware-tuning/references/tool-matrix.md`](skills/original/pc-hardware-tuning/references/tool-matrix.md) | Hardware monitoring and tuning tool matrix. |
+| [`skills/original/pc-hardware-tuning/scripts/hardware-inventory.ps1`](skills/original/pc-hardware-tuning/scripts/hardware-inventory.ps1) | Read-only hardware and system inventory. |
+| [`skills/original/system-maintenance-repair/references/android-maintenance.md`](skills/original/system-maintenance-repair/references/android-maintenance.md) | Android maintenance reference. |
+| [`skills/original/system-maintenance-repair/references/windows-repair.md`](skills/original/system-maintenance-repair/references/windows-repair.md) | Windows repair reference. |
+| [`skills/original/system-maintenance-repair/scripts/windows-health-check.ps1`](skills/original/system-maintenance-repair/scripts/windows-health-check.ps1) | Read-only Windows health report. |
+| [`skills/original/system-maintenance-repair/scripts/windows-safe-cleanup.ps1`](skills/original/system-maintenance-repair/scripts/windows-safe-cleanup.ps1) | Conservative Windows cache/temp cleanup with a dry run by default. |
+| [`skills/original/ui-ux-design-router/references/android-ui-skills.md`](skills/original/ui-ux-design-router/references/android-ui-skills.md) | Android UI/UX skill map. |
+| [`skills/original/ui-ux-design-router/references/desktop-web-ui-skills.md`](skills/original/ui-ux-design-router/references/desktop-web-ui-skills.md) | Desktop and web UI/UX skill map. |
+| [`skills/original/ui-ux-design-router/references/shared-craft-skills.md`](skills/original/ui-ux-design-router/references/shared-craft-skills.md) | Shared motion, visual quality, accessibility and writing skill map. |
+| [`skills/original/windows-performance-diagnostics/scripts/collect-baseline.ps1`](skills/original/windows-performance-diagnostics/scripts/collect-baseline.ps1) | Read-only Windows performance baseline collector. |
 
 ### Skills index and third-party provenance
 
