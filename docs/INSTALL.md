@@ -182,6 +182,7 @@ python -m unittest discover -s scripts -p "test_*.py"  # the tooling tests
 | The installer fails on Windows | Execution policy blocks the script | `Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass` |
 | `No skills found under: ...` | Running the script from the wrong directory | Run it from the repository root; the script resolves paths relative to itself |
 | `ERROR: Missing link file` | A catalog link file was deleted | Restore `catalog/links/skill-links.txt` and `catalog/links/pinned-links.txt` |
+| `git checkout` fails with `error: invalid path 'captures/...'` while syncing a GitHub skill | The upstream repository has a file name that is invalid on Windows (for example a double quote), even when the requested skill folder is elsewhere | No manual step: `scripts/sync-skills.ps1` falls back to `scripts/git-export-path.ps1`, which exports only the requested folder from git objects and skips invalid names with a warning |
 | A skill does not appear after install | The folder name does not match the frontmatter `name` | The validator reports this; see [docs/SKILL_SPEC.md](SKILL_SPEC.md) |
 | Validation fails with `ModuleNotFoundError: yaml` | PyYAML is missing | `pip install --requirement scripts/requirements.txt` |
 | `Permission denied` when writing to the target directory | The target needs elevated rights | Use a project-local target with `--target .agents/skills` |

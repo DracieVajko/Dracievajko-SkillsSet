@@ -80,7 +80,7 @@ by `scripts/update-category-index.py` - they are never maintained by hand.
 
 | What | Count | Where |
 |------|------:|-------|
-| Original skills | 31 | `skills/original/` - authored and maintained here |
+| Original skills | 33 | `skills/original/` - authored and maintained here |
 | Bundled third-party skills | 91 | `skills/third-party/` - upstream content with provenance |
 | External link-only skills | 250 | referenced by URL; no content copied |
 | Stable-branch links | 205 | `catalog/links/skill-links.txt` |

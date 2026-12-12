@@ -11,6 +11,8 @@ Run with:
 """
 
 import json
+import shutil
+import subprocess
 import sys
 import tempfile
 import unittest
@@ -405,6 +407,76 @@ class MarkdownLinksTests(FixtureTestCase):
             self.repo.root)
         self.assertEqual([], problems)
         self.assertTrue(any('vendored upstream link' in w for w in warnings), warnings)
+
+
+@unittest.skipUnless(
+    sys.platform == 'win32' and shutil.which('powershell'),
+    'Windows PowerShell is required')
+class GitExportPathTests(unittest.TestCase):
+    """git-export-path.ps1 exports a folder without checking out the work tree."""
+
+    def setUp(self):
+        self._tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(self._tmp.cleanup)
+        self.repo = Path(self._tmp.name) / 'repo'
+        self.repo.mkdir()
+        self.git('init', '-q')
+
+    def git(self, *args, input_bytes=None):
+        return subprocess.run(
+            ['git', '-C', str(self.repo), *args],
+            input=input_bytes, capture_output=True, check=True).stdout
+
+    def mktree(self, entries):
+        return self.git('mktree', '-z', input_bytes=b''.join(entries)).decode().strip()
+
+    def blob(self, content):
+        return self.git('hash-object', '-w', '--stdin', input_bytes=content).decode().strip()
+
+    def build_repo(self):
+        skill = b'---\nname: demo\n---\nhello\n'
+        example = b'print(1)\n'
+        refs = self.mktree([b'100644 blob ' + self.blob(example).encode() + b'\texample.py\x00'])
+        demo = self.mktree([
+            b'100644 blob ' + self.blob(skill).encode() + b'\tSKILL.md\x00',
+            b'040000 tree ' + refs.encode() + b'\treferences\x00',
+        ])
+        skills = self.mktree([b'040000 tree ' + demo.encode() + b'\tdemo\x00'])
+        captures = self.mktree([
+            b'100644 blob ' + self.blob(b'png').encode() + b'\tbad"name.png\x00',
+            b'100644 blob ' + self.blob(b'ok').encode() + b'\tok.txt\x00',
+        ])
+        root = self.mktree([
+            b'040000 tree ' + skills.encode() + b'\tskills\x00',
+            b'040000 tree ' + captures.encode() + b'\tcaptures\x00',
+        ])
+        return root, skill, example
+
+    def run_helper(self, ref, path, destination):
+        return subprocess.run(
+            ['powershell', '-NoProfile', '-ExecutionPolicy', 'Bypass', '-File',
+             str(SCRIPTS / 'git-export-path.ps1'),
+             '-CloneDir', str(self.repo), '-Ref', ref, '-Path', path,
+             '-Destination', str(destination)],
+            capture_output=True, text=True)
+
+    def test_exports_requested_folder_when_tree_has_invalid_path(self):
+        ref, skill, example = self.build_repo()
+        destination = Path(self._tmp.name) / 'out'
+        result = self.run_helper(ref, 'skills/demo', destination)
+        self.assertEqual(0, result.returncode, result.stdout + result.stderr)
+        self.assertEqual(skill, (destination / 'SKILL.md').read_bytes())
+        self.assertEqual(example, (destination / 'references' / 'example.py').read_bytes())
+        self.assertFalse((destination / 'captures').exists())
+
+    def test_skips_windows_incompatible_paths_and_reports_them(self):
+        ref, _skill, _example = self.build_repo()
+        destination = Path(self._tmp.name) / 'captures-out'
+        result = self.run_helper(ref, 'captures', destination)
+        self.assertEqual(0, result.returncode, result.stdout + result.stderr)
+        self.assertEqual(b'ok', (destination / 'ok.txt').read_bytes())
+        self.assertEqual([destination / 'ok.txt'], list(destination.rglob('*')))
+        self.assertIn('skipped Windows-incompatible path', result.stdout)
 
 
 if __name__ == '__main__':

@@ -13,6 +13,7 @@ on success, `1` on failure, so CI can call them directly.
 | `check-links.py` | Request every catalogued external URL and report HTTP failures (availability only, never a security or license check) |
 | `check-markdown-links.py` | Verify that relative Markdown links in the repository resolve to existing files |
 | `install-skills.ps1` / `install-skills.sh` | Install or remove the original skills in an agent's skills directory, with timestamped backups |
+| `git-export-path.ps1` | Export one folder from a git clone without checking out the work tree; skips paths that are invalid on Windows (used by `sync-skills.ps1` when `git checkout` hits such a path) |
 | `test_skills_tooling.py` | Regression tests that drive the scripts as subprocesses against a throwaway repository |
 | `test_script_units.py` | Unit tests that call the tooling functions directly |
 | `test_sync_tools.py` | Unit tests for the sync pipeline helpers and pure functions |

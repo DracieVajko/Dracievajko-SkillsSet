@@ -275,6 +275,7 @@
       "learn"
     ],
     "codexSkills": [
+      "create-statusline",
       "imagegen",
       "openai-docs",
       "review-agent",
@@ -284,12 +285,185 @@
   },
   "gaps": {
     "dracievajko": [
+      "accessibility-compliance",
+      "adaptive",
+      "agent-skill-security-audit",
+      "agp-9-upgrade",
+      "android-cli",
+      "android-compose",
+      "android-for-cars-parked-apps",
+      "android-intent-security",
+      "android-jni-security",
+      "android-permissions-security",
+      "android-profiler",
+      "animate",
+      "animation-performance",
+      "animation-vocabulary",
+      "anr-audit-and-fix",
+      "appfunctions",
+      "apple-design",
+      "ask-ux",
+      "battery-pack-builder",
+      "better-accessibility",
+      "better-colors",
+      "better-interface",
+      "better-layout",
+      "better-motion",
+      "better-typography",
+      "better-ui",
+      "better-writing",
+      "brand",
+      "break",
+      "build-design",
+      "camerax",
+      "choreograph",
+      "compose-animations",
+      "compose-component-design",
+      "compose-focus-navigation",
+      "compose-performance",
+      "compose-state-and-effects",
+      "compose-ui-testing-patterns",
+      "credential-holder",
+      "credential-issuer",
+      "credential-verifier",
+      "deal-hunter",
+      "design",
+      "design-system-patterns",
+      "display-glasses-with-jetpack-compose-glimmer",
+      "ds-note",
+      "edge-to-edge",
+      "emil-design-eng",
+      "engage-sdk-integration",
+      "explain-interface",
+      "fix-layout-shift",
+      "gestures",
+      "glance-appwidget-updates-and-memory",
+      "glance-canonical-layouts",
+      "improve-animations",
+      "ink-app-builder",
+      "ink-custom-brush-builder",
+      "interaction-design",
+      "interface-review",
+      "ios-to-android",
+      "jetpack-compose-performance",
+      "leanback-to-compose-tv-migration",
+      "litert-lm",
+      "litert-runtime",
+      "local-llm-optimization",
+      "low-memory-app-architecture",
+      "media3-cast-integration",
+      "migrate-xml-views-to-jetpack-compose",
+      "ml-kit-genai-prompt-api",
+      "mlkit-agent-api",
+      "mobile-android-design",
+      "mobile-app-ui-design",
+      "mobile-ios-design",
+      "mobile-native",
+      "modern-jetpack-compose",
+      "navigation-3",
+      "navigation-event",
+      "pc-hardware-tuning",
+      "phone-number-verification",
+      "play-billing-library-version-upgrade",
+      "play-policy-insights",
       "prism",
-      "prism-local"
+      "prism-local",
+      "project-security-audit",
+      "projected-hardware",
+      "prototype",
+      "r8-analyzer",
+      "react-native-design",
+      "responsive-design",
+      "restore-credentials",
+      "review-animations",
+      "state-machine",
+      "system-maintenance-repair",
+      "testing-setup",
+      "theme-colors",
+      "tuya-home",
+      "ui-ux-design-router",
+      "ui-ux-pro-max",
+      "variant",
+      "verified-email",
+      "visual-consistency",
+      "visual-design-foundations",
+      "wear-compose-m3",
+      "wear-widgets",
+      "windows-performance-diagnostics"
     ],
     "randall": []
   },
   "skills": [
+    {
+      "name": "accessibility-compliance",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/accessibility-compliance"
+      },
+      "author": "",
+      "license": "",
+      "install": {
+        "method": "repository-copy",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
+        "randall"
+      ],
+      "sha256": {
+        "randall": "3ad0fbcb0a69b69e70652641a8eeb59f168cceb4bc9d9b9c8b47154072b9e1a2"
+      },
+      "drift": false,
+      "needsNodeModules": false
+    },
+    {
+      "name": "adaptive",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/adaptive"
+      },
+      "author": "",
+      "license": "Complete terms in LICENSE.txt",
+      "install": {
+        "method": "repository-copy",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
+        "randall"
+      ],
+      "sha256": {
+        "randall": "6c7c310b92574b0455fd8ef28a28c4c90dfe341da0ccaab1f6443b26e1dd3748"
+      },
+      "drift": false,
+      "needsNodeModules": false
+    },
     {
       "name": "agent-operating-rules",
       "enabled": true,
@@ -322,7 +496,77 @@
       ],
       "sha256": {
         "dracievajko": "d87f97d08e3e3a45ec992c2f5e86e7ea801c545300daa918d78b87fc0c0b5c2c",
-        "randall": "d87f97d08e3e3a45ec992c2f5e86e7ea801c545300daa918d78b87fc0c0b5c2c"
+        "randall": "0f2298a08ef2c09066dee761d7b4178b7d24df7461fca08af89509b27258ec44"
+      },
+      "drift": true,
+      "needsNodeModules": false
+    },
+    {
+      "name": "agent-skill-security-audit",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "original",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/original/agent-skill-security-audit"
+      },
+      "author": "DracieVajko",
+      "license": "MIT",
+      "install": {
+        "method": "repository-copy",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
+        "randall"
+      ],
+      "sha256": {
+        "randall": "5cdfba498af1c200ff27676fd0b6889d470120b41086ed0133e9972ab5bc0bbf"
+      },
+      "drift": false,
+      "needsNodeModules": false
+    },
+    {
+      "name": "agp-9-upgrade",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/agp-9-upgrade"
+      },
+      "author": "",
+      "license": "Complete terms in LICENSE.txt",
+      "install": {
+        "method": "repository-copy",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
+        "randall"
+      ],
+      "sha256": {
+        "randall": "cc0804bd963f44c57e135a09e10d303069105aa9b8d14225a50975b3dc643ba7"
       },
       "drift": false,
       "needsNodeModules": false
@@ -404,6 +648,76 @@
       "needsNodeModules": false
     },
     {
+      "name": "android-cli",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/android-cli"
+      },
+      "author": "",
+      "license": "Complete terms in LICENSE.txt",
+      "install": {
+        "method": "repository-copy",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
+        "randall"
+      ],
+      "sha256": {
+        "randall": "d53f24079877c8fc69b7a6115a77a76c8c7f40716ba089fd738c10514bf11d4c"
+      },
+      "drift": false,
+      "needsNodeModules": false
+    },
+    {
+      "name": "android-compose",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/android-compose"
+      },
+      "author": "",
+      "license": "",
+      "install": {
+        "method": "repository-copy",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
+        "randall"
+      ],
+      "sha256": {
+        "randall": "fb6c4d710d78317226a9653fa5838cd3a79bf646f3361364410ebffacff921aa"
+      },
+      "drift": false,
+      "needsNodeModules": false
+    },
+    {
       "name": "android-development",
       "enabled": true,
       "disabledReason": "",
@@ -437,6 +751,321 @@
       "sha256": {
         "dracievajko": "beb251137c931969bedc81a9748dcfd90381a3cf0e2f61ae15533e526cfb640a",
         "randall": "beb251137c931969bedc81a9748dcfd90381a3cf0e2f61ae15533e526cfb640a"
+      },
+      "drift": false,
+      "needsNodeModules": false
+    },
+    {
+      "name": "android-for-cars-parked-apps",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/android-for-cars-parked-apps"
+      },
+      "author": "",
+      "license": "Complete terms in LICENSE.txt",
+      "install": {
+        "method": "repository-copy",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
+        "randall"
+      ],
+      "sha256": {
+        "randall": "a071c229f552a8efa6ce905e2b24b9303d801120d6ad965d327a6b4641762f16"
+      },
+      "drift": false,
+      "needsNodeModules": false
+    },
+    {
+      "name": "android-intent-security",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/android-intent-security"
+      },
+      "author": "",
+      "license": "Complete terms in LICENSE.txt",
+      "install": {
+        "method": "repository-copy",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
+        "randall"
+      ],
+      "sha256": {
+        "randall": "ef053a2cc934de61ff71b22e38b6502e6b91bfb6c011eac0124bd300bf6022ea"
+      },
+      "drift": false,
+      "needsNodeModules": false
+    },
+    {
+      "name": "android-jni-security",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/android-jni-security"
+      },
+      "author": "",
+      "license": "Complete terms in LICENSE.txt",
+      "install": {
+        "method": "repository-copy",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
+        "randall"
+      ],
+      "sha256": {
+        "randall": "2e13aba7fa16d26eefc0bd7b8deefbdeaa18b9c590ce25d7cfbfb11e0b671146"
+      },
+      "drift": false,
+      "needsNodeModules": false
+    },
+    {
+      "name": "android-permissions-security",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/android-permissions-security"
+      },
+      "author": "",
+      "license": "Complete terms in LICENSE.txt",
+      "install": {
+        "method": "repository-copy",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
+        "randall"
+      ],
+      "sha256": {
+        "randall": "1b7003bb24c9d0caaceb5ed8dd7e283e32bd004aed77bff52043983da6305ebd"
+      },
+      "drift": false,
+      "needsNodeModules": false
+    },
+    {
+      "name": "android-profiler",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/android-profiler"
+      },
+      "author": "",
+      "license": "Complete terms in LICENSE.txt",
+      "install": {
+        "method": "repository-copy",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
+        "randall"
+      ],
+      "sha256": {
+        "randall": "1abed25853b4f7f13a47d6c2ac063c809e317c9ea4acb20b13710e4c53d036ac"
+      },
+      "drift": false,
+      "needsNodeModules": false
+    },
+    {
+      "name": "animate",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/animate"
+      },
+      "author": "",
+      "license": "",
+      "install": {
+        "method": "repository-copy",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
+        "randall"
+      ],
+      "sha256": {
+        "randall": "4ce49ea635ec175b45552bae070ea07b2d6aa5367047994250c1c095b71c8585"
+      },
+      "drift": false,
+      "needsNodeModules": false
+    },
+    {
+      "name": "animation-performance",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/animation-performance"
+      },
+      "author": "",
+      "license": "",
+      "install": {
+        "method": "repository-copy",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
+        "randall"
+      ],
+      "sha256": {
+        "randall": "6481e7a611b54c0d1d229ac3ac516c05648e63aa79de88c0a1bdc5ae2666ab80"
+      },
+      "drift": false,
+      "needsNodeModules": false
+    },
+    {
+      "name": "animation-vocabulary",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/animation-vocabulary"
+      },
+      "author": "",
+      "license": "",
+      "install": {
+        "method": "repository-copy",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
+        "randall"
+      ],
+      "sha256": {
+        "randall": "42df33f1583483cc441fcd76693b3399148602705d2e9b8a26665d6b1951cd0b"
+      },
+      "drift": false,
+      "needsNodeModules": false
+    },
+    {
+      "name": "anr-audit-and-fix",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/anr-audit-and-fix"
+      },
+      "author": "",
+      "license": "Complete terms in LICENSE.txt",
+      "install": {
+        "method": "repository-copy",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
+        "randall"
+      ],
+      "sha256": {
+        "randall": "3644c51ce743dc788e205583a8a4d200ec9fe8dbb3194a9e57dd7f3c96a9673b"
       },
       "drift": false,
       "needsNodeModules": false
@@ -485,15 +1114,16 @@
       "disabledReason": "",
       "authorship": "third-party",
       "source": {
-        "type": "repo",
-        "repo": "DracieVajko/Dracievajko-SkillsSet",
-        "ref": "master",
-        "path": "skills/third-party/apk-reverse"
+        "type": "github",
+        "repo": "zhaoxuya520/reverse-skill",
+        "ref": "main",
+        "path": "skills/apk-reverse",
+        "sha256": "9b23baecde8396b0d0b2f599e4ee1b9ec5663b97bae335624626620635fcacd3"
       },
       "author": "",
       "license": "",
       "install": {
-        "method": "repository-copy",
+        "method": "git-sparse-checkout",
         "root": "opencode",
         "target": "~/.config/opencode/skills"
       },
@@ -511,7 +1141,77 @@
       ],
       "sha256": {
         "dracievajko": "7c35b5e786f23b8441df15f834778021430b65102e9b8baded672dfa5ab7d65b",
-        "randall": "7c35b5e786f23b8441df15f834778021430b65102e9b8baded672dfa5ab7d65b"
+        "randall": "9b23baecde8396b0d0b2f599e4ee1b9ec5663b97bae335624626620635fcacd3"
+      },
+      "drift": true,
+      "needsNodeModules": false
+    },
+    {
+      "name": "appfunctions",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/appfunctions"
+      },
+      "author": "",
+      "license": "Complete terms in LICENSE.txt",
+      "install": {
+        "method": "repository-copy",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
+        "randall"
+      ],
+      "sha256": {
+        "randall": "6fa1052875077ccba4ffec12bc86a79b30eda73e22a99e3aa65b8848c627fe34"
+      },
+      "drift": false,
+      "needsNodeModules": false
+    },
+    {
+      "name": "apple-design",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/apple-design"
+      },
+      "author": "",
+      "license": "",
+      "install": {
+        "method": "repository-copy",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
+        "randall"
+      ],
+      "sha256": {
+        "randall": "7fbacf928637e136da6d475358d0639667a3637ba772f03f8e815bb4c0b86946"
       },
       "drift": false,
       "needsNodeModules": false
@@ -549,6 +1249,41 @@
       "sha256": {
         "dracievajko": "11cb6b69704faaaffb0e680bd1111b8a26150153aa842daa254d2df4edacadc3",
         "randall": "11cb6b69704faaaffb0e680bd1111b8a26150153aa842daa254d2df4edacadc3"
+      },
+      "drift": false,
+      "needsNodeModules": false
+    },
+    {
+      "name": "ask-ux",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/ask-ux"
+      },
+      "author": "",
+      "license": "",
+      "install": {
+        "method": "repository-copy",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
+        "randall"
+      ],
+      "sha256": {
+        "randall": "d501494a59f2a273ee4d40fbadb31297af11994016cfe4310039da3e6e9b1503"
       },
       "drift": false,
       "needsNodeModules": false
@@ -592,6 +1327,321 @@
       "needsNodeModules": false
     },
     {
+      "name": "battery-pack-builder",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "unknown",
+      "source": {
+        "type": "unresolved",
+        "repo": null,
+        "ref": null,
+        "path": null
+      },
+      "author": "",
+      "license": "",
+      "install": {
+        "method": "manual",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
+        "randall"
+      ],
+      "sha256": {
+        "randall": "807bed00b02ac81faa59140268998a7d7e5b4ff6e5476ab389b7cd0263b87d21"
+      },
+      "drift": false,
+      "needsNodeModules": false
+    },
+    {
+      "name": "better-accessibility",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/better-accessibility"
+      },
+      "author": "",
+      "license": "",
+      "install": {
+        "method": "repository-copy",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
+        "randall"
+      ],
+      "sha256": {
+        "randall": "7f943812c4f3e89372fc2b094f73148dc1eb424676e8532dd57730b89016e32a"
+      },
+      "drift": false,
+      "needsNodeModules": false
+    },
+    {
+      "name": "better-colors",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/better-colors"
+      },
+      "author": "",
+      "license": "",
+      "install": {
+        "method": "repository-copy",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
+        "randall"
+      ],
+      "sha256": {
+        "randall": "9337ae0216848e5fde233e6aa101c98286d8e70b967c5bd96bde08a29436b17e"
+      },
+      "drift": false,
+      "needsNodeModules": false
+    },
+    {
+      "name": "better-interface",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/better-interface"
+      },
+      "author": "",
+      "license": "",
+      "install": {
+        "method": "repository-copy",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
+        "randall"
+      ],
+      "sha256": {
+        "randall": "e93f1b6e60337ccca0b7caaea9da7cc60ba9dd86b08f958e03b0d1defa23100c"
+      },
+      "drift": false,
+      "needsNodeModules": false
+    },
+    {
+      "name": "better-layout",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/better-layout"
+      },
+      "author": "",
+      "license": "",
+      "install": {
+        "method": "repository-copy",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
+        "randall"
+      ],
+      "sha256": {
+        "randall": "59599cf3087df9c28a1ada41532274704d16b23a1486288609b8943516d5be31"
+      },
+      "drift": false,
+      "needsNodeModules": false
+    },
+    {
+      "name": "better-motion",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/better-motion"
+      },
+      "author": "",
+      "license": "",
+      "install": {
+        "method": "repository-copy",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
+        "randall"
+      ],
+      "sha256": {
+        "randall": "cb2da9e1ad468e2c3c80ec8070c0c3d1ecddd585834418cf0b45cc49e8dc82c3"
+      },
+      "drift": false,
+      "needsNodeModules": false
+    },
+    {
+      "name": "better-typography",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/better-typography"
+      },
+      "author": "",
+      "license": "",
+      "install": {
+        "method": "repository-copy",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
+        "randall"
+      ],
+      "sha256": {
+        "randall": "b3ce4facc8a774baa5b456d1f1958e91bf4b12e489789ea4308a25dcdc9bf2b4"
+      },
+      "drift": false,
+      "needsNodeModules": false
+    },
+    {
+      "name": "better-ui",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/better-ui"
+      },
+      "author": "",
+      "license": "",
+      "install": {
+        "method": "repository-copy",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
+        "randall"
+      ],
+      "sha256": {
+        "randall": "6e1d613ee9f8fd03cbfb9eb321252855779e88cff2c941e18f84b31f35faaff1"
+      },
+      "drift": false,
+      "needsNodeModules": false
+    },
+    {
+      "name": "better-writing",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/better-writing"
+      },
+      "author": "",
+      "license": "",
+      "install": {
+        "method": "repository-copy",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
+        "randall"
+      ],
+      "sha256": {
+        "randall": "4e7f745ae1f6def19da579cbaa69f19d26ce7c5200d21e7bd14eb4e88fae51ce"
+      },
+      "drift": false,
+      "needsNodeModules": false
+    },
+    {
       "name": "beyond-vibe-coding-autonomous-development",
       "enabled": true,
       "disabledReason": "",
@@ -623,9 +1673,9 @@
       ],
       "sha256": {
         "dracievajko": "c5e7c791d57872dccaaa9d3fee7faa0123579bb0e752b4085fa35d63de810e6f",
-        "randall": "c5e7c791d57872dccaaa9d3fee7faa0123579bb0e752b4085fa35d63de810e6f"
+        "randall": "7c3b01afd2f428bab5ccaa780fd8b84b86d57588323706f4a5154108c38710a9"
       },
-      "drift": false,
+      "drift": true,
       "needsNodeModules": false
     },
     {
@@ -634,15 +1684,16 @@
       "disabledReason": "",
       "authorship": "third-party",
       "source": {
-        "type": "repo",
-        "repo": "DracieVajko/Dracievajko-SkillsSet",
-        "ref": "master",
-        "path": "skills/third-party/binary-diff"
+        "type": "github",
+        "repo": "zhaoxuya520/reverse-skill",
+        "ref": "main",
+        "path": "skills/binary-diff",
+        "sha256": "62254d63c40bfb15f00d3a30821714657f6742e4e787d8e6ef8a7e98e2a950f6"
       },
       "author": "",
       "license": "",
       "install": {
-        "method": "repository-copy",
+        "method": "git-sparse-checkout",
         "root": "opencode",
         "target": "~/.config/opencode/skills"
       },
@@ -660,9 +1711,9 @@
       ],
       "sha256": {
         "dracievajko": "2c00de6d63dd44df0467c86b98baf4f18faa8da5bf004588a448c58f5c110db7",
-        "randall": "2c00de6d63dd44df0467c86b98baf4f18faa8da5bf004588a448c58f5c110db7"
+        "randall": "62254d63c40bfb15f00d3a30821714657f6742e4e787d8e6ef8a7e98e2a950f6"
       },
-      "drift": false,
+      "drift": true,
       "needsNodeModules": false
     },
     {
@@ -888,6 +1939,76 @@
       "needsNodeModules": false
     },
     {
+      "name": "brand",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/brand"
+      },
+      "author": "",
+      "license": "",
+      "install": {
+        "method": "repository-copy",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
+        "randall"
+      ],
+      "sha256": {
+        "randall": "1c24139633e2ebf11da4f97eaeb1c0564f8658a40b3ad779387a5b8c6cb76dbc"
+      },
+      "drift": false,
+      "needsNodeModules": false
+    },
+    {
+      "name": "break",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/break"
+      },
+      "author": "",
+      "license": "",
+      "install": {
+        "method": "repository-copy",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
+        "randall"
+      ],
+      "sha256": {
+        "randall": "bd8bc31723eb0a1c927edec30757cb16fb99309cf9614da87dd00dd96b406f34"
+      },
+      "drift": false,
+      "needsNodeModules": false
+    },
+    {
       "name": "browser-automation",
       "enabled": true,
       "disabledReason": "",
@@ -921,6 +2042,41 @@
       "sha256": {
         "dracievajko": "9aa7c602a7004e53beb99c4399ec61773395d328b0faf64b968086d44b4c59b5",
         "randall": "9aa7c602a7004e53beb99c4399ec61773395d328b0faf64b968086d44b4c59b5"
+      },
+      "drift": false,
+      "needsNodeModules": false
+    },
+    {
+      "name": "build-design",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/build-design"
+      },
+      "author": "",
+      "license": "",
+      "install": {
+        "method": "repository-copy",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
+        "randall"
+      ],
+      "sha256": {
+        "randall": "91f92c3dc0a85b882ac83daabd09b47e05770a4f6c8348b1ae830606cf126664"
       },
       "drift": false,
       "needsNodeModules": false
@@ -972,7 +2128,7 @@
         "repo": "earthtojake/text-to-cad",
         "ref": "main",
         "path": "skills/cad",
-        "sha256": "2f165c8a749a150cbf044a5ac4d78b74d3fa00ef813990fab490de4a1a87456e"
+        "sha256": "7fc1c210bcf6a7a796ebc105fd7e5d8ce4cbf2d4d856892906d2528cb51a3cf1"
       },
       "author": "",
       "license": "MIT",
@@ -995,10 +2151,80 @@
         "randall"
       ],
       "sha256": {
-        "randall": "2f165c8a749a150cbf044a5ac4d78b74d3fa00ef813990fab490de4a1a87456e",
+        "randall": "7fc1c210bcf6a7a796ebc105fd7e5d8ce4cbf2d4d856892906d2528cb51a3cf1",
         "dracievajko": "9e7e6277950eccd99c00736e89fbf3a382eaff638957ee530ab1671fcee8ac0b"
       },
       "drift": true,
+      "needsNodeModules": false
+    },
+    {
+      "name": "camerax",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/camerax"
+      },
+      "author": "",
+      "license": "Complete terms in LICENSE.txt",
+      "install": {
+        "method": "repository-copy",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
+        "randall"
+      ],
+      "sha256": {
+        "randall": "12d0422dd8a957dd361f74fa8765cb5b0116ae97f207ff7b239c69f0e27252ac"
+      },
+      "drift": false,
+      "needsNodeModules": false
+    },
+    {
+      "name": "choreograph",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/choreograph"
+      },
+      "author": "",
+      "license": "",
+      "install": {
+        "method": "repository-copy",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
+        "randall"
+      ],
+      "sha256": {
+        "randall": "0a6802bb2fd5a3993842d48332b8ab56ae5bab369ffa8700f85f6fcff56b8478"
+      },
+      "drift": false,
       "needsNodeModules": false
     },
     {
@@ -1047,7 +2273,8 @@
         "type": "github",
         "repo": "mattpocock/skills",
         "ref": "main",
-        "path": "skills/engineering/code-review"
+        "path": "skills/engineering/code-review",
+        "sha256": "034f9ad06a221478f76139f907727782a4f30514142838136761c7b5446bb06d"
       },
       "author": "",
       "license": "",
@@ -1071,7 +2298,217 @@
       ],
       "sha256": {
         "dracievajko": "9c921a8d88138a41401d8897ca1bb852088ab1b7b605cdd04edc13e3e8aab6dd",
-        "randall": "9c921a8d88138a41401d8897ca1bb852088ab1b7b605cdd04edc13e3e8aab6dd"
+        "randall": "034f9ad06a221478f76139f907727782a4f30514142838136761c7b5446bb06d"
+      },
+      "drift": true,
+      "needsNodeModules": false
+    },
+    {
+      "name": "compose-animations",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/compose-animations"
+      },
+      "author": "",
+      "license": "",
+      "install": {
+        "method": "repository-copy",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
+        "randall"
+      ],
+      "sha256": {
+        "randall": "0ee6602c8f8feff7aad0ed4fb54f8e0ce4ec039a51d87f2a6f4e75a53aa02729"
+      },
+      "drift": false,
+      "needsNodeModules": false
+    },
+    {
+      "name": "compose-component-design",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/compose-component-design"
+      },
+      "author": "",
+      "license": "",
+      "install": {
+        "method": "repository-copy",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
+        "randall"
+      ],
+      "sha256": {
+        "randall": "45c9f44c9b7278b56a6b57753be6a6fb737149fa5cd9397c37ba77ef94695f9c"
+      },
+      "drift": false,
+      "needsNodeModules": false
+    },
+    {
+      "name": "compose-focus-navigation",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/compose-focus-navigation"
+      },
+      "author": "",
+      "license": "",
+      "install": {
+        "method": "repository-copy",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
+        "randall"
+      ],
+      "sha256": {
+        "randall": "4209a0cbeb929341e6b89af40720d60a04cd1178cd741611da06789c15b0aa20"
+      },
+      "drift": false,
+      "needsNodeModules": false
+    },
+    {
+      "name": "compose-performance",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/compose-performance"
+      },
+      "author": "",
+      "license": "",
+      "install": {
+        "method": "repository-copy",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
+        "randall"
+      ],
+      "sha256": {
+        "randall": "716bc82c7c36b989f19be7868623da2ccd9fec97b35a803062036aa02adb6a7d"
+      },
+      "drift": false,
+      "needsNodeModules": false
+    },
+    {
+      "name": "compose-state-and-effects",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/compose-state-and-effects"
+      },
+      "author": "",
+      "license": "",
+      "install": {
+        "method": "repository-copy",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
+        "randall"
+      ],
+      "sha256": {
+        "randall": "12da4924bfe0c389dcfd54d13ba99f5e4073283eccef50ce002c9169e718e683"
+      },
+      "drift": false,
+      "needsNodeModules": false
+    },
+    {
+      "name": "compose-ui-testing-patterns",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/compose-ui-testing-patterns"
+      },
+      "author": "",
+      "license": "",
+      "install": {
+        "method": "repository-copy",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
+        "randall"
+      ],
+      "sha256": {
+        "randall": "293113200da27bb22559c4c2967c91513d5a62ad2c613ca277ccda5649d8d815"
       },
       "drift": false,
       "needsNodeModules": false
@@ -1117,17 +2554,17 @@
       "name": "create-individual-calendar-events-from-earnings-dates-list",
       "enabled": true,
       "disabledReason": "",
-      "authorship": "unknown",
+      "authorship": "original",
       "source": {
-        "type": "unresolved",
-        "repo": null,
-        "ref": null,
-        "path": null
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/original/create-individual-calendar-events-from-earnings-dates-list"
       },
       "author": "DracieVajko",
       "license": "MIT",
       "install": {
-        "method": "manual",
+        "method": "repository-copy",
         "root": "opencode",
         "target": "~/.config/opencode/skills"
       },
@@ -1146,6 +2583,111 @@
       "sha256": {
         "randall": "190a460c75c8065dd851b98ac1f409294e653dd8b08c767cb003a500b401c44a",
         "dracievajko": "190a460c75c8065dd851b98ac1f409294e653dd8b08c767cb003a500b401c44a"
+      },
+      "drift": false,
+      "needsNodeModules": false
+    },
+    {
+      "name": "credential-holder",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/credential-holder"
+      },
+      "author": "",
+      "license": "Complete terms in LICENSE.txt",
+      "install": {
+        "method": "repository-copy",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
+        "randall"
+      ],
+      "sha256": {
+        "randall": "8414532e871aec3740bcf3483cd4038f7141e339e52e15dace44de0bd48ab9f4"
+      },
+      "drift": false,
+      "needsNodeModules": false
+    },
+    {
+      "name": "credential-issuer",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/credential-issuer"
+      },
+      "author": "",
+      "license": "Complete terms in LICENSE.txt",
+      "install": {
+        "method": "repository-copy",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
+        "randall"
+      ],
+      "sha256": {
+        "randall": "b97e49d32f1877d83a44431236fc63d840288248257b5072c517b8ed15621bcd"
+      },
+      "drift": false,
+      "needsNodeModules": false
+    },
+    {
+      "name": "credential-verifier",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/credential-verifier"
+      },
+      "author": "",
+      "license": "Complete terms in LICENSE.txt",
+      "install": {
+        "method": "repository-copy",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
+        "randall"
+      ],
+      "sha256": {
+        "randall": "bd1d3648bbe8ba0da57fccf71e7d3a5dee5c9880bafa3ae84c3c765ea71450a5"
       },
       "drift": false,
       "needsNodeModules": false
@@ -1184,6 +2726,41 @@
       "sha256": {
         "dracievajko": "207ae6f7ea53515ddfad2dbe79346af90e778262fd173ae0a9ff12f257c758c6",
         "randall": "207ae6f7ea53515ddfad2dbe79346af90e778262fd173ae0a9ff12f257c758c6"
+      },
+      "drift": false,
+      "needsNodeModules": false
+    },
+    {
+      "name": "deal-hunter",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "unknown",
+      "source": {
+        "type": "unresolved",
+        "repo": null,
+        "ref": null,
+        "path": null
+      },
+      "author": "",
+      "license": "",
+      "install": {
+        "method": "manual",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
+        "randall"
+      ],
+      "sha256": {
+        "randall": "6e3f2ff5d4b2d53ab6e849f18a101d1132162d667d4aad789e531cf2e5b6f3c5"
       },
       "drift": false,
       "needsNodeModules": false
@@ -1302,6 +2879,41 @@
       "needsNodeModules": false
     },
     {
+      "name": "design",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/design"
+      },
+      "author": "",
+      "license": "MIT",
+      "install": {
+        "method": "repository-copy",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
+        "randall"
+      ],
+      "sha256": {
+        "randall": "ba43873f21e52763f9986458ae8bf28a855f728377a5cf71b263d9205e9d0080"
+      },
+      "drift": false,
+      "needsNodeModules": false
+    },
+    {
       "name": "design-catalogue",
       "enabled": true,
       "disabledReason": "",
@@ -1335,6 +2947,41 @@
       "sha256": {
         "dracievajko": "d3827b3abd243dbb72ebb1dccc3aa51da6aaf30b71c891cfdee1ee50dfe2bde3",
         "randall": "d3827b3abd243dbb72ebb1dccc3aa51da6aaf30b71c891cfdee1ee50dfe2bde3"
+      },
+      "drift": false,
+      "needsNodeModules": false
+    },
+    {
+      "name": "design-system-patterns",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/design-system-patterns"
+      },
+      "author": "",
+      "license": "",
+      "install": {
+        "method": "repository-copy",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
+        "randall"
+      ],
+      "sha256": {
+        "randall": "618355f0e6c6ba8ca5d231035c9da18302fe6894aedce565743e9181b6c928ee"
       },
       "drift": false,
       "needsNodeModules": false
@@ -1410,7 +3057,7 @@
       ],
       "sha256": {
         "dracievajko": "8a8ad97d4299f476205d68c84368235722007c3f76f336f9ec021efa96f4cacb",
-        "randall": "c481221a7b7dde073ac42c0603ba44d9b59c0868f4c70e960ab6974fc7a11902"
+        "randall": "16f16e626af554bb7eef7d062c0051c7d5a68d3bb14c3f28305ce3db9ffab2e0"
       },
       "drift": true,
       "needsNodeModules": false
@@ -1448,6 +3095,41 @@
       "sha256": {
         "dracievajko": "aded2e94722e29c589806cc7f777696b3de2a7f4028e8e37140c2edc7198c5e1",
         "randall": "aded2e94722e29c589806cc7f777696b3de2a7f4028e8e37140c2edc7198c5e1"
+      },
+      "drift": false,
+      "needsNodeModules": false
+    },
+    {
+      "name": "display-glasses-with-jetpack-compose-glimmer",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/display-glasses-with-jetpack-compose-glimmer"
+      },
+      "author": "",
+      "license": "Complete terms in LICENSE.txt",
+      "install": {
+        "method": "repository-copy",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
+        "randall"
+      ],
+      "sha256": {
+        "randall": "0a47acdb1803e5e2801a7844c33459a49aa368155c3dac7c9f9590fb4dbd154a"
       },
       "drift": false,
       "needsNodeModules": false
@@ -1528,7 +3210,7 @@
       "needsNodeModules": false
     },
     {
-      "name": "ds-note-formatter",
+      "name": "ds-note",
       "enabled": true,
       "disabledReason": "",
       "authorship": "unknown",
@@ -1538,10 +3220,45 @@
         "ref": null,
         "path": null
       },
+      "author": "",
+      "license": "",
+      "install": {
+        "method": "manual",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
+        "randall"
+      ],
+      "sha256": {
+        "randall": "26201de6baef15d9765d3b08408f689e6f83aff2a98dffca6cf655c5f64b0ab9"
+      },
+      "drift": false,
+      "needsNodeModules": false
+    },
+    {
+      "name": "ds-note-formatter",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "original",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/original/ds-note-formatter"
+      },
       "author": "DracieVajko",
       "license": "MIT",
       "install": {
-        "method": "manual",
+        "method": "repository-copy",
         "root": "opencode",
         "target": "~/.config/opencode/skills"
       },
@@ -1560,6 +3277,41 @@
       "sha256": {
         "randall": "16f3c54765d65ac0d1660ea881bf10e7c85bf8455a3f59da7de56cb7bad3f813",
         "dracievajko": "16f3c54765d65ac0d1660ea881bf10e7c85bf8455a3f59da7de56cb7bad3f813"
+      },
+      "drift": false,
+      "needsNodeModules": false
+    },
+    {
+      "name": "edge-to-edge",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/edge-to-edge"
+      },
+      "author": "",
+      "license": "Complete terms in LICENSE.txt",
+      "install": {
+        "method": "repository-copy",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
+        "randall"
+      ],
+      "sha256": {
+        "randall": "4ca04cb6a5330b96e51410bc815f878b4ca642fba46fe5e1ad724c94e04d6eb8"
       },
       "drift": false,
       "needsNodeModules": false
@@ -1605,6 +3357,41 @@
       "needsNodeModules": false
     },
     {
+      "name": "emil-design-eng",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/emil-design-eng"
+      },
+      "author": "",
+      "license": "",
+      "install": {
+        "method": "repository-copy",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
+        "randall"
+      ],
+      "sha256": {
+        "randall": "cdbfe467e6c9a4940c3a19e795cecf1ba659378d7412e06c245c6ae49da47da6"
+      },
+      "drift": false,
+      "needsNodeModules": false
+    },
+    {
       "name": "enable-wake-on-lan-and-auto-shutdown-on-network-loss-for-ras",
       "enabled": true,
       "disabledReason": "",
@@ -1642,6 +3429,41 @@
       "needsNodeModules": false
     },
     {
+      "name": "engage-sdk-integration",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/engage-sdk-integration"
+      },
+      "author": "",
+      "license": "Complete terms in LICENSE.txt",
+      "install": {
+        "method": "repository-copy",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
+        "randall"
+      ],
+      "sha256": {
+        "randall": "8cc265cfa2cbd76859b145d80fbfee160444a54497340fc080f9d55faa4c3b0e"
+      },
+      "drift": false,
+      "needsNodeModules": false
+    },
+    {
       "name": "engineering-drawing",
       "enabled": true,
       "disabledReason": "",
@@ -1651,7 +3473,7 @@
         "repo": "earthtojake/text-to-cad",
         "ref": "main",
         "path": "skills/engineering-drawing",
-        "sha256": "a1160c6c73c6636e7f99f9c8efbb814295a5ae2d486cd138743caaf01acdb864"
+        "sha256": "8620076cd71caaa4b82b3aa34459bfa16718a82c2c0127ab1dde32289e238f2d"
       },
       "author": "",
       "license": "MIT",
@@ -1674,10 +3496,45 @@
         "randall"
       ],
       "sha256": {
-        "randall": "a1160c6c73c6636e7f99f9c8efbb814295a5ae2d486cd138743caaf01acdb864",
+        "randall": "8620076cd71caaa4b82b3aa34459bfa16718a82c2c0127ab1dde32289e238f2d",
         "dracievajko": "a3a4d46279fe745702887be2b6663faea5ee241d3ed5219e3ed5285a7c7efc57"
       },
       "drift": true,
+      "needsNodeModules": false
+    },
+    {
+      "name": "explain-interface",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/explain-interface"
+      },
+      "author": "",
+      "license": "",
+      "install": {
+        "method": "repository-copy",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
+        "randall"
+      ],
+      "sha256": {
+        "randall": "6795aff9a133b94c6398a95b5c8958a2eaccade5db18f58e752bc02460a356e0"
+      },
+      "drift": false,
       "needsNodeModules": false
     },
     {
@@ -1690,7 +3547,7 @@
         "repo": "earthtojake/text-to-cad",
         "ref": "main",
         "path": "skills/fea",
-        "sha256": "1ec08694fe6ed6623f154c8316cebe0563c3b879952ae9b3c6f86e136c9c42b4"
+        "sha256": "5eb97190f5a888cec887005d4e20111961c76029ba34aaf938bb74cd3ae45a18"
       },
       "author": "",
       "license": "MIT",
@@ -1713,7 +3570,7 @@
         "randall"
       ],
       "sha256": {
-        "randall": "1ec08694fe6ed6623f154c8316cebe0563c3b879952ae9b3c6f86e136c9c42b4",
+        "randall": "5eb97190f5a888cec887005d4e20111961c76029ba34aaf938bb74cd3ae45a18",
         "dracievajko": "d43787a1d51fe9d1122b05ef54f8e13b3a154725b478b98c20b81abe02ebef7d"
       },
       "drift": true,
@@ -1794,6 +3651,41 @@
       "needsNodeModules": false
     },
     {
+      "name": "fix-layout-shift",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/fix-layout-shift"
+      },
+      "author": "",
+      "license": "",
+      "install": {
+        "method": "repository-copy",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
+        "randall"
+      ],
+      "sha256": {
+        "randall": "939dfd9f3e2d125a86b4f299f645efd1440354c9dc589eaa48d98e898ceb24ad"
+      },
+      "drift": false,
+      "needsNodeModules": false
+    },
+    {
       "name": "focus-my-energy",
       "enabled": true,
       "disabledReason": "",
@@ -1825,9 +3717,9 @@
       ],
       "sha256": {
         "dracievajko": "b06faa4ebced560eb3c29da9d3b6c30ce68e2f3e96fafd7b3646e6fa523e1c85",
-        "randall": "b06faa4ebced560eb3c29da9d3b6c30ce68e2f3e96fafd7b3646e6fa523e1c85"
+        "randall": "f10fe081935776ca0299f40da9af8679c2eef18e35cdb1ba1e063762b4ba11c1"
       },
-      "drift": false,
+      "drift": true,
       "needsNodeModules": false
     },
     {
@@ -1899,10 +3791,10 @@
         "randall"
       ],
       "sha256": {
-        "randall": "3785fe0ec84d878c8f7ad574ee7617b571d91291a394325bc419918067f193ac",
+        "randall": "34236253298f8f5d06893bc931ab6b60bb24a63e2785fdc6f500e5bdebddf273",
         "dracievajko": "3785fe0ec84d878c8f7ad574ee7617b571d91291a394325bc419918067f193ac"
       },
-      "drift": false,
+      "drift": true,
       "needsNodeModules": false
     },
     {
@@ -2011,7 +3903,42 @@
       ],
       "sha256": {
         "dracievajko": "efe3ad5de56f11a015d56c85c1de5bb295eef18e5e33e6d0964ce037b144ab9a",
-        "randall": "efe3ad5de56f11a015d56c85c1de5bb295eef18e5e33e6d0964ce037b144ab9a"
+        "randall": "f59308cc3707833658c49a65dc658f5ddb86593fc08e7ec0ae7825b7e70ae2fe"
+      },
+      "drift": true,
+      "needsNodeModules": false
+    },
+    {
+      "name": "gestures",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/gestures"
+      },
+      "author": "",
+      "license": "",
+      "install": {
+        "method": "repository-copy",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
+        "randall"
+      ],
+      "sha256": {
+        "randall": "a5eed4d371a44e9e1f530dd266d8ba047dafb6f1a5a4b17b1e4bd842a6c5ed9f"
       },
       "drift": false,
       "needsNodeModules": false
@@ -2048,9 +3975,9 @@
       ],
       "sha256": {
         "dracievajko": "089db2cadc653a8dba88f3b699e03f57f6de21d1f63be908457f8a5b215f4178",
-        "randall": "089db2cadc653a8dba88f3b699e03f57f6de21d1f63be908457f8a5b215f4178"
+        "randall": "2474f7c15fe946e935ab8c4f72d436173a60d0b68281828a17490385ab09402f"
       },
-      "drift": false,
+      "drift": true,
       "needsNodeModules": false
     },
     {
@@ -2059,15 +3986,16 @@
       "disabledReason": "",
       "authorship": "third-party",
       "source": {
-        "type": "repo",
-        "repo": "DracieVajko/Dracievajko-SkillsSet",
-        "ref": "master",
-        "path": "skills/third-party/ghidra-reverse"
+        "type": "github",
+        "repo": "zhaoxuya520/reverse-skill",
+        "ref": "main",
+        "path": "skills/ghidra-reverse",
+        "sha256": "f71acac4668b0320ce9f9768bb7cacc200b75140f1bab051982c8c5c3d3869b7"
       },
       "author": "",
       "license": "",
       "install": {
-        "method": "repository-copy",
+        "method": "git-sparse-checkout",
         "root": "opencode",
         "target": "~/.config/opencode/skills"
       },
@@ -2085,9 +4013,9 @@
       ],
       "sha256": {
         "dracievajko": "2b3a1ce14a53fa15fcb2eb2b1f6f9bd887705151791ed12ec41cb7c831a0696c",
-        "randall": "2b3a1ce14a53fa15fcb2eb2b1f6f9bd887705151791ed12ec41cb7c831a0696c"
+        "randall": "f71acac4668b0320ce9f9768bb7cacc200b75140f1bab051982c8c5c3d3869b7"
       },
-      "drift": false,
+      "drift": true,
       "needsNodeModules": false
     },
     {
@@ -2122,7 +4050,77 @@
       ],
       "sha256": {
         "dracievajko": "1cb9120ea575ea3b03019156fc5362110f30fecde09fda7397980123661d64d9",
-        "randall": "1cb9120ea575ea3b03019156fc5362110f30fecde09fda7397980123661d64d9"
+        "randall": "d32ad44f98949f81905ee97714d20123971145e65db18dc03277a903cc5833ee"
+      },
+      "drift": true,
+      "needsNodeModules": false
+    },
+    {
+      "name": "glance-appwidget-updates-and-memory",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/glance-appwidget-updates-and-memory"
+      },
+      "author": "",
+      "license": "Complete terms in LICENSE.txt",
+      "install": {
+        "method": "repository-copy",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
+        "randall"
+      ],
+      "sha256": {
+        "randall": "2e83f5a590b91517a5d891d692bb12c88915d49643e3a5d7fd46deb973c6ffae"
+      },
+      "drift": false,
+      "needsNodeModules": false
+    },
+    {
+      "name": "glance-canonical-layouts",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/glance-canonical-layouts"
+      },
+      "author": "",
+      "license": "Complete terms in LICENSE.txt",
+      "install": {
+        "method": "repository-copy",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
+        "randall"
+      ],
+      "sha256": {
+        "randall": "528bd4654ac518b66ac8a89b7ad91f3d4e97046f444c732ac9e1236a7a39f097"
       },
       "drift": false,
       "needsNodeModules": false
@@ -2502,9 +4500,9 @@
       ],
       "sha256": {
         "dracievajko": "fc595c4ef2576b6cc07020709423e5628002bb01b0ae201eb7f9dc9a3a5e7180",
-        "randall": "94c087914325afc760b95cb4b77747c2fd15f7eb37a72ecebf0149b938067510"
+        "randall": "fc595c4ef2576b6cc07020709423e5628002bb01b0ae201eb7f9dc9a3a5e7180"
       },
-      "drift": true,
+      "drift": false,
       "needsNodeModules": false
     },
     {
@@ -2579,9 +4577,9 @@
       ],
       "sha256": {
         "dracievajko": "804a119e924ac30295b298213e0b71b3e38b2667b8ef4fb7b69e9246369b9045",
-        "randall": "804a119e924ac30295b298213e0b71b3e38b2667b8ef4fb7b69e9246369b9045"
+        "randall": "3013910ef5433dab12f0d2b86d9cf9e3421a253ef986518a68ef07aa29629bdc"
       },
-      "drift": false,
+      "drift": true,
       "needsNodeModules": true
     },
     {
@@ -2631,7 +4629,7 @@
         "repo": "pbakaus/impeccable",
         "ref": "main",
         "path": ".agents/skills/impeccable",
-        "sha256": "7c06f7835f0aecb31f5a76e80d33db2703679c44e4a93fdf3af6d180f2b7465a"
+        "sha256": "a11f791e6224801ce30ccc89ddb29f988634bd5fa91b46b61538a40397893343"
       },
       "author": "",
       "license": "",
@@ -2655,13 +4653,13 @@
       ],
       "sha256": {
         "dracievajko": "12d15997482e6d0734c5f2dcc4f62cea7bcba19953940214cffa5c6a7758aa93",
-        "randall": "12d15997482e6d0734c5f2dcc4f62cea7bcba19953940214cffa5c6a7758aa93"
+        "randall": "a11f791e6224801ce30ccc89ddb29f988634bd5fa91b46b61538a40397893343"
       },
-      "drift": false,
+      "drift": true,
       "needsNodeModules": false
     },
     {
-      "name": "js-reverse",
+      "name": "improve-animations",
       "enabled": true,
       "disabledReason": "",
       "authorship": "third-party",
@@ -2669,7 +4667,7 @@
         "type": "repo",
         "repo": "DracieVajko/Dracievajko-SkillsSet",
         "ref": "master",
-        "path": "skills/third-party/js-reverse"
+        "path": "skills/third-party/improve-animations"
       },
       "author": "",
       "license": "",
@@ -2687,14 +4685,260 @@
         "qwen"
       ],
       "machines": [
+        "randall"
+      ],
+      "sha256": {
+        "randall": "632be90e04261192112571b05abd5708fbb846808a4a7780717ee206daa6c6f6"
+      },
+      "drift": false,
+      "needsNodeModules": false
+    },
+    {
+      "name": "ink-app-builder",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/ink-app-builder"
+      },
+      "author": "",
+      "license": "Complete terms in LICENSE.txt",
+      "install": {
+        "method": "repository-copy",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
+        "randall"
+      ],
+      "sha256": {
+        "randall": "a444e03a94ea2916a31e5067b0b99c546b469229a3f0ab6c92f6b50b1e8a492f"
+      },
+      "drift": false,
+      "needsNodeModules": false
+    },
+    {
+      "name": "ink-custom-brush-builder",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/ink-custom-brush-builder"
+      },
+      "author": "",
+      "license": "Complete terms in LICENSE.txt",
+      "install": {
+        "method": "repository-copy",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
+        "randall"
+      ],
+      "sha256": {
+        "randall": "ee48c45317e8ab1a10ffdf51b385ee7eb0aa876f235449621b20834cc086a51a"
+      },
+      "drift": false,
+      "needsNodeModules": false
+    },
+    {
+      "name": "interaction-design",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/interaction-design"
+      },
+      "author": "",
+      "license": "",
+      "install": {
+        "method": "repository-copy",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
+        "randall"
+      ],
+      "sha256": {
+        "randall": "87f2765ed1deeef3f1c06f9e4338ff103c391c6c4adcdffc885f3516b7c34ff2"
+      },
+      "drift": false,
+      "needsNodeModules": false
+    },
+    {
+      "name": "interface-review",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/interface-review"
+      },
+      "author": "",
+      "license": "",
+      "install": {
+        "method": "repository-copy",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
+        "randall"
+      ],
+      "sha256": {
+        "randall": "57dbc1dae8b3386a4dbd8ff8b359af255af4b9d3abea905a8959544a10b8efea"
+      },
+      "drift": false,
+      "needsNodeModules": false
+    },
+    {
+      "name": "ios-to-android",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/ios-to-android"
+      },
+      "author": "",
+      "license": "Complete terms in LICENSE.txt",
+      "install": {
+        "method": "repository-copy",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
+        "randall"
+      ],
+      "sha256": {
+        "randall": "2287360020b876beecef884eebfcfacb493e70bfcec5a845e20f93ccd7ddac95"
+      },
+      "drift": false,
+      "needsNodeModules": false
+    },
+    {
+      "name": "jetpack-compose-performance",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/jetpack-compose-performance"
+      },
+      "author": "",
+      "license": "Complete terms in LICENSE.txt",
+      "install": {
+        "method": "repository-copy",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
+        "randall"
+      ],
+      "sha256": {
+        "randall": "ee512f95f861c9c9672b06fcc8231486cef77f020738177c7368ad86e1fed78c"
+      },
+      "drift": false,
+      "needsNodeModules": false
+    },
+    {
+      "name": "js-reverse",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "third-party",
+      "source": {
+        "type": "github",
+        "repo": "zhaoxuya520/reverse-skill",
+        "ref": "main",
+        "path": "skills/js-reverse",
+        "sha256": "ba6379bb85d2f9d80c9b418867d9c4be810f8681db1f74098264fbd04d118dc8"
+      },
+      "author": "",
+      "license": "",
+      "install": {
+        "method": "git-sparse-checkout",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
         "dracievajko",
         "randall"
       ],
       "sha256": {
         "dracievajko": "d4d18f2b8ed343e8dd89384bc935722b3dca6a6e69a64a9c8d43087e508e6723",
-        "randall": "d4d18f2b8ed343e8dd89384bc935722b3dca6a6e69a64a9c8d43087e508e6723"
+        "randall": "ba6379bb85d2f9d80c9b418867d9c4be810f8681db1f74098264fbd04d118dc8"
       },
-      "drift": false,
+      "drift": true,
       "needsNodeModules": false
     },
     {
@@ -2731,6 +4975,41 @@
       "sha256": {
         "dracievajko": "63d47bc21d48da4d9a1f1b9146106ab01230fb3480718ad3a8c20d547f1718ba",
         "randall": "63d47bc21d48da4d9a1f1b9146106ab01230fb3480718ad3a8c20d547f1718ba"
+      },
+      "drift": false,
+      "needsNodeModules": false
+    },
+    {
+      "name": "leanback-to-compose-tv-migration",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/leanback-to-compose-tv-migration"
+      },
+      "author": "",
+      "license": "Complete terms in LICENSE.txt",
+      "install": {
+        "method": "repository-copy",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
+        "randall"
+      ],
+      "sha256": {
+        "randall": "4d4b6c97d3bcb0fd3189245600e4344f59f52e3b14a4cbdeac61cd51898819ff"
       },
       "drift": false,
       "needsNodeModules": false
@@ -2805,7 +5084,147 @@
       ],
       "sha256": {
         "dracievajko": "809de7083eb2679c5f59edc0c6deb3758bc54c268d7c8e56df29585a543d612d",
-        "randall": "809de7083eb2679c5f59edc0c6deb3758bc54c268d7c8e56df29585a543d612d"
+        "randall": "5388ece3e1c780640b2b6d0a9fc5f4ca65c770db70ab8d8cb4eccff4d3ef35dc"
+      },
+      "drift": true,
+      "needsNodeModules": false
+    },
+    {
+      "name": "litert-lm",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/litert-lm"
+      },
+      "author": "",
+      "license": "Complete terms in LICENSE.txt",
+      "install": {
+        "method": "repository-copy",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
+        "randall"
+      ],
+      "sha256": {
+        "randall": "c3e1af59e63ee14df39bcd8f5383ff7b41dd06d590d5c7496ee9f42ae8d248c7"
+      },
+      "drift": false,
+      "needsNodeModules": false
+    },
+    {
+      "name": "litert-runtime",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/litert-runtime"
+      },
+      "author": "",
+      "license": "Complete terms in LICENSE.txt",
+      "install": {
+        "method": "repository-copy",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
+        "randall"
+      ],
+      "sha256": {
+        "randall": "1d916c5a1dccbc494865c591234556be01fc9bd979baf5d945dd73418b0604f0"
+      },
+      "drift": false,
+      "needsNodeModules": false
+    },
+    {
+      "name": "local-llm-optimization",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "original",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/original/local-llm-optimization"
+      },
+      "author": "DracieVajko",
+      "license": "",
+      "install": {
+        "method": "repository-copy",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
+        "randall"
+      ],
+      "sha256": {
+        "randall": "228078a5e32099bd43fd87e71693734d79bc2551a6ca7308df9cd63d27872f8b"
+      },
+      "drift": false,
+      "needsNodeModules": false
+    },
+    {
+      "name": "low-memory-app-architecture",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "original",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/original/low-memory-app-architecture"
+      },
+      "author": "DracieVajko",
+      "license": "",
+      "install": {
+        "method": "repository-copy",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
+        "randall"
+      ],
+      "sha256": {
+        "randall": "a8c914cda16116ca8ad90017b2d56c05a3270e34044347b5036eccb57950c33a"
       },
       "drift": false,
       "needsNodeModules": false
@@ -2880,9 +5299,9 @@
       ],
       "sha256": {
         "dracievajko": "0201bd6272ef07c5797499e8f58d64a57801c7475250476c4b791834a517443f",
-        "randall": "0201bd6272ef07c5797499e8f58d64a57801c7475250476c4b791834a517443f"
+        "randall": "97bd5cd881a66e187c010d309fa4fb904841c937f50f5785cfdf619be35baad2"
       },
-      "drift": false,
+      "drift": true,
       "needsNodeModules": false
     },
     {
@@ -2919,6 +5338,41 @@
       "sha256": {
         "dracievajko": "5ab179beb45b5339fb45413b0f0c81a77a4f406e74cf36888552128d1a494b40",
         "randall": "5ab179beb45b5339fb45413b0f0c81a77a4f406e74cf36888552128d1a494b40"
+      },
+      "drift": false,
+      "needsNodeModules": false
+    },
+    {
+      "name": "media3-cast-integration",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/media3-cast-integration"
+      },
+      "author": "",
+      "license": "Complete terms in LICENSE.txt",
+      "install": {
+        "method": "repository-copy",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
+        "randall"
+      ],
+      "sha256": {
+        "randall": "bb008d73302ae9ce292ffa665ad571fe86862b7591f89c9d188ed539a02cc15c"
       },
       "drift": false,
       "needsNodeModules": false
@@ -2962,6 +5416,41 @@
       "needsNodeModules": false
     },
     {
+      "name": "migrate-xml-views-to-jetpack-compose",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/migrate-xml-views-to-jetpack-compose"
+      },
+      "author": "",
+      "license": "Complete terms in LICENSE.txt",
+      "install": {
+        "method": "repository-copy",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
+        "randall"
+      ],
+      "sha256": {
+        "randall": "6815f5157aa9a708124802792fab439174ddba628a7db453d68f5b1c2e0400cf"
+      },
+      "drift": false,
+      "needsNodeModules": false
+    },
+    {
       "name": "minimax-docx",
       "enabled": true,
       "disabledReason": "",
@@ -3000,7 +5489,7 @@
       "needsNodeModules": false
     },
     {
-      "name": "mobile-reverse",
+      "name": "ml-kit-genai-prompt-api",
       "enabled": true,
       "disabledReason": "",
       "authorship": "third-party",
@@ -3008,7 +5497,77 @@
         "type": "repo",
         "repo": "DracieVajko/Dracievajko-SkillsSet",
         "ref": "master",
-        "path": "skills/third-party/mobile-reverse"
+        "path": "skills/third-party/ml-kit-genai-prompt-api"
+      },
+      "author": "",
+      "license": "Complete terms in LICENSE.txt",
+      "install": {
+        "method": "repository-copy",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
+        "randall"
+      ],
+      "sha256": {
+        "randall": "9e25e98b6dd2abbe6ad2260a0d029034caa6bb84c077964982b746ad1a3ad5a5"
+      },
+      "drift": false,
+      "needsNodeModules": false
+    },
+    {
+      "name": "mlkit-agent-api",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/mlkit-agent-api"
+      },
+      "author": "",
+      "license": "Complete terms in LICENSE.txt",
+      "install": {
+        "method": "repository-copy",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
+        "randall"
+      ],
+      "sha256": {
+        "randall": "99ef689b4683c4c6affd8f1033491379f5d8ef1839d81ebc3afe6202267b73b9"
+      },
+      "drift": false,
+      "needsNodeModules": false
+    },
+    {
+      "name": "mobile-android-design",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/mobile-android-design"
       },
       "author": "",
       "license": "",
@@ -3026,12 +5585,258 @@
         "qwen"
       ],
       "machines": [
+        "randall"
+      ],
+      "sha256": {
+        "randall": "0a209a1c45585ce0056548cc2f0fd352b7fde5980a3b5dd397a9daf5dff19fe7"
+      },
+      "drift": false,
+      "needsNodeModules": false
+    },
+    {
+      "name": "mobile-app-ui-design",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/mobile-app-ui-design"
+      },
+      "author": "",
+      "license": "",
+      "install": {
+        "method": "repository-copy",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
+        "randall"
+      ],
+      "sha256": {
+        "randall": "4858c80494603d55b34d212ea6e892bac0fa90e23885df2099dd31364a2c9220"
+      },
+      "drift": false,
+      "needsNodeModules": false
+    },
+    {
+      "name": "mobile-ios-design",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/mobile-ios-design"
+      },
+      "author": "",
+      "license": "",
+      "install": {
+        "method": "repository-copy",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
+        "randall"
+      ],
+      "sha256": {
+        "randall": "2b3b2405aee645a345d137ce93bd86bac65d33da4ad40c4b6f007bf4a51b6c96"
+      },
+      "drift": false,
+      "needsNodeModules": false
+    },
+    {
+      "name": "mobile-native",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/mobile-native"
+      },
+      "author": "",
+      "license": "",
+      "install": {
+        "method": "repository-copy",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
+        "randall"
+      ],
+      "sha256": {
+        "randall": "705e267bc47ea61e4c6f94d121efeebdb994055f482673b8a72f4a0dd62f1968"
+      },
+      "drift": false,
+      "needsNodeModules": false
+    },
+    {
+      "name": "mobile-reverse",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "third-party",
+      "source": {
+        "type": "github",
+        "repo": "zhaoxuya520/reverse-skill",
+        "ref": "main",
+        "path": "skills/mobile-reverse",
+        "sha256": "42b79b9b6f4593b89a3d5db6b4f32aa2fb6c94c3070c892f0894ced7cfd10cad"
+      },
+      "author": "",
+      "license": "",
+      "install": {
+        "method": "git-sparse-checkout",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
         "dracievajko",
         "randall"
       ],
       "sha256": {
         "dracievajko": "d5be29b6ff44ed684d0f5cb9f9efbb7d721b2bf6020387e9205ebc9eef343214",
-        "randall": "d5be29b6ff44ed684d0f5cb9f9efbb7d721b2bf6020387e9205ebc9eef343214"
+        "randall": "42b79b9b6f4593b89a3d5db6b4f32aa2fb6c94c3070c892f0894ced7cfd10cad"
+      },
+      "drift": true,
+      "needsNodeModules": false
+    },
+    {
+      "name": "modern-jetpack-compose",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/modern-jetpack-compose"
+      },
+      "author": "",
+      "license": "MIT",
+      "install": {
+        "method": "repository-copy",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
+        "randall"
+      ],
+      "sha256": {
+        "randall": "c422bf8444142a5056870d4cddbf57a2ab8a3c93ddd6c6e5671c540c6b90c7b8"
+      },
+      "drift": false,
+      "needsNodeModules": false
+    },
+    {
+      "name": "navigation-3",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/navigation-3"
+      },
+      "author": "",
+      "license": "Complete terms in LICENSE.txt",
+      "install": {
+        "method": "repository-copy",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
+        "randall"
+      ],
+      "sha256": {
+        "randall": "16393bb4c982c55c9c869bf0c8e85edaa98fe4c458cab000546ee24ea2f50e01"
+      },
+      "drift": false,
+      "needsNodeModules": false
+    },
+    {
+      "name": "navigation-event",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/navigation-event"
+      },
+      "author": "",
+      "license": "Complete terms in LICENSE.txt",
+      "install": {
+        "method": "repository-copy",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
+        "randall"
+      ],
+      "sha256": {
+        "randall": "c355a0097c523452945774a1a650201133f7fdedb441c864d41ded8179bb9622"
       },
       "drift": false,
       "needsNodeModules": false
@@ -3046,7 +5851,7 @@
         "repo": "hyperb1iss/hyperskills",
         "ref": "main",
         "path": "skills/orchestrate",
-        "sha256": "0f9bee80237d991ff173dca498a6efa9d942b05659013a1211df55bd620d2faa"
+        "sha256": "2047cbc43d901720132dfde03bdf9b9710ac717a7b3fcacb02aa211058ccfbbb"
       },
       "author": "",
       "license": "",
@@ -3070,7 +5875,42 @@
       ],
       "sha256": {
         "dracievajko": "0f9bee80237d991ff173dca498a6efa9d942b05659013a1211df55bd620d2faa",
-        "randall": "0f9bee80237d991ff173dca498a6efa9d942b05659013a1211df55bd620d2faa"
+        "randall": "2047cbc43d901720132dfde03bdf9b9710ac717a7b3fcacb02aa211058ccfbbb"
+      },
+      "drift": true,
+      "needsNodeModules": false
+    },
+    {
+      "name": "pc-hardware-tuning",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "original",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/original/pc-hardware-tuning"
+      },
+      "author": "DracieVajko",
+      "license": "",
+      "install": {
+        "method": "repository-copy",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
+        "randall"
+      ],
+      "sha256": {
+        "randall": "8a37f18da8fb5566698a01a8e70f399f79b9cc945f728258f453a560f5c672d9"
       },
       "drift": false,
       "needsNodeModules": false
@@ -3085,7 +5925,7 @@
         "repo": "earthtojake/text-to-cad",
         "ref": "main",
         "path": "skills/pcb",
-        "sha256": "e6497d2b936c4411d05de9e7b61438ed3385de6dd2275206293bcb4fcd065f30"
+        "sha256": "1c700044c105c2ff074a8d30e6778cfa4e0906b7e452008708945f4a18c00604"
       },
       "author": "",
       "license": "MIT",
@@ -3108,7 +5948,7 @@
         "randall"
       ],
       "sha256": {
-        "randall": "e6497d2b936c4411d05de9e7b61438ed3385de6dd2275206293bcb4fcd065f30",
+        "randall": "1c700044c105c2ff074a8d30e6778cfa4e0906b7e452008708945f4a18c00604",
         "dracievajko": "f71139ab61d30307eb9a8f0cc2dad0413fa4416faa522ca1409e3d93ea614b07"
       },
       "drift": true,
@@ -3184,7 +6024,112 @@
       ],
       "sha256": {
         "dracievajko": "53689aec8067435f7615463f325c3b44ac9cc75d7e23fced7d7c247de386d386",
-        "randall": "53689aec8067435f7615463f325c3b44ac9cc75d7e23fced7d7c247de386d386"
+        "randall": "c4b75634fe5dd3ec91b65d6735d62247e1a0f1b108e64db7c3529656eefc6c5d"
+      },
+      "drift": true,
+      "needsNodeModules": false
+    },
+    {
+      "name": "phone-number-verification",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/phone-number-verification"
+      },
+      "author": "",
+      "license": "Complete terms in LICENSE.txt",
+      "install": {
+        "method": "repository-copy",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
+        "randall"
+      ],
+      "sha256": {
+        "randall": "298b8682d49c5123989737e1596e8b41a8615d330662a1899728489e881db920"
+      },
+      "drift": false,
+      "needsNodeModules": false
+    },
+    {
+      "name": "play-billing-library-version-upgrade",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/play-billing-library-version-upgrade"
+      },
+      "author": "",
+      "license": "Complete terms in LICENSE.txt",
+      "install": {
+        "method": "repository-copy",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
+        "randall"
+      ],
+      "sha256": {
+        "randall": "e723040d7ae5690cf7ec6dd89ff546baab5beca92bf12760e0cd70c22bfbc281"
+      },
+      "drift": false,
+      "needsNodeModules": false
+    },
+    {
+      "name": "play-policy-insights",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/play-policy-insights"
+      },
+      "author": "",
+      "license": "Complete terms in LICENSE.txt",
+      "install": {
+        "method": "repository-copy",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
+        "randall"
+      ],
+      "sha256": {
+        "randall": "c309ffdc3b44c6b513b15c812d7d29557b7f8f4ea4d9bd8c27be671ba948c8a9"
       },
       "drift": false,
       "needsNodeModules": false
@@ -3258,9 +6203,9 @@
       ],
       "sha256": {
         "dracievajko": "36bcf3ad942c214a65fd0d4b12d938f51ffc33a560dc99555d6240022025f3e3",
-        "randall": "36bcf3ad942c214a65fd0d4b12d938f51ffc33a560dc99555d6240022025f3e3"
+        "randall": "07833bfadae746230c1bd05db297fd06a5230b93d3b009cd1ecde1619482f9d5"
       },
-      "drift": false,
+      "drift": true,
       "needsNodeModules": false
     },
     {
@@ -3273,7 +6218,7 @@
         "repo": "earthtojake/text-to-cad",
         "ref": "main",
         "path": "skills/print3d",
-        "sha256": "9c6f0fafac1384ec7335421ee11c506b39ea215b9c30892655ccf80b2022e923"
+        "sha256": "917e112a50077510009dff69da66240a3e1c4e74195753f1dd1d953402f775b9"
       },
       "author": "",
       "license": "MIT",
@@ -3296,7 +6241,7 @@
         "randall"
       ],
       "sha256": {
-        "randall": "9c6f0fafac1384ec7335421ee11c506b39ea215b9c30892655ccf80b2022e923",
+        "randall": "917e112a50077510009dff69da66240a3e1c4e74195753f1dd1d953402f775b9",
         "dracievajko": "5543988a96043d47ed16b553e66cd01a9293b8bdb1b8492dfe17f7b0560ad49f"
       },
       "drift": true,
@@ -3449,6 +6394,146 @@
       "needsNodeModules": false
     },
     {
+      "name": "project-security-audit",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "original",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/original/project-security-audit"
+      },
+      "author": "DracieVajko",
+      "license": "MIT",
+      "install": {
+        "method": "repository-copy",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
+        "randall"
+      ],
+      "sha256": {
+        "randall": "6fc937cf51dc3f591988b51e78ecb440599708ffdc105076da9f7fe89ab96da0"
+      },
+      "drift": false,
+      "needsNodeModules": false
+    },
+    {
+      "name": "projected-hardware",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/projected-hardware"
+      },
+      "author": "",
+      "license": "Complete terms in LICENSE.txt",
+      "install": {
+        "method": "repository-copy",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
+        "randall"
+      ],
+      "sha256": {
+        "randall": "e44250d98e7517cfb457b7af2bdac663f8abc9cad88a42a9d49484acd3961a09"
+      },
+      "drift": false,
+      "needsNodeModules": false
+    },
+    {
+      "name": "prototype",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/prototype"
+      },
+      "author": "",
+      "license": "",
+      "install": {
+        "method": "repository-copy",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
+        "randall"
+      ],
+      "sha256": {
+        "randall": "30def86c5a5a0794a954b2a046d24c847c7129f316d79892abff73d54d79adc0"
+      },
+      "drift": false,
+      "needsNodeModules": false
+    },
+    {
+      "name": "r8-analyzer",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/r8-analyzer"
+      },
+      "author": "",
+      "license": "Complete terms in LICENSE.txt",
+      "install": {
+        "method": "repository-copy",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
+        "randall"
+      ],
+      "sha256": {
+        "randall": "e23fb5b04092a786afcb59570a63aa6a53f344cf7b6ead7170f211b4132e5f2e"
+      },
+      "drift": false,
+      "needsNodeModules": false
+    },
+    {
       "name": "rea-analysis-optimization",
       "enabled": true,
       "disabledReason": "",
@@ -3481,9 +6566,9 @@
       ],
       "sha256": {
         "dracievajko": "e3d25af74fc3d8d0961569e5c4579ec67d683d49ccb81b45cb5de9e8561c349b",
-        "randall": "e3d25af74fc3d8d0961569e5c4579ec67d683d49ccb81b45cb5de9e8561c349b"
+        "randall": "554817f8535aba08f642b0ee3e8bc81bc3046cf82c2afb9fd1ce85a7fd07b471"
       },
-      "drift": false,
+      "drift": true,
       "needsNodeModules": false
     },
     {
@@ -3495,7 +6580,8 @@
         "type": "github",
         "repo": "morluto/rea",
         "ref": "main",
-        "path": ".agents/skills/rea-changelog-update"
+        "path": ".agents/skills/rea-changelog-update",
+        "sha256": "b8f37b542147ebdfcb78cd5c98dc3d0a68aed30f242345cf48e707ffaa5be64e"
       },
       "author": "",
       "license": "",
@@ -3518,9 +6604,9 @@
       ],
       "sha256": {
         "dracievajko": "8e96ab7ae894201b80a1b36aca2f6baab4ded023bd4e5ae4828c3da12bf2163b",
-        "randall": "8e96ab7ae894201b80a1b36aca2f6baab4ded023bd4e5ae4828c3da12bf2163b"
+        "randall": "b8f37b542147ebdfcb78cd5c98dc3d0a68aed30f242345cf48e707ffaa5be64e"
       },
-      "drift": false,
+      "drift": true,
       "needsNodeModules": false
     },
     {
@@ -3556,9 +6642,9 @@
       ],
       "sha256": {
         "dracievajko": "5a7d5a4306d94538c371c936bc4f543a7158d99ed1d7cc1d892a4050da2b7372",
-        "randall": "5a7d5a4306d94538c371c936bc4f543a7158d99ed1d7cc1d892a4050da2b7372"
+        "randall": "fa08a3d91216403536b9b1ac70d160be6edc28c9497e0b55eddd32f7bb14195f"
       },
-      "drift": false,
+      "drift": true,
       "needsNodeModules": false
     },
     {
@@ -3594,7 +6680,42 @@
       ],
       "sha256": {
         "dracievajko": "5a4d53468dcd126e68ece2bdcb81d5e2e355becbc3678301b1fd0573de1f5e07",
-        "randall": "5a4d53468dcd126e68ece2bdcb81d5e2e355becbc3678301b1fd0573de1f5e07"
+        "randall": "2d76570363526eabe93f0d073204d34c28eede931485967bc10bab9f4f56ca44"
+      },
+      "drift": true,
+      "needsNodeModules": false
+    },
+    {
+      "name": "react-native-design",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/react-native-design"
+      },
+      "author": "",
+      "license": "",
+      "install": {
+        "method": "repository-copy",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
+        "randall"
+      ],
+      "sha256": {
+        "randall": "71eacfb8d4a62142e135e8b1934ffb540b0d2703d6b6b273d4c0f255bb1aa68d"
       },
       "drift": false,
       "needsNodeModules": false
@@ -3609,7 +6730,7 @@
         "repo": "earthtojake/text-to-cad",
         "ref": "main",
         "path": "skills/render",
-        "sha256": "b480f3ccfe8581903f3f3c1be239e98842d808c0c99276dac4ef6c3ddc89b1bc"
+        "sha256": "c7d3893a8db5693054847a47aebfc4c926ee102319bfea1ed97bd7ef29b20d0e"
       },
       "author": "",
       "license": "MIT",
@@ -3632,7 +6753,7 @@
         "randall"
       ],
       "sha256": {
-        "randall": "b480f3ccfe8581903f3f3c1be239e98842d808c0c99276dac4ef6c3ddc89b1bc",
+        "randall": "c7d3893a8db5693054847a47aebfc4c926ee102319bfea1ed97bd7ef29b20d0e",
         "dracievajko": "ed6b2067576fef4d918a759ae18a2c5c1f0142e6376462042f3ce3c9377874cb"
       },
       "drift": true,
@@ -3670,13 +6791,13 @@
       ],
       "sha256": {
         "dracievajko": "34b67dd3929e99149561083d3cdb0bf7ee5b02635ebfcdeaef01d667d6b93cc2",
-        "randall": "34b67dd3929e99149561083d3cdb0bf7ee5b02635ebfcdeaef01d667d6b93cc2"
+        "randall": "3b15f781bfcaef3aa71368e2b826c60ccbee1181fb3fa5d3c08d13b893c45a24"
       },
-      "drift": false,
+      "drift": true,
       "needsNodeModules": false
     },
     {
-      "name": "reverse-engineer-anything",
+      "name": "responsive-design",
       "enabled": true,
       "disabledReason": "",
       "authorship": "third-party",
@@ -3684,7 +6805,7 @@
         "type": "repo",
         "repo": "DracieVajko/Dracievajko-SkillsSet",
         "ref": "master",
-        "path": "skills/third-party/reverse-engineer-anything"
+        "path": "skills/third-party/responsive-design"
       },
       "author": "",
       "license": "",
@@ -3702,12 +6823,118 @@
         "qwen"
       ],
       "machines": [
+        "randall"
+      ],
+      "sha256": {
+        "randall": "c8bd56f8fc0f122c4ff392b02617f0e6bb4a353b2d0189235c6ee77cdcfe8690"
+      },
+      "drift": false,
+      "needsNodeModules": false
+    },
+    {
+      "name": "restore-credentials",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/restore-credentials"
+      },
+      "author": "",
+      "license": "Complete terms in LICENSE.txt",
+      "install": {
+        "method": "repository-copy",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
+        "randall"
+      ],
+      "sha256": {
+        "randall": "a5cde079952d1e5ec10391290915403d7f55fad6e6413c835cae7e0c34fae5c6"
+      },
+      "drift": false,
+      "needsNodeModules": false
+    },
+    {
+      "name": "reverse-engineer-anything",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "third-party",
+      "source": {
+        "type": "github",
+        "repo": "morluto/rea",
+        "ref": "main",
+        "path": ".agents/skills/reverse-engineer-anything",
+        "sha256": "ea422ab849427b83eee8427c8d43033fb1d1c554cd893b480ea161d4909b783c"
+      },
+      "author": "",
+      "license": "",
+      "install": {
+        "method": "git-sparse-checkout",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
         "dracievajko",
         "randall"
       ],
       "sha256": {
         "dracievajko": "90608de63f2650a57437e037c1afa7afb6ebf4c8b9fd976fdb72caff6df443dc",
-        "randall": "90608de63f2650a57437e037c1afa7afb6ebf4c8b9fd976fdb72caff6df443dc"
+        "randall": "ea422ab849427b83eee8427c8d43033fb1d1c554cd893b480ea161d4909b783c"
+      },
+      "drift": true,
+      "needsNodeModules": false
+    },
+    {
+      "name": "review-animations",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/review-animations"
+      },
+      "author": "",
+      "license": "",
+      "install": {
+        "method": "repository-copy",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
+        "randall"
+      ],
+      "sha256": {
+        "randall": "9ceb5072ce5d5e51b07efa60817c66d06fc6492b7900b44dff5ff0f8f7bcf188"
       },
       "drift": false,
       "needsNodeModules": false
@@ -3722,7 +6949,7 @@
         "repo": "earthtojake/text-to-cad",
         "ref": "main",
         "path": "skills/robot-simulation",
-        "sha256": "5deed8bd7a27fb296b4fdca07c1b70f62238a50d293b000c58f61a4c231c641c"
+        "sha256": "47549fc55f6340ba119bc52d9bd3206850d7d9594ff7b02129333d0ada5a6fad"
       },
       "author": "",
       "license": "MIT",
@@ -3745,7 +6972,7 @@
         "randall"
       ],
       "sha256": {
-        "randall": "5deed8bd7a27fb296b4fdca07c1b70f62238a50d293b000c58f61a4c231c641c",
+        "randall": "47549fc55f6340ba119bc52d9bd3206850d7d9594ff7b02129333d0ada5a6fad",
         "dracievajko": "a4e90a7da285fa763a58466c6003515874085c8f67a5bdadd44cc7d72ee1bd34"
       },
       "drift": true,
@@ -3761,7 +6988,7 @@
         "repo": "erkamyaman/safe-anything",
         "ref": "main",
         "path": "skills/safe-anything",
-        "sha256": "073df3b6823100cb2e8f184812b6080c7e4c40148f924a04f42f143b49ab8298"
+        "sha256": "cacfb8f3c0b0d821ebaaad6cc13e350a888494ffcf103b83a57a101a9bc32178"
       },
       "author": "",
       "license": "",
@@ -3784,10 +7011,10 @@
         "randall"
       ],
       "sha256": {
-        "randall": "073df3b6823100cb2e8f184812b6080c7e4c40148f924a04f42f143b49ab8298",
+        "randall": "cacfb8f3c0b0d821ebaaad6cc13e350a888494ffcf103b83a57a101a9bc32178",
         "dracievajko": "cacfb8f3c0b0d821ebaaad6cc13e350a888494ffcf103b83a57a101a9bc32178"
       },
-      "drift": true,
+      "drift": false,
       "needsNodeModules": false
     },
     {
@@ -3800,7 +7027,7 @@
         "repo": "earthtojake/text-to-cad",
         "ref": "main",
         "path": "skills/sendcutsend",
-        "sha256": "6be176dcee81cca6c92507e5a6bb1508e33aef102bd7324b8f0eef6c54983f0c"
+        "sha256": "559e69d040632bdb0138c26ed43a466831d6f03932f53cc29923270e23147a04"
       },
       "author": "",
       "license": "MIT",
@@ -3823,7 +7050,7 @@
         "randall"
       ],
       "sha256": {
-        "randall": "6be176dcee81cca6c92507e5a6bb1508e33aef102bd7324b8f0eef6c54983f0c",
+        "randall": "559e69d040632bdb0138c26ed43a466831d6f03932f53cc29923270e23147a04",
         "dracievajko": "dc31eb77e1eaa39372bab02168bc3d35ca43c971284e0f7b192bd8741fe50052"
       },
       "drift": true,
@@ -3906,6 +7133,76 @@
       "needsNodeModules": false
     },
     {
+      "name": "state-machine",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/state-machine"
+      },
+      "author": "",
+      "license": "",
+      "install": {
+        "method": "repository-copy",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
+        "randall"
+      ],
+      "sha256": {
+        "randall": "658ff671aaa710424520a99734adf44fc8b97baaf69e604b38776e7e96a7ae7e"
+      },
+      "drift": false,
+      "needsNodeModules": false
+    },
+    {
+      "name": "system-maintenance-repair",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "original",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/original/system-maintenance-repair"
+      },
+      "author": "DracieVajko",
+      "license": "",
+      "install": {
+        "method": "repository-copy",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
+        "randall"
+      ],
+      "sha256": {
+        "randall": "b07f6df8ce83d240ff6b5d09a1722ef41c55eb4d2eb116a09d919f783ca5bc72"
+      },
+      "drift": false,
+      "needsNodeModules": false
+    },
+    {
       "name": "systematic-debugging",
       "enabled": true,
       "disabledReason": "",
@@ -3939,6 +7236,41 @@
       "sha256": {
         "dracievajko": "51c6435d98c83c42c96ba7c35725a0b2c376cd487fb1a4e6bd0ddbe7e33ef202",
         "randall": "51c6435d98c83c42c96ba7c35725a0b2c376cd487fb1a4e6bd0ddbe7e33ef202"
+      },
+      "drift": false,
+      "needsNodeModules": false
+    },
+    {
+      "name": "testing-setup",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/testing-setup"
+      },
+      "author": "",
+      "license": "Complete terms in LICENSE.txt",
+      "install": {
+        "method": "repository-copy",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
+        "randall"
+      ],
+      "sha256": {
+        "randall": "c7ffbc1ed901d1c91e1414743d6db81a92dbbbde4b6a193c4246711d5a393021"
       },
       "drift": false,
       "needsNodeModules": false
@@ -3981,6 +7313,41 @@
       "needsNodeModules": false
     },
     {
+      "name": "theme-colors",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/theme-colors"
+      },
+      "author": "",
+      "license": "",
+      "install": {
+        "method": "repository-copy",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
+        "randall"
+      ],
+      "sha256": {
+        "randall": "abd7bbdbb72976e9e9e0795ff6632c3efd9b5e1e1ca5b215b6303e9d34ce4611"
+      },
+      "drift": false,
+      "needsNodeModules": false
+    },
+    {
       "name": "ticktick-tasks",
       "enabled": true,
       "disabledReason": "",
@@ -4012,9 +7379,9 @@
       ],
       "sha256": {
         "dracievajko": "8342403073ff07bed7e66c42e4d8b7eeb72628bb250b34d06c48a3d72e433b40",
-        "randall": "8342403073ff07bed7e66c42e4d8b7eeb72628bb250b34d06c48a3d72e433b40"
+        "randall": "8c30ea90004c80b0e216bb119ff56e7f6d44fbc3fa9d2112af40606d181147d0"
       },
-      "drift": false,
+      "drift": true,
       "needsNodeModules": false
     },
     {
@@ -4469,9 +7836,9 @@
       ],
       "sha256": {
         "dracievajko": "8e7ee74377ce03d73fdc1de00c178f63f7a9d2993fd537ce46fd651402d593a5",
-        "randall": "8e7ee74377ce03d73fdc1de00c178f63f7a9d2993fd537ce46fd651402d593a5"
+        "randall": "0fefc70a1254b1945f28f841d73ff6438d21eff937a908e9f96be2f403a76706"
       },
-      "drift": false,
+      "drift": true,
       "needsNodeModules": false
     },
     {
@@ -4513,6 +7880,41 @@
       "needsNodeModules": false
     },
     {
+      "name": "tuya-home",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "unknown",
+      "source": {
+        "type": "unresolved",
+        "repo": null,
+        "ref": null,
+        "path": null
+      },
+      "author": "",
+      "license": "",
+      "install": {
+        "method": "manual",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
+        "randall"
+      ],
+      "sha256": {
+        "randall": "2cc39f4d3db6d47b0f043b70f87cca2815372d4715b915e040e3042557f8c982"
+      },
+      "drift": false,
+      "needsNodeModules": false
+    },
+    {
       "name": "ui-styling",
       "enabled": true,
       "disabledReason": "",
@@ -4546,6 +7948,76 @@
       "sha256": {
         "dracievajko": "625e302c60ee8f2e22d56cbe638c4a739e2657f566dae42689503ad517c30f1e",
         "randall": "625e302c60ee8f2e22d56cbe638c4a739e2657f566dae42689503ad517c30f1e"
+      },
+      "drift": false,
+      "needsNodeModules": false
+    },
+    {
+      "name": "ui-ux-design-router",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "original",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/original/ui-ux-design-router"
+      },
+      "author": "DracieVajko",
+      "license": "",
+      "install": {
+        "method": "repository-copy",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
+        "randall"
+      ],
+      "sha256": {
+        "randall": "ad00e248890e05f0bbddd9c0d13c707b1a6bdd7a7e7f3e4938753e9323662b82"
+      },
+      "drift": false,
+      "needsNodeModules": false
+    },
+    {
+      "name": "ui-ux-pro-max",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/ui-ux-pro-max"
+      },
+      "author": "",
+      "license": "",
+      "install": {
+        "method": "repository-copy",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
+        "randall"
+      ],
+      "sha256": {
+        "randall": "1bf284529a15d6ba4c4f36ae64a205b1330d2f01089148bef00351887f2b9f5c"
       },
       "drift": false,
       "needsNodeModules": false
@@ -4620,6 +8092,216 @@
       "sha256": {
         "dracievajko": "82c5c8866ad7f5dd4440ce66bd7806ba48a2f13771beae5cf112e53f08fe36ba",
         "randall": "82c5c8866ad7f5dd4440ce66bd7806ba48a2f13771beae5cf112e53f08fe36ba"
+      },
+      "drift": false,
+      "needsNodeModules": false
+    },
+    {
+      "name": "variant",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/variant"
+      },
+      "author": "",
+      "license": "",
+      "install": {
+        "method": "repository-copy",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
+        "randall"
+      ],
+      "sha256": {
+        "randall": "4cfaf9113efa0ce3b41d6ece1c077067fbf1d4baf9bbd1f4ef902e69eff3abea"
+      },
+      "drift": false,
+      "needsNodeModules": false
+    },
+    {
+      "name": "verified-email",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/verified-email"
+      },
+      "author": "",
+      "license": "Complete terms in LICENSE.txt",
+      "install": {
+        "method": "repository-copy",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
+        "randall"
+      ],
+      "sha256": {
+        "randall": "3905ffac38e3b6d0d496e5d12d509257cc163bd67915ac1ddc930ee2e9068fe4"
+      },
+      "drift": false,
+      "needsNodeModules": false
+    },
+    {
+      "name": "visual-consistency",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/visual-consistency"
+      },
+      "author": "",
+      "license": "",
+      "install": {
+        "method": "repository-copy",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
+        "randall"
+      ],
+      "sha256": {
+        "randall": "eed0b68d9298d10a8e4f0fa639bff4efc5a58ec6fee9efd923146b6d9f629cef"
+      },
+      "drift": false,
+      "needsNodeModules": false
+    },
+    {
+      "name": "visual-design-foundations",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/visual-design-foundations"
+      },
+      "author": "",
+      "license": "",
+      "install": {
+        "method": "repository-copy",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
+        "randall"
+      ],
+      "sha256": {
+        "randall": "0c6970d14f5d5df55c63d1be995205d140489e2d0c39896657fabee6f6a5df84"
+      },
+      "drift": false,
+      "needsNodeModules": false
+    },
+    {
+      "name": "wear-compose-m3",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/wear-compose-m3"
+      },
+      "author": "",
+      "license": "Complete terms in LICENSE.txt",
+      "install": {
+        "method": "repository-copy",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
+        "randall"
+      ],
+      "sha256": {
+        "randall": "d1953fa1ee57bcfc7a789d9deb2aac3d77de4883c607f54de7d740088e675d5e"
+      },
+      "drift": false,
+      "needsNodeModules": false
+    },
+    {
+      "name": "wear-widgets",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/wear-widgets"
+      },
+      "author": "",
+      "license": "Complete terms in LICENSE.txt",
+      "install": {
+        "method": "repository-copy",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
+        "randall"
+      ],
+      "sha256": {
+        "randall": "6492f40a986cbbd4186990c2a142ff230803b970b8a3a739c7725dcb2530843b"
       },
       "drift": false,
       "needsNodeModules": false
@@ -4701,6 +8383,41 @@
       "needsNodeModules": false
     },
     {
+      "name": "windows-performance-diagnostics",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "original",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/original/windows-performance-diagnostics"
+      },
+      "author": "DracieVajko",
+      "license": "",
+      "install": {
+        "method": "repository-copy",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
+        "randall"
+      ],
+      "sha256": {
+        "randall": "6bb55caf702f046d4dcf5eca71a9c5281e44ee9984ccce26fb3455dbaf334142"
+      },
+      "drift": false,
+      "needsNodeModules": false
+    },
+    {
       "name": "wordpress-pro",
       "enabled": true,
       "disabledReason": "",
@@ -4769,9 +8486,9 @@
       ],
       "sha256": {
         "dracievajko": "0003c2683483591bffd59863de02dd56c8a8bf95bdd77143608272d3aafb5961",
-        "randall": "0003c2683483591bffd59863de02dd56c8a8bf95bdd77143608272d3aafb5961"
+        "randall": "273e7e7a747e1ee78eac6a44880509276865b16f763ae018fbf88b88d0bf84af"
       },
-      "drift": false,
+      "drift": true,
       "needsNodeModules": false
     },
     {

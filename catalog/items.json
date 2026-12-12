@@ -1368,7 +1368,8 @@
     "required_tools": "unknown",
     "required_sidecar_files": "none",
     "runtime_requirements": "N/A (link-only)",
-    "compatibility_notes": "Link-only reference"
+    "compatibility_notes": "Link-only reference",
+    "sha256": "034f9ad06a221478f76139f907727782a4f30514142838136761c7b5446bb06d"
   },
   {
     "id": "mattpocock/skills:retro",
@@ -1495,7 +1496,7 @@
     "required_sidecar_files": "none",
     "runtime_requirements": "N/A (link-only)",
     "compatibility_notes": "Link-only reference",
-    "sha256": "7c06f7835f0aecb31f5a76e80d33db2703679c44e4a93fdf3af6d180f2b7465a"
+    "sha256": "a11f791e6224801ce30ccc89ddb29f988634bd5fa91b46b61538a40397893343"
   },
   {
     "id": "jakubkrehel/make-interfaces-feel-better:make-interfaces-feel-better",
@@ -2035,6 +2036,7 @@
     "path": ".agents/skills/reverse-engineer-anything/SKILL.md",
     "github_file": "https://github.com/morluto/rea/blob/main/.agents/skills/reverse-engineer-anything/SKILL.md",
     "raw_url": "https://raw.githubusercontent.com/morluto/rea/main/.agents/skills/reverse-engineer-anything/SKILL.md",
+    "sha256": "ea422ab849427b83eee8427c8d43033fb1d1c554cd893b480ea161d4909b783c",
     "verification": "http-200-verified",
     "local_copy_included": false,
     "local_content_available": false,
@@ -4812,7 +4814,8 @@
     "required_tools": "unknown",
     "required_sidecar_files": "none",
     "runtime_requirements": "N/A (link-only)",
-    "compatibility_notes": "Link-only reference; SKILL.md byte-identical to the installed copy (verified 2026-11-18)."
+    "compatibility_notes": "Link-only reference; SKILL.md byte-identical to the installed copy (verified 2026-11-18).",
+    "sha256": "b8f37b542147ebdfcb78cd5c98dc3d0a68aed30f242345cf48e707ffaa5be64e"
   },
   {
     "id": "morluto/rea:rea-ci-tests-audit",
@@ -5491,7 +5494,7 @@
     "required_sidecar_files": "references/",
     "runtime_requirements": "N/A (link-only)",
     "compatibility_notes": "Link-only reference; canonical source named by the public copies. Full folder installed and hash-verified 2026-11-18.",
-    "sha256": "0f9bee80237d991ff173dca498a6efa9d942b05659013a1211df55bd620d2faa"
+    "sha256": "2047cbc43d901720132dfde03bdf9b9710ac717a7b3fcacb02aa211058ccfbbb"
   },
   {
     "id": "earthtojake/text-to-cad:cad",
@@ -5513,7 +5516,7 @@
     "required_sidecar_files": "references/, agents/openai.yaml, LICENSE",
     "runtime_requirements": "Python 3.14 via uv; cad CLI on PATH",
     "compatibility_notes": "Link-only reference; the full skill folder is installed on this machine and the SKILL.md hash was verified on 2026-11-23.",
-    "sha256": "2f165c8a749a150cbf044a5ac4d78b74d3fa00ef813990fab490de4a1a87456e",
+    "sha256": "7fc1c210bcf6a7a796ebc105fd7e5d8ce4cbf2d4d856892906d2528cb51a3cf1",
     "description": "Design and edit parametric parts, assemblies and 2D cut profiles as build123d Python, exported as STEP, STL, 3MF, GLB or DXF, with manufacturability checks."
   },
   {
@@ -5536,7 +5539,7 @@
     "required_sidecar_files": "references/, LICENSE",
     "runtime_requirements": "Python 3.14 via uv; cad CLI on PATH",
     "compatibility_notes": "Link-only reference; the full skill folder is installed on this machine and the SKILL.md hash was verified on 2026-11-23.",
-    "sha256": "a1160c6c73c6636e7f99f9c8efbb814295a5ae2d486cd138743caaf01acdb864",
+    "sha256": "8620076cd71caaa4b82b3aa34459bfa16718a82c2c0127ab1dde32289e238f2d",
     "description": "Dimensioned PDF drawing sheets projected from a part's geometry: orthographic views, hole callouts, notes and a title block."
   },
   {
@@ -5559,7 +5562,7 @@
     "required_sidecar_files": "references/, LICENSE",
     "runtime_requirements": "Python 3.14 via uv; cad CLI on PATH",
     "compatibility_notes": "Link-only reference; the full skill folder is installed on this machine and the SKILL.md hash was verified on 2026-11-23.",
-    "sha256": "1ec08694fe6ed6623f154c8316cebe0563c3b879952ae9b3c6f86e136c9c42b4",
+    "sha256": "5eb97190f5a888cec887005d4e20111961c76029ba34aaf938bb74cd3ae45a18",
     "description": "Linear static stress study with CalculiX: peak stress, safety factor against yield and deflection for a part or a bonded assembly."
   },
   {
@@ -5582,7 +5585,7 @@
     "required_sidecar_files": "references/, LICENSE",
     "runtime_requirements": "Python 3.14 via uv; cad CLI on PATH",
     "compatibility_notes": "Link-only reference; the full skill folder is installed on this machine and the SKILL.md hash was verified on 2026-11-23.",
-    "sha256": "e6497d2b936c4411d05de9e7b61438ed3385de6dd2275206293bcb4fcd065f30",
+    "sha256": "1c700044c105c2ff074a8d30e6778cfa4e0906b7e452008708945f4a18c00604",
     "description": "Design, edit and review KiCad boards and schematics: parts and nets, placement, routing, ERC and DRC, fabrication files."
   },
   {
@@ -5605,7 +5608,7 @@
     "required_sidecar_files": "references/, LICENSE",
     "runtime_requirements": "OrcaSlicer installed; a slicer profile for the printer",
     "compatibility_notes": "Link-only reference; the full skill folder is installed on this machine and the SKILL.md hash was verified on 2026-11-23.",
-    "sha256": "9c6f0fafac1384ec7335421ee11c506b39ea215b9c30892655ccf80b2022e923",
+    "sha256": "917e112a50077510009dff69da66240a3e1c4e74195753f1dd1d953402f775b9",
     "description": "Slice STL, 3MF or OBJ into G-code with OrcaSlicer and hand the result to Bambu Studio or Bambu Connect."
   },
   {
@@ -5628,7 +5631,7 @@
     "required_sidecar_files": "references/, LICENSE",
     "runtime_requirements": "Blender installed; GPU recommended",
     "compatibility_notes": "Link-only reference; the full skill folder is installed on this machine and the SKILL.md hash was verified on 2026-11-23.",
-    "sha256": "b480f3ccfe8581903f3f3c1be239e98842d808c0c99276dac4ef6c3ddc89b1bc",
+    "sha256": "c7d3893a8db5693054847a47aebfc4c926ee102319bfea1ed97bd7ef29b20d0e",
     "description": "Photoreal Blender renders of a CAD model: hero stills, README pictures, turntables and films of a mechanism's motion."
   },
   {
@@ -5651,7 +5654,7 @@
     "required_sidecar_files": "references/, LICENSE",
     "runtime_requirements": "Python 3.14 via uv; cad CLI on PATH",
     "compatibility_notes": "Link-only reference; the full skill folder is installed on this machine and the SKILL.md hash was verified on 2026-11-23.",
-    "sha256": "5deed8bd7a27fb296b4fdca07c1b70f62238a50d293b000c58f61a4c231c641c",
+    "sha256": "47549fc55f6340ba119bc52d9bd3206850d7d9594ff7b02129333d0ada5a6fad",
     "description": "Write and review robot and world descriptions - URDF, SRDF and MJCF - for ROS, MoveIt and MuJoCo."
   },
   {
@@ -5674,7 +5677,7 @@
     "required_sidecar_files": "references/, LICENSE",
     "runtime_requirements": "Python 3.14 via uv; cad CLI on PATH",
     "compatibility_notes": "Link-only reference; the full skill folder is installed on this machine and the SKILL.md hash was verified on 2026-11-23.",
-    "sha256": "6be176dcee81cca6c92507e5a6bb1508e33aef102bd7324b8f0eef6c54983f0c",
+    "sha256": "559e69d040632bdb0138c26ed43a466831d6f03932f53cc29923270e23147a04",
     "description": "Preflight DXF and STEP files against SendCutSend's ordering guide, catalog and specs before an order."
   },
   {
@@ -5697,7 +5700,7 @@
     "required_sidecar_files": "none",
     "runtime_requirements": "Native binary; Rust toolchain only when building from source",
     "compatibility_notes": "Link-only reference; the full skill folder is installed on this machine and the SKILL.md hash was verified on 2026-11-23.",
-    "sha256": "073df3b6823100cb2e8f184812b6080c7e4c40148f924a04f42f143b49ab8298",
+    "sha256": "cacfb8f3c0b0d821ebaaad6cc13e350a888494ffcf103b83a57a101a9bc32178",
     "description": "One Rust command that finds XSS, SQL injection, leaked secrets, risky mobile and cloud config, vulnerable dependencies and unsafe AI agent setups, with the line, reason and fix for every finding."
   },
   {
@@ -5709,6 +5712,7 @@
     "path": "skills/apk-reverse/SKILL.md",
     "github_file": "https://github.com/zhaoxuya520/reverse-skill/blob/main/skills/apk-reverse/SKILL.md",
     "raw_url": "https://raw.githubusercontent.com/zhaoxuya520/reverse-skill/main/skills/apk-reverse/SKILL.md",
+    "sha256": "9b23baecde8396b0d0b2f599e4ee1b9ec5663b97bae335624626620635fcacd3",
     "verification": "http-200-verified",
     "local_copy_included": false,
     "local_content_available": false,
@@ -5730,6 +5734,7 @@
     "path": "skills/binary-diff/SKILL.md",
     "github_file": "https://github.com/zhaoxuya520/reverse-skill/blob/main/skills/binary-diff/SKILL.md",
     "raw_url": "https://raw.githubusercontent.com/zhaoxuya520/reverse-skill/main/skills/binary-diff/SKILL.md",
+    "sha256": "62254d63c40bfb15f00d3a30821714657f6742e4e787d8e6ef8a7e98e2a950f6",
     "verification": "http-200-verified",
     "local_copy_included": false,
     "local_content_available": false,
@@ -5751,6 +5756,7 @@
     "path": "skills/ghidra-reverse/SKILL.md",
     "github_file": "https://github.com/zhaoxuya520/reverse-skill/blob/main/skills/ghidra-reverse/SKILL.md",
     "raw_url": "https://raw.githubusercontent.com/zhaoxuya520/reverse-skill/main/skills/ghidra-reverse/SKILL.md",
+    "sha256": "f71acac4668b0320ce9f9768bb7cacc200b75140f1bab051982c8c5c3d3869b7",
     "verification": "http-200-verified",
     "local_copy_included": false,
     "local_content_available": false,
@@ -5772,6 +5778,7 @@
     "path": "skills/js-reverse/SKILL.md",
     "github_file": "https://github.com/zhaoxuya520/reverse-skill/blob/main/skills/js-reverse/SKILL.md",
     "raw_url": "https://raw.githubusercontent.com/zhaoxuya520/reverse-skill/main/skills/js-reverse/SKILL.md",
+    "sha256": "ba6379bb85d2f9d80c9b418867d9c4be810f8681db1f74098264fbd04d118dc8",
     "verification": "http-200-verified",
     "local_copy_included": false,
     "local_content_available": false,
@@ -5793,6 +5800,7 @@
     "path": "skills/mobile-reverse/SKILL.md",
     "github_file": "https://github.com/zhaoxuya520/reverse-skill/blob/main/skills/mobile-reverse/SKILL.md",
     "raw_url": "https://raw.githubusercontent.com/zhaoxuya520/reverse-skill/main/skills/mobile-reverse/SKILL.md",
+    "sha256": "42b79b9b6f4593b89a3d5db6b4f32aa2fb6c94c3070c892f0894ced7cfd10cad",
     "verification": "http-200-verified",
     "local_copy_included": false,
     "local_content_available": false,

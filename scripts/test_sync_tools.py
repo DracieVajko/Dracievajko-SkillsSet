@@ -304,6 +304,67 @@ class CheckModeTests(unittest.TestCase):
             path.write_text(original, encoding="utf-8")
             self.assertEqual(0, self.run_main("--check"))
 
+    def write_existing_collection(self, source):
+        existing = {
+            "skills": [
+                {
+                    "name": "demo",
+                    "enabled": True,
+                    "authorship": "third-party",
+                    "source": source,
+                    "install": {"root": "opencode"},
+                    "machines": ["m1"],
+                    "sha256": {},
+                }
+            ]
+        }
+        self.collection.write_text(json.dumps(existing), encoding="utf-8")
+
+    def write_link_only_catalog(self):
+        catalog = [
+            {
+                "name": "demo",
+                "authorship": "link-only",
+                "repository": "https://github.com/o/r",
+                "branch": "main",
+                "path": "skills/demo/SKILL.md",
+            }
+        ]
+        (Path(self._tmp.name) / "catalog" / "items.json").write_text(
+            json.dumps(catalog), encoding="utf-8"
+        )
+
+    def test_stale_repo_source_uses_catalog_upstream(self):
+        self.write_existing_collection(
+            {
+                "type": "repo",
+                "repo": "DracieVajko/Dracievajko-SkillsSet",
+                "ref": "master",
+                "path": "skills/third-party/demo",
+            }
+        )
+        self.write_link_only_catalog()
+        built = build_collection.build()
+        demo = next(skill for skill in built["skills"] if skill["name"] == "demo")
+        self.assertEqual("github", demo["source"]["type"])
+        self.assertEqual("o/r", demo["source"]["repo"])
+
+    def test_existing_repo_folder_keeps_repo_source(self):
+        repo_dir = Path(self._tmp.name) / "skills" / "third-party" / "demo"
+        repo_dir.mkdir(parents=True)
+        self.write_existing_collection(
+            {
+                "type": "repo",
+                "repo": "DracieVajko/Dracievajko-SkillsSet",
+                "ref": "master",
+                "path": "skills/third-party/demo",
+            }
+        )
+        self.write_link_only_catalog()
+        built = build_collection.build()
+        demo = next(skill for skill in built["skills"] if skill["name"] == "demo")
+        self.assertEqual("repo", demo["source"]["type"])
+
 
 class GenerateManifestSourceTests(unittest.TestCase):
     def test_original_skill_maps_to_repo_copy(self):

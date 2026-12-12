@@ -140,6 +140,12 @@ def repo_hash(source: dict) -> str:
     return normalized_sha256(skill_md.read_bytes())
 
 
+def repo_path_present(source: dict) -> bool:
+    """True when a repository source still points at a folder in this checkout."""
+    path = source.get("path")
+    return bool(path) and (SYNC_DIR.parent / path).is_dir()
+
+
 def load_catalog_sources() -> dict[str, SkillSource]:
     """name -> upstream source for every link-only catalog record."""
     path = SYNC_DIR.parent / "catalog" / "items.json"
@@ -238,17 +244,24 @@ def build() -> CollectionDocument:
     # The catalog is the authority for github sources. A skill recorded as
     # unresolved may have gained a catalog record since the snapshot was taken;
     # an already-resolved github skill may have had its branch or path corrected.
+    # A repo source whose folder is gone from this checkout is stale evidence:
+    # the bundled copy was migrated to link-only, so install from the catalog.
     catalog_sources = load_catalog_sources()
     for name, item in skills.items():
         catalog_source = catalog_sources.get(name)
         if catalog_source is None:
             continue
-        if item["source"].get("type") == "unresolved":
+        source_type = item["source"].get("type")
+        if source_type == "unresolved":
             item["source"] = catalog_source
             if item.get("authorship") != "original":
                 item["authorship"] = "third-party"
-        elif item["source"].get("type") == "github":
+        elif source_type == "github":
             item["source"] = catalog_source
+        elif source_type == "repo" and not repo_path_present(item["source"]):
+            item["source"] = catalog_source
+            if item.get("authorship") != "original":
+                item["authorship"] = "third-party"
 
     out_skills = []
     disabled = load_optional()

@@ -20,9 +20,36 @@
     {
       "dir": "~/.agents/skills",
       "only": [
+        "accessibility-compliance",
+        "adaptive",
         "agent-operating-rules",
+        "agent-skill-security-audit",
+        "agp-9-upgrade",
+        "android-cli",
+        "android-compose",
+        "android-for-cars-parked-apps",
+        "android-intent-security",
+        "android-jni-security",
+        "android-permissions-security",
+        "android-profiler",
+        "animate",
+        "animation-performance",
+        "animation-vocabulary",
+        "anr-audit-and-fix",
         "apk-reverse",
+        "appfunctions",
+        "apple-design",
         "applying-themes",
+        "ask-ux",
+        "battery-pack-builder",
+        "better-accessibility",
+        "better-colors",
+        "better-interface",
+        "better-layout",
+        "better-motion",
+        "better-typography",
+        "better-ui",
+        "better-writing",
         "beyond-vibe-coding-autonomous-development",
         "binary-diff",
         "blender-geometry-nodes",
@@ -31,46 +58,122 @@
         "blender-rigging-animation",
         "book-to-skill",
         "brainstorming",
+        "brand",
+        "break",
+        "build-design",
         "building-mcp-servers",
+        "camerax",
+        "choreograph",
         "code-documenter",
+        "compose-animations",
+        "compose-component-design",
+        "compose-focus-navigation",
+        "compose-performance",
+        "compose-state-and-effects",
+        "compose-ui-testing-patterns",
         "context-engineering",
         "create-individual-calendar-events-from-earnings-dates-list",
+        "credential-holder",
+        "credential-issuer",
+        "credential-verifier",
+        "deal-hunter",
         "deep-research",
+        "design",
+        "design-system-patterns",
         "desloppify",
         "detailed-source-rewrite-guide",
+        "display-glasses-with-jetpack-compose-glimmer",
         "document-editing-general",
+        "ds-note",
         "ds-note-formatter",
+        "edge-to-edge",
+        "emil-design-eng",
         "enable-wake-on-lan-and-auto-shutdown-on-network-loss-for-ras",
+        "engage-sdk-integration",
+        "explain-interface",
         "fine-tuning-expert",
         "fix-inconclusive-skills",
+        "fix-layout-shift",
         "focus-my-energy",
         "frontend-design-resources",
         "frontend-design-systems",
         "generate-findings-report-from-pipeline-logs",
         "generate-fresh-ideas",
+        "gestures",
         "get-more-perspectives",
         "ghidra-reverse",
         "github-code-documentation",
+        "glance-appwidget-updates-and-memory",
+        "glance-canonical-layouts",
         "idea-to-plan",
+        "improve-animations",
+        "ink-app-builder",
+        "ink-custom-brush-builder",
+        "interaction-design",
+        "interface-review",
+        "ios-to-android",
+        "jetpack-compose-performance",
         "js-reverse",
+        "leanback-to-compose-tv-migration",
         "lenswright",
+        "litert-lm",
+        "litert-runtime",
+        "local-llm-optimization",
+        "low-memory-app-architecture",
         "match-my-writing-style",
+        "media3-cast-integration",
+        "migrate-xml-views-to-jetpack-compose",
+        "ml-kit-genai-prompt-api",
+        "mlkit-agent-api",
+        "mobile-android-design",
+        "mobile-app-ui-design",
+        "mobile-ios-design",
+        "mobile-native",
         "mobile-reverse",
+        "modern-jetpack-compose",
+        "navigation-3",
+        "navigation-event",
+        "pc-hardware-tuning",
         "pen-testing",
+        "phone-number-verification",
+        "play-billing-library-version-upgrade",
+        "play-policy-insights",
         "playwright-skill",
         "prep-for-meetings",
         "prism",
         "prism-local",
+        "project-security-audit",
+        "projected-hardware",
+        "prototype",
+        "r8-analyzer",
         "rea-analysis-optimization",
         "rea-changelog-update",
         "rea-ci-tests-audit",
         "rea-tool-design",
+        "react-native-design",
         "repository-hygiene",
+        "responsive-design",
+        "restore-credentials",
         "reverse-engineer-anything",
+        "review-animations",
+        "state-machine",
+        "system-maintenance-repair",
+        "testing-setup",
         "testing-skills",
+        "theme-colors",
         "ticktick-tasks",
+        "tuya-home",
+        "ui-ux-design-router",
+        "ui-ux-pro-max",
         "universal-listing-template",
         "using-superpowers",
+        "variant",
+        "verified-email",
+        "visual-consistency",
+        "visual-design-foundations",
+        "wear-compose-m3",
+        "wear-widgets",
+        "windows-performance-diagnostics",
         "wordpress-pro",
         "write-research-projects",
         "yfinance-ai"
@@ -151,14 +254,41 @@
     {
       "dir": "~/.claude/skills",
       "only": [
+        "accessibility-compliance",
+        "adaptive",
         "agent-operating-rules",
+        "agent-skill-security-audit",
+        "agp-9-upgrade",
         "ai-vibe-slides",
         "android-adb-control",
+        "android-cli",
+        "android-compose",
         "android-development",
+        "android-for-cars-parked-apps",
+        "android-intent-security",
+        "android-jni-security",
+        "android-permissions-security",
+        "android-profiler",
+        "animate",
+        "animation-performance",
+        "animation-vocabulary",
+        "anr-audit-and-fix",
         "api-and-interface-design",
         "apk-reverse",
+        "appfunctions",
+        "apple-design",
         "applying-themes",
+        "ask-ux",
         "avoid-ai-design",
+        "battery-pack-builder",
+        "better-accessibility",
+        "better-colors",
+        "better-interface",
+        "better-layout",
+        "better-motion",
+        "better-typography",
+        "better-ui",
+        "better-writing",
         "beyond-vibe-coding-autonomous-development",
         "binary-diff",
         "blender-geometry-nodes",
@@ -167,39 +297,66 @@
         "blender-rigging-animation",
         "book-to-skill",
         "brainstorming",
+        "brand",
+        "break",
         "browser-automation",
+        "build-design",
         "building-mcp-servers",
         "cad",
+        "camerax",
+        "choreograph",
         "code-documenter",
         "code-review",
+        "compose-animations",
+        "compose-component-design",
+        "compose-focus-navigation",
+        "compose-performance",
+        "compose-state-and-effects",
+        "compose-ui-testing-patterns",
         "context-engineering",
         "create-individual-calendar-events-from-earnings-dates-list",
+        "credential-holder",
+        "credential-issuer",
+        "credential-verifier",
         "dcf-valuation",
+        "deal-hunter",
         "deep-agents-memory",
         "deep-research",
         "dependency-scan",
+        "design",
         "design-catalogue",
+        "design-system-patterns",
         "design-taste-frontend",
         "desloppify",
         "detailed-source-rewrite-guide",
+        "display-glasses-with-jetpack-compose-glimmer",
         "doc",
         "document-editing-general",
+        "ds-note",
         "ds-note-formatter",
+        "edge-to-edge",
         "editor-v1",
+        "emil-design-eng",
         "enable-wake-on-lan-and-auto-shutdown-on-network-loss-for-ras",
+        "engage-sdk-integration",
         "engineering-drawing",
+        "explain-interface",
         "fea",
         "fine-tuning-expert",
         "fix-inconclusive-skills",
+        "fix-layout-shift",
         "focus-my-energy",
         "frontend-design",
         "frontend-design-resources",
         "frontend-design-systems",
         "generate-findings-report-from-pipeline-logs",
         "generate-fresh-ideas",
+        "gestures",
         "get-more-perspectives",
         "ghidra-reverse",
         "github-code-documentation",
+        "glance-appwidget-updates-and-memory",
+        "glance-canonical-layouts",
         "gsap-core",
         "gsap-frameworks",
         "gsap-performance",
@@ -214,20 +371,47 @@
         "humanizer",
         "idea-to-plan",
         "impeccable",
+        "improve-animations",
+        "ink-app-builder",
+        "ink-custom-brush-builder",
+        "interaction-design",
+        "interface-review",
+        "ios-to-android",
+        "jetpack-compose-performance",
         "js-reverse",
         "knowledge-base",
+        "leanback-to-compose-tv-migration",
         "learn-codebase",
         "lenswright",
+        "litert-lm",
+        "litert-runtime",
+        "local-llm-optimization",
+        "low-memory-app-architecture",
         "make-interfaces-feel-better",
         "match-my-writing-style",
         "meal-plan",
+        "media3-cast-integration",
         "meeting-notes",
+        "migrate-xml-views-to-jetpack-compose",
         "minimax-docx",
+        "ml-kit-genai-prompt-api",
+        "mlkit-agent-api",
+        "mobile-android-design",
+        "mobile-app-ui-design",
+        "mobile-ios-design",
+        "mobile-native",
         "mobile-reverse",
+        "modern-jetpack-compose",
+        "navigation-3",
+        "navigation-event",
         "orchestrate",
+        "pc-hardware-tuning",
         "pcb",
         "pdf",
         "pen-testing",
+        "phone-number-verification",
+        "play-billing-library-version-upgrade",
+        "play-policy-insights",
         "playwright-skill",
         "prep-for-meetings",
         "print3d",
@@ -235,20 +419,32 @@
         "prism-local",
         "proactive-self-improving-agent",
         "project-butler",
+        "project-security-audit",
+        "projected-hardware",
+        "prototype",
+        "r8-analyzer",
         "rea-analysis-optimization",
         "rea-changelog-update",
         "rea-ci-tests-audit",
         "rea-tool-design",
+        "react-native-design",
         "render",
         "repository-hygiene",
+        "responsive-design",
+        "restore-credentials",
         "reverse-engineer-anything",
+        "review-animations",
         "robot-simulation",
         "safe-anything",
         "sendcutsend",
         "skill-creator",
         "spreadsheet",
+        "state-machine",
+        "system-maintenance-repair",
         "systematic-debugging",
+        "testing-setup",
         "testing-skills",
+        "theme-colors",
         "ticktick-tasks",
         "trader-alerts",
         "trader-analyst",
@@ -263,11 +459,21 @@
         "trader-timemachine",
         "transitions-dev",
         "transitions-polish",
+        "tuya-home",
         "ui-styling",
+        "ui-ux-design-router",
+        "ui-ux-pro-max",
         "universal-listing-template",
         "using-superpowers",
+        "variant",
+        "verified-email",
+        "visual-consistency",
+        "visual-design-foundations",
+        "wear-compose-m3",
+        "wear-widgets",
         "web-artifacts-builder",
         "webapp-testing",
+        "windows-performance-diagnostics",
         "wordpress-pro",
         "write-research-projects",
         "writing-plans",
@@ -277,14 +483,41 @@
     {
       "dir": "~/.pi/agent/skills",
       "only": [
+        "accessibility-compliance",
+        "adaptive",
         "agent-operating-rules",
+        "agent-skill-security-audit",
+        "agp-9-upgrade",
         "ai-vibe-slides",
         "android-adb-control",
+        "android-cli",
+        "android-compose",
         "android-development",
+        "android-for-cars-parked-apps",
+        "android-intent-security",
+        "android-jni-security",
+        "android-permissions-security",
+        "android-profiler",
+        "animate",
+        "animation-performance",
+        "animation-vocabulary",
+        "anr-audit-and-fix",
         "api-and-interface-design",
         "apk-reverse",
+        "appfunctions",
+        "apple-design",
         "applying-themes",
+        "ask-ux",
         "avoid-ai-design",
+        "battery-pack-builder",
+        "better-accessibility",
+        "better-colors",
+        "better-interface",
+        "better-layout",
+        "better-motion",
+        "better-typography",
+        "better-ui",
+        "better-writing",
         "beyond-vibe-coding-autonomous-development",
         "binary-diff",
         "blender-geometry-nodes",
@@ -293,39 +526,66 @@
         "blender-rigging-animation",
         "book-to-skill",
         "brainstorming",
+        "brand",
+        "break",
         "browser-automation",
+        "build-design",
         "building-mcp-servers",
         "cad",
+        "camerax",
+        "choreograph",
         "code-documenter",
         "code-review",
+        "compose-animations",
+        "compose-component-design",
+        "compose-focus-navigation",
+        "compose-performance",
+        "compose-state-and-effects",
+        "compose-ui-testing-patterns",
         "context-engineering",
         "create-individual-calendar-events-from-earnings-dates-list",
+        "credential-holder",
+        "credential-issuer",
+        "credential-verifier",
         "dcf-valuation",
+        "deal-hunter",
         "deep-agents-memory",
         "deep-research",
         "dependency-scan",
+        "design",
         "design-catalogue",
+        "design-system-patterns",
         "design-taste-frontend",
         "desloppify",
         "detailed-source-rewrite-guide",
+        "display-glasses-with-jetpack-compose-glimmer",
         "doc",
         "document-editing-general",
+        "ds-note",
         "ds-note-formatter",
+        "edge-to-edge",
         "editor-v1",
+        "emil-design-eng",
         "enable-wake-on-lan-and-auto-shutdown-on-network-loss-for-ras",
+        "engage-sdk-integration",
         "engineering-drawing",
+        "explain-interface",
         "fea",
         "fine-tuning-expert",
         "fix-inconclusive-skills",
+        "fix-layout-shift",
         "focus-my-energy",
         "frontend-design",
         "frontend-design-resources",
         "frontend-design-systems",
         "generate-findings-report-from-pipeline-logs",
         "generate-fresh-ideas",
+        "gestures",
         "get-more-perspectives",
         "ghidra-reverse",
         "github-code-documentation",
+        "glance-appwidget-updates-and-memory",
+        "glance-canonical-layouts",
         "gsap-core",
         "gsap-frameworks",
         "gsap-performance",
@@ -340,20 +600,47 @@
         "humanizer",
         "idea-to-plan",
         "impeccable",
+        "improve-animations",
+        "ink-app-builder",
+        "ink-custom-brush-builder",
+        "interaction-design",
+        "interface-review",
+        "ios-to-android",
+        "jetpack-compose-performance",
         "js-reverse",
         "knowledge-base",
+        "leanback-to-compose-tv-migration",
         "learn-codebase",
         "lenswright",
+        "litert-lm",
+        "litert-runtime",
+        "local-llm-optimization",
+        "low-memory-app-architecture",
         "make-interfaces-feel-better",
         "match-my-writing-style",
         "meal-plan",
+        "media3-cast-integration",
         "meeting-notes",
+        "migrate-xml-views-to-jetpack-compose",
         "minimax-docx",
+        "ml-kit-genai-prompt-api",
+        "mlkit-agent-api",
+        "mobile-android-design",
+        "mobile-app-ui-design",
+        "mobile-ios-design",
+        "mobile-native",
         "mobile-reverse",
+        "modern-jetpack-compose",
+        "navigation-3",
+        "navigation-event",
         "orchestrate",
+        "pc-hardware-tuning",
         "pcb",
         "pdf",
         "pen-testing",
+        "phone-number-verification",
+        "play-billing-library-version-upgrade",
+        "play-policy-insights",
         "playwright-skill",
         "prep-for-meetings",
         "print3d",
@@ -361,20 +648,32 @@
         "prism-local",
         "proactive-self-improving-agent",
         "project-butler",
+        "project-security-audit",
+        "projected-hardware",
+        "prototype",
+        "r8-analyzer",
         "rea-analysis-optimization",
         "rea-changelog-update",
         "rea-ci-tests-audit",
         "rea-tool-design",
+        "react-native-design",
         "render",
         "repository-hygiene",
+        "responsive-design",
+        "restore-credentials",
         "reverse-engineer-anything",
+        "review-animations",
         "robot-simulation",
         "safe-anything",
         "sendcutsend",
         "skill-creator",
         "spreadsheet",
+        "state-machine",
+        "system-maintenance-repair",
         "systematic-debugging",
+        "testing-setup",
         "testing-skills",
+        "theme-colors",
         "ticktick-tasks",
         "trader-alerts",
         "trader-analyst",
@@ -389,11 +688,21 @@
         "trader-timemachine",
         "transitions-dev",
         "transitions-polish",
+        "tuya-home",
         "ui-styling",
+        "ui-ux-design-router",
+        "ui-ux-pro-max",
         "universal-listing-template",
         "using-superpowers",
+        "variant",
+        "verified-email",
+        "visual-consistency",
+        "visual-design-foundations",
+        "wear-compose-m3",
+        "wear-widgets",
         "web-artifacts-builder",
         "webapp-testing",
+        "windows-performance-diagnostics",
         "wordpress-pro",
         "write-research-projects",
         "writing-plans",
@@ -403,14 +712,41 @@
     {
       "dir": "~/.qwen/skills",
       "only": [
+        "accessibility-compliance",
+        "adaptive",
         "agent-operating-rules",
+        "agent-skill-security-audit",
+        "agp-9-upgrade",
         "ai-vibe-slides",
         "android-adb-control",
+        "android-cli",
+        "android-compose",
         "android-development",
+        "android-for-cars-parked-apps",
+        "android-intent-security",
+        "android-jni-security",
+        "android-permissions-security",
+        "android-profiler",
+        "animate",
+        "animation-performance",
+        "animation-vocabulary",
+        "anr-audit-and-fix",
         "api-and-interface-design",
         "apk-reverse",
+        "appfunctions",
+        "apple-design",
         "applying-themes",
+        "ask-ux",
         "avoid-ai-design",
+        "battery-pack-builder",
+        "better-accessibility",
+        "better-colors",
+        "better-interface",
+        "better-layout",
+        "better-motion",
+        "better-typography",
+        "better-ui",
+        "better-writing",
         "beyond-vibe-coding-autonomous-development",
         "binary-diff",
         "blender-geometry-nodes",
@@ -419,39 +755,66 @@
         "blender-rigging-animation",
         "book-to-skill",
         "brainstorming",
+        "brand",
+        "break",
         "browser-automation",
+        "build-design",
         "building-mcp-servers",
         "cad",
+        "camerax",
+        "choreograph",
         "code-documenter",
         "code-review",
+        "compose-animations",
+        "compose-component-design",
+        "compose-focus-navigation",
+        "compose-performance",
+        "compose-state-and-effects",
+        "compose-ui-testing-patterns",
         "context-engineering",
         "create-individual-calendar-events-from-earnings-dates-list",
+        "credential-holder",
+        "credential-issuer",
+        "credential-verifier",
         "dcf-valuation",
+        "deal-hunter",
         "deep-agents-memory",
         "deep-research",
         "dependency-scan",
+        "design",
         "design-catalogue",
+        "design-system-patterns",
         "design-taste-frontend",
         "desloppify",
         "detailed-source-rewrite-guide",
+        "display-glasses-with-jetpack-compose-glimmer",
         "doc",
         "document-editing-general",
+        "ds-note",
         "ds-note-formatter",
+        "edge-to-edge",
         "editor-v1",
+        "emil-design-eng",
         "enable-wake-on-lan-and-auto-shutdown-on-network-loss-for-ras",
+        "engage-sdk-integration",
         "engineering-drawing",
+        "explain-interface",
         "fea",
         "fine-tuning-expert",
         "fix-inconclusive-skills",
+        "fix-layout-shift",
         "focus-my-energy",
         "frontend-design",
         "frontend-design-resources",
         "frontend-design-systems",
         "generate-findings-report-from-pipeline-logs",
         "generate-fresh-ideas",
+        "gestures",
         "get-more-perspectives",
         "ghidra-reverse",
         "github-code-documentation",
+        "glance-appwidget-updates-and-memory",
+        "glance-canonical-layouts",
         "gsap-core",
         "gsap-frameworks",
         "gsap-performance",
@@ -466,20 +829,47 @@
         "humanizer",
         "idea-to-plan",
         "impeccable",
+        "improve-animations",
+        "ink-app-builder",
+        "ink-custom-brush-builder",
+        "interaction-design",
+        "interface-review",
+        "ios-to-android",
+        "jetpack-compose-performance",
         "js-reverse",
         "knowledge-base",
+        "leanback-to-compose-tv-migration",
         "learn-codebase",
         "lenswright",
+        "litert-lm",
+        "litert-runtime",
+        "local-llm-optimization",
+        "low-memory-app-architecture",
         "make-interfaces-feel-better",
         "match-my-writing-style",
         "meal-plan",
+        "media3-cast-integration",
         "meeting-notes",
+        "migrate-xml-views-to-jetpack-compose",
         "minimax-docx",
+        "ml-kit-genai-prompt-api",
+        "mlkit-agent-api",
+        "mobile-android-design",
+        "mobile-app-ui-design",
+        "mobile-ios-design",
+        "mobile-native",
         "mobile-reverse",
+        "modern-jetpack-compose",
+        "navigation-3",
+        "navigation-event",
         "orchestrate",
+        "pc-hardware-tuning",
         "pcb",
         "pdf",
         "pen-testing",
+        "phone-number-verification",
+        "play-billing-library-version-upgrade",
+        "play-policy-insights",
         "playwright-skill",
         "prep-for-meetings",
         "print3d",
@@ -487,20 +877,32 @@
         "prism-local",
         "proactive-self-improving-agent",
         "project-butler",
+        "project-security-audit",
+        "projected-hardware",
+        "prototype",
+        "r8-analyzer",
         "rea-analysis-optimization",
         "rea-changelog-update",
         "rea-ci-tests-audit",
         "rea-tool-design",
+        "react-native-design",
         "render",
         "repository-hygiene",
+        "responsive-design",
+        "restore-credentials",
         "reverse-engineer-anything",
+        "review-animations",
         "robot-simulation",
         "safe-anything",
         "sendcutsend",
         "skill-creator",
         "spreadsheet",
+        "state-machine",
+        "system-maintenance-repair",
         "systematic-debugging",
+        "testing-setup",
         "testing-skills",
+        "theme-colors",
         "ticktick-tasks",
         "trader-alerts",
         "trader-analyst",
@@ -515,11 +917,21 @@
         "trader-timemachine",
         "transitions-dev",
         "transitions-polish",
+        "tuya-home",
         "ui-styling",
+        "ui-ux-design-router",
+        "ui-ux-pro-max",
         "universal-listing-template",
         "using-superpowers",
+        "variant",
+        "verified-email",
+        "visual-consistency",
+        "visual-design-foundations",
+        "wear-compose-m3",
+        "wear-widgets",
         "web-artifacts-builder",
         "webapp-testing",
+        "windows-performance-diagnostics",
         "wordpress-pro",
         "write-research-projects",
         "writing-plans",
@@ -534,6 +946,7 @@
     "learn"
   ],
   "codexManagedSkills": [
+    "create-statusline",
     "imagegen",
     "openai-docs",
     "review-agent",
@@ -568,6 +981,44 @@
   ],
   "skills": [
     {
+      "name": "accessibility-compliance",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/accessibility-compliance"
+      },
+      "author": "",
+      "license": "",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "3ad0fbcb0a69b69e70652641a8eeb59f168cceb4bc9d9b9c8b47154072b9e1a2",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
+      "name": "adaptive",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/adaptive"
+      },
+      "author": "",
+      "license": "Complete terms in LICENSE.txt",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "6c7c310b92574b0455fd8ef28a28c4c90dfe341da0ccaab1f6443b26e1dd3748",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
       "name": "agent-operating-rules",
       "root": "opencode",
       "authorship": "original",
@@ -584,6 +1035,44 @@
       "sha256": "0f2298a08ef2c09066dee761d7b4178b7d24df7461fca08af89509b27258ec44",
       "machines": [
         "dracievajko",
+        "randall"
+      ]
+    },
+    {
+      "name": "agent-skill-security-audit",
+      "root": "opencode",
+      "authorship": "original",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/original/agent-skill-security-audit"
+      },
+      "author": "DracieVajko",
+      "license": "MIT",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "5cdfba498af1c200ff27676fd0b6889d470120b41086ed0133e9972ab5bc0bbf",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
+      "name": "agp-9-upgrade",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/agp-9-upgrade"
+      },
+      "author": "",
+      "license": "Complete terms in LICENSE.txt",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "cc0804bd963f44c57e135a09e10d303069105aa9b8d14225a50975b3dc643ba7",
+      "machines": [
         "randall"
       ]
     },
@@ -628,6 +1117,44 @@
       ]
     },
     {
+      "name": "android-cli",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/android-cli"
+      },
+      "author": "",
+      "license": "Complete terms in LICENSE.txt",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "d53f24079877c8fc69b7a6115a77a76c8c7f40716ba089fd738c10514bf11d4c",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
+      "name": "android-compose",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/android-compose"
+      },
+      "author": "",
+      "license": "",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "fb6c4d710d78317226a9653fa5838cd3a79bf646f3361364410ebffacff921aa",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
       "name": "android-development",
       "root": "agents",
       "authorship": "third-party",
@@ -644,6 +1171,177 @@
       "sha256": "beb251137c931969bedc81a9748dcfd90381a3cf0e2f61ae15533e526cfb640a",
       "machines": [
         "dracievajko",
+        "randall"
+      ]
+    },
+    {
+      "name": "android-for-cars-parked-apps",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/android-for-cars-parked-apps"
+      },
+      "author": "",
+      "license": "Complete terms in LICENSE.txt",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "a071c229f552a8efa6ce905e2b24b9303d801120d6ad965d327a6b4641762f16",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
+      "name": "android-intent-security",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/android-intent-security"
+      },
+      "author": "",
+      "license": "Complete terms in LICENSE.txt",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "ef053a2cc934de61ff71b22e38b6502e6b91bfb6c011eac0124bd300bf6022ea",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
+      "name": "android-jni-security",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/android-jni-security"
+      },
+      "author": "",
+      "license": "Complete terms in LICENSE.txt",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "2e13aba7fa16d26eefc0bd7b8deefbdeaa18b9c590ce25d7cfbfb11e0b671146",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
+      "name": "android-permissions-security",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/android-permissions-security"
+      },
+      "author": "",
+      "license": "Complete terms in LICENSE.txt",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "1b7003bb24c9d0caaceb5ed8dd7e283e32bd004aed77bff52043983da6305ebd",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
+      "name": "android-profiler",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/android-profiler"
+      },
+      "author": "",
+      "license": "Complete terms in LICENSE.txt",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "1abed25853b4f7f13a47d6c2ac063c809e317c9ea4acb20b13710e4c53d036ac",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
+      "name": "animate",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/animate"
+      },
+      "author": "",
+      "license": "",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "4ce49ea635ec175b45552bae070ea07b2d6aa5367047994250c1c095b71c8585",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
+      "name": "animation-performance",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/animation-performance"
+      },
+      "author": "",
+      "license": "",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "6481e7a611b54c0d1d229ac3ac516c05648e63aa79de88c0a1bdc5ae2666ab80",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
+      "name": "animation-vocabulary",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/animation-vocabulary"
+      },
+      "author": "",
+      "license": "",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "42df33f1583483cc441fcd76693b3399148602705d2e9b8a26665d6b1951cd0b",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
+      "name": "anr-audit-and-fix",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/anr-audit-and-fix"
+      },
+      "author": "",
+      "license": "Complete terms in LICENSE.txt",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "3644c51ce743dc788e205583a8a4d200ec9fe8dbb3194a9e57dd7f3c96a9673b",
+      "machines": [
         "randall"
       ]
     },
@@ -672,18 +1370,57 @@
       "root": "opencode",
       "authorship": "third-party",
       "source": {
-        "type": "repo",
-        "repo": "DracieVajko/Dracievajko-SkillsSet",
-        "ref": "master",
-        "path": "skills/third-party/apk-reverse"
+        "type": "github",
+        "repo": "zhaoxuya520/reverse-skill",
+        "ref": "main",
+        "path": "skills/apk-reverse",
+        "sha256": "9b23baecde8396b0d0b2f599e4ee1b9ec5663b97bae335624626620635fcacd3"
       },
       "author": "",
       "license": "",
       "sizeKB": 0,
       "needsNodeModules": false,
-      "sha256": "7c35b5e786f23b8441df15f834778021430b65102e9b8baded672dfa5ab7d65b",
+      "sha256": "9b23baecde8396b0d0b2f599e4ee1b9ec5663b97bae335624626620635fcacd3",
       "machines": [
         "dracievajko",
+        "randall"
+      ]
+    },
+    {
+      "name": "appfunctions",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/appfunctions"
+      },
+      "author": "",
+      "license": "Complete terms in LICENSE.txt",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "6fa1052875077ccba4ffec12bc86a79b30eda73e22a99e3aa65b8848c627fe34",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
+      "name": "apple-design",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/apple-design"
+      },
+      "author": "",
+      "license": "",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "7fbacf928637e136da6d475358d0639667a3637ba772f03f8e815bb4c0b86946",
+      "machines": [
         "randall"
       ]
     },
@@ -708,6 +1445,25 @@
       ]
     },
     {
+      "name": "ask-ux",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/ask-ux"
+      },
+      "author": "",
+      "license": "",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "d501494a59f2a273ee4d40fbadb31297af11994016cfe4310039da3e6e9b1503",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
       "name": "avoid-ai-design",
       "root": "agents",
       "authorship": "third-party",
@@ -724,6 +1480,177 @@
       "sha256": "8261a426b62a08bef43069e47ad7ffbad1aa86cd3f51b76a84217d14ce9b92f4",
       "machines": [
         "dracievajko",
+        "randall"
+      ]
+    },
+    {
+      "name": "battery-pack-builder",
+      "root": "opencode",
+      "authorship": "unknown",
+      "source": {
+        "type": "unresolved",
+        "repo": null,
+        "ref": null,
+        "path": null
+      },
+      "author": "",
+      "license": "",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "807bed00b02ac81faa59140268998a7d7e5b4ff6e5476ab389b7cd0263b87d21",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
+      "name": "better-accessibility",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/better-accessibility"
+      },
+      "author": "",
+      "license": "",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "7f943812c4f3e89372fc2b094f73148dc1eb424676e8532dd57730b89016e32a",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
+      "name": "better-colors",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/better-colors"
+      },
+      "author": "",
+      "license": "",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "9337ae0216848e5fde233e6aa101c98286d8e70b967c5bd96bde08a29436b17e",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
+      "name": "better-interface",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/better-interface"
+      },
+      "author": "",
+      "license": "",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "e93f1b6e60337ccca0b7caaea9da7cc60ba9dd86b08f958e03b0d1defa23100c",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
+      "name": "better-layout",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/better-layout"
+      },
+      "author": "",
+      "license": "",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "59599cf3087df9c28a1ada41532274704d16b23a1486288609b8943516d5be31",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
+      "name": "better-motion",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/better-motion"
+      },
+      "author": "",
+      "license": "",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "cb2da9e1ad468e2c3c80ec8070c0c3d1ecddd585834418cf0b45cc49e8dc82c3",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
+      "name": "better-typography",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/better-typography"
+      },
+      "author": "",
+      "license": "",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "b3ce4facc8a774baa5b456d1f1958e91bf4b12e489789ea4308a25dcdc9bf2b4",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
+      "name": "better-ui",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/better-ui"
+      },
+      "author": "",
+      "license": "",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "6e1d613ee9f8fd03cbfb9eb321252855779e88cff2c941e18f84b31f35faaff1",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
+      "name": "better-writing",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/better-writing"
+      },
+      "author": "",
+      "license": "",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "4e7f745ae1f6def19da579cbaa69f19d26ce7c5200d21e7bd14eb4e88fae51ce",
+      "machines": [
         "randall"
       ]
     },
@@ -752,16 +1679,17 @@
       "root": "opencode",
       "authorship": "third-party",
       "source": {
-        "type": "repo",
-        "repo": "DracieVajko/Dracievajko-SkillsSet",
-        "ref": "master",
-        "path": "skills/third-party/binary-diff"
+        "type": "github",
+        "repo": "zhaoxuya520/reverse-skill",
+        "ref": "main",
+        "path": "skills/binary-diff",
+        "sha256": "62254d63c40bfb15f00d3a30821714657f6742e4e787d8e6ef8a7e98e2a950f6"
       },
       "author": "",
       "license": "",
       "sizeKB": 0,
       "needsNodeModules": false,
-      "sha256": "2c00de6d63dd44df0467c86b98baf4f18faa8da5bf004588a448c58f5c110db7",
+      "sha256": "62254d63c40bfb15f00d3a30821714657f6742e4e787d8e6ef8a7e98e2a950f6",
       "machines": [
         "dracievajko",
         "randall"
@@ -888,6 +1816,44 @@
       ]
     },
     {
+      "name": "brand",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/brand"
+      },
+      "author": "",
+      "license": "",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "1c24139633e2ebf11da4f97eaeb1c0564f8658a40b3ad779387a5b8c6cb76dbc",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
+      "name": "break",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/break"
+      },
+      "author": "",
+      "license": "",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "bd8bc31723eb0a1c927edec30757cb16fb99309cf9614da87dd00dd96b406f34",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
       "name": "browser-automation",
       "root": "agents",
       "authorship": "third-party",
@@ -904,6 +1870,25 @@
       "sha256": "9aa7c602a7004e53beb99c4399ec61773395d328b0faf64b968086d44b4c59b5",
       "machines": [
         "dracievajko",
+        "randall"
+      ]
+    },
+    {
+      "name": "build-design",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/build-design"
+      },
+      "author": "",
+      "license": "",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "91f92c3dc0a85b882ac83daabd09b47e05770a4f6c8348b1ae830606cf126664",
+      "machines": [
         "randall"
       ]
     },
@@ -936,15 +1921,53 @@
         "repo": "earthtojake/text-to-cad",
         "ref": "main",
         "path": "skills/cad",
-        "sha256": "2f165c8a749a150cbf044a5ac4d78b74d3fa00ef813990fab490de4a1a87456e"
+        "sha256": "7fc1c210bcf6a7a796ebc105fd7e5d8ce4cbf2d4d856892906d2528cb51a3cf1"
       },
       "author": "",
       "license": "MIT",
       "sizeKB": 0,
       "needsNodeModules": false,
-      "sha256": "2f165c8a749a150cbf044a5ac4d78b74d3fa00ef813990fab490de4a1a87456e",
+      "sha256": "7fc1c210bcf6a7a796ebc105fd7e5d8ce4cbf2d4d856892906d2528cb51a3cf1",
       "machines": [
         "dracievajko",
+        "randall"
+      ]
+    },
+    {
+      "name": "camerax",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/camerax"
+      },
+      "author": "",
+      "license": "Complete terms in LICENSE.txt",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "12d0422dd8a957dd361f74fa8765cb5b0116ae97f207ff7b239c69f0e27252ac",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
+      "name": "choreograph",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/choreograph"
+      },
+      "author": "",
+      "license": "",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "0a6802bb2fd5a3993842d48332b8ab56ae5bab369ffa8700f85f6fcff56b8478",
+      "machines": [
         "randall"
       ]
     },
@@ -976,15 +1999,130 @@
         "type": "github",
         "repo": "mattpocock/skills",
         "ref": "main",
-        "path": "skills/engineering/code-review"
+        "path": "skills/engineering/code-review",
+        "sha256": "034f9ad06a221478f76139f907727782a4f30514142838136761c7b5446bb06d"
       },
       "author": "",
       "license": "",
       "sizeKB": 0,
       "needsNodeModules": false,
-      "sha256": "9c921a8d88138a41401d8897ca1bb852088ab1b7b605cdd04edc13e3e8aab6dd",
+      "sha256": "034f9ad06a221478f76139f907727782a4f30514142838136761c7b5446bb06d",
       "machines": [
         "dracievajko",
+        "randall"
+      ]
+    },
+    {
+      "name": "compose-animations",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/compose-animations"
+      },
+      "author": "",
+      "license": "",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "0ee6602c8f8feff7aad0ed4fb54f8e0ce4ec039a51d87f2a6f4e75a53aa02729",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
+      "name": "compose-component-design",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/compose-component-design"
+      },
+      "author": "",
+      "license": "",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "45c9f44c9b7278b56a6b57753be6a6fb737149fa5cd9397c37ba77ef94695f9c",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
+      "name": "compose-focus-navigation",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/compose-focus-navigation"
+      },
+      "author": "",
+      "license": "",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "4209a0cbeb929341e6b89af40720d60a04cd1178cd741611da06789c15b0aa20",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
+      "name": "compose-performance",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/compose-performance"
+      },
+      "author": "",
+      "license": "",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "716bc82c7c36b989f19be7868623da2ccd9fec97b35a803062036aa02adb6a7d",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
+      "name": "compose-state-and-effects",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/compose-state-and-effects"
+      },
+      "author": "",
+      "license": "",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "12da4924bfe0c389dcfd54d13ba99f5e4073283eccef50ce002c9169e718e683",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
+      "name": "compose-ui-testing-patterns",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/compose-ui-testing-patterns"
+      },
+      "author": "",
+      "license": "",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "293113200da27bb22559c4c2967c91513d5a62ad2c613ca277ccda5649d8d815",
+      "machines": [
         "randall"
       ]
     },
@@ -1011,12 +2149,12 @@
     {
       "name": "create-individual-calendar-events-from-earnings-dates-list",
       "root": "opencode",
-      "authorship": "unknown",
+      "authorship": "original",
       "source": {
-        "type": "unresolved",
-        "repo": null,
-        "ref": null,
-        "path": null
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/original/create-individual-calendar-events-from-earnings-dates-list"
       },
       "author": "DracieVajko",
       "license": "MIT",
@@ -1025,6 +2163,63 @@
       "sha256": "190a460c75c8065dd851b98ac1f409294e653dd8b08c767cb003a500b401c44a",
       "machines": [
         "dracievajko",
+        "randall"
+      ]
+    },
+    {
+      "name": "credential-holder",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/credential-holder"
+      },
+      "author": "",
+      "license": "Complete terms in LICENSE.txt",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "8414532e871aec3740bcf3483cd4038f7141e339e52e15dace44de0bd48ab9f4",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
+      "name": "credential-issuer",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/credential-issuer"
+      },
+      "author": "",
+      "license": "Complete terms in LICENSE.txt",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "b97e49d32f1877d83a44431236fc63d840288248257b5072c517b8ed15621bcd",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
+      "name": "credential-verifier",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/credential-verifier"
+      },
+      "author": "",
+      "license": "Complete terms in LICENSE.txt",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "bd1d3648bbe8ba0da57fccf71e7d3a5dee5c9880bafa3ae84c3c765ea71450a5",
+      "machines": [
         "randall"
       ]
     },
@@ -1045,6 +2240,25 @@
       "sha256": "207ae6f7ea53515ddfad2dbe79346af90e778262fd173ae0a9ff12f257c758c6",
       "machines": [
         "dracievajko",
+        "randall"
+      ]
+    },
+    {
+      "name": "deal-hunter",
+      "root": "opencode",
+      "authorship": "unknown",
+      "source": {
+        "type": "unresolved",
+        "repo": null,
+        "ref": null,
+        "path": null
+      },
+      "author": "",
+      "license": "",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "6e3f2ff5d4b2d53ab6e849f18a101d1132162d667d4aad789e531cf2e5b6f3c5",
+      "machines": [
         "randall"
       ]
     },
@@ -1109,6 +2323,25 @@
       ]
     },
     {
+      "name": "design",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/design"
+      },
+      "author": "",
+      "license": "MIT",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "ba43873f21e52763f9986458ae8bf28a855f728377a5cf71b263d9205e9d0080",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
       "name": "design-catalogue",
       "root": "agents",
       "authorship": "third-party",
@@ -1125,6 +2358,25 @@
       "sha256": "d3827b3abd243dbb72ebb1dccc3aa51da6aaf30b71c891cfdee1ee50dfe2bde3",
       "machines": [
         "dracievajko",
+        "randall"
+      ]
+    },
+    {
+      "name": "design-system-patterns",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/design-system-patterns"
+      },
+      "author": "",
+      "license": "",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "618355f0e6c6ba8ca5d231035c9da18302fe6894aedce565743e9181b6c928ee",
+      "machines": [
         "randall"
       ]
     },
@@ -1190,6 +2442,25 @@
       ]
     },
     {
+      "name": "display-glasses-with-jetpack-compose-glimmer",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/display-glasses-with-jetpack-compose-glimmer"
+      },
+      "author": "",
+      "license": "Complete terms in LICENSE.txt",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "0a47acdb1803e5e2801a7844c33459a49aa368155c3dac7c9f9590fb4dbd154a",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
       "name": "doc",
       "root": "agents",
       "authorship": "third-party",
@@ -1230,7 +2501,7 @@
       ]
     },
     {
-      "name": "ds-note-formatter",
+      "name": "ds-note",
       "root": "opencode",
       "authorship": "unknown",
       "source": {
@@ -1239,6 +2510,25 @@
         "ref": null,
         "path": null
       },
+      "author": "",
+      "license": "",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "26201de6baef15d9765d3b08408f689e6f83aff2a98dffca6cf655c5f64b0ab9",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
+      "name": "ds-note-formatter",
+      "root": "opencode",
+      "authorship": "original",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/original/ds-note-formatter"
+      },
       "author": "DracieVajko",
       "license": "MIT",
       "sizeKB": 0,
@@ -1246,6 +2536,25 @@
       "sha256": "16f3c54765d65ac0d1660ea881bf10e7c85bf8455a3f59da7de56cb7bad3f813",
       "machines": [
         "dracievajko",
+        "randall"
+      ]
+    },
+    {
+      "name": "edge-to-edge",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/edge-to-edge"
+      },
+      "author": "",
+      "license": "Complete terms in LICENSE.txt",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "4ca04cb6a5330b96e51410bc815f878b4ca642fba46fe5e1ad724c94e04d6eb8",
+      "machines": [
         "randall"
       ]
     },
@@ -1272,6 +2581,25 @@
       ]
     },
     {
+      "name": "emil-design-eng",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/emil-design-eng"
+      },
+      "author": "",
+      "license": "",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "cdbfe467e6c9a4940c3a19e795cecf1ba659378d7412e06c245c6ae49da47da6",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
       "name": "enable-wake-on-lan-and-auto-shutdown-on-network-loss-for-ras",
       "root": "opencode",
       "authorship": "original",
@@ -1292,6 +2620,25 @@
       ]
     },
     {
+      "name": "engage-sdk-integration",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/engage-sdk-integration"
+      },
+      "author": "",
+      "license": "Complete terms in LICENSE.txt",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "8cc265cfa2cbd76859b145d80fbfee160444a54497340fc080f9d55faa4c3b0e",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
       "name": "engineering-drawing",
       "root": "agents",
       "authorship": "third-party",
@@ -1300,15 +2647,34 @@
         "repo": "earthtojake/text-to-cad",
         "ref": "main",
         "path": "skills/engineering-drawing",
-        "sha256": "a1160c6c73c6636e7f99f9c8efbb814295a5ae2d486cd138743caaf01acdb864"
+        "sha256": "8620076cd71caaa4b82b3aa34459bfa16718a82c2c0127ab1dde32289e238f2d"
       },
       "author": "",
       "license": "MIT",
       "sizeKB": 0,
       "needsNodeModules": false,
-      "sha256": "a1160c6c73c6636e7f99f9c8efbb814295a5ae2d486cd138743caaf01acdb864",
+      "sha256": "8620076cd71caaa4b82b3aa34459bfa16718a82c2c0127ab1dde32289e238f2d",
       "machines": [
         "dracievajko",
+        "randall"
+      ]
+    },
+    {
+      "name": "explain-interface",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/explain-interface"
+      },
+      "author": "",
+      "license": "",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "6795aff9a133b94c6398a95b5c8958a2eaccade5db18f58e752bc02460a356e0",
+      "machines": [
         "randall"
       ]
     },
@@ -1321,13 +2687,13 @@
         "repo": "earthtojake/text-to-cad",
         "ref": "main",
         "path": "skills/fea",
-        "sha256": "1ec08694fe6ed6623f154c8316cebe0563c3b879952ae9b3c6f86e136c9c42b4"
+        "sha256": "5eb97190f5a888cec887005d4e20111961c76029ba34aaf938bb74cd3ae45a18"
       },
       "author": "",
       "license": "MIT",
       "sizeKB": 0,
       "needsNodeModules": false,
-      "sha256": "1ec08694fe6ed6623f154c8316cebe0563c3b879952ae9b3c6f86e136c9c42b4",
+      "sha256": "5eb97190f5a888cec887005d4e20111961c76029ba34aaf938bb74cd3ae45a18",
       "machines": [
         "dracievajko",
         "randall"
@@ -1370,6 +2736,25 @@
       "sha256": "ac5aea74554c91b2b5ff5ed7a1be48d117d11a063bc32f9af99b8dc569440ad2",
       "machines": [
         "dracievajko",
+        "randall"
+      ]
+    },
+    {
+      "name": "fix-layout-shift",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/fix-layout-shift"
+      },
+      "author": "",
+      "license": "",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "939dfd9f3e2d125a86b4f299f645efd1440354c9dc589eaa48d98e898ceb24ad",
+      "machines": [
         "randall"
       ]
     },
@@ -1494,6 +2879,25 @@
       ]
     },
     {
+      "name": "gestures",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/gestures"
+      },
+      "author": "",
+      "license": "",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "a5eed4d371a44e9e1f530dd266d8ba047dafb6f1a5a4b17b1e4bd842a6c5ed9f",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
       "name": "get-more-perspectives",
       "root": "opencode",
       "authorship": "original",
@@ -1518,16 +2922,17 @@
       "root": "opencode",
       "authorship": "third-party",
       "source": {
-        "type": "repo",
-        "repo": "DracieVajko/Dracievajko-SkillsSet",
-        "ref": "master",
-        "path": "skills/third-party/ghidra-reverse"
+        "type": "github",
+        "repo": "zhaoxuya520/reverse-skill",
+        "ref": "main",
+        "path": "skills/ghidra-reverse",
+        "sha256": "f71acac4668b0320ce9f9768bb7cacc200b75140f1bab051982c8c5c3d3869b7"
       },
       "author": "",
       "license": "",
       "sizeKB": 0,
       "needsNodeModules": false,
-      "sha256": "2b3a1ce14a53fa15fcb2eb2b1f6f9bd887705151791ed12ec41cb7c831a0696c",
+      "sha256": "f71acac4668b0320ce9f9768bb7cacc200b75140f1bab051982c8c5c3d3869b7",
       "machines": [
         "dracievajko",
         "randall"
@@ -1550,6 +2955,44 @@
       "sha256": "d32ad44f98949f81905ee97714d20123971145e65db18dc03277a903cc5833ee",
       "machines": [
         "dracievajko",
+        "randall"
+      ]
+    },
+    {
+      "name": "glance-appwidget-updates-and-memory",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/glance-appwidget-updates-and-memory"
+      },
+      "author": "",
+      "license": "Complete terms in LICENSE.txt",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "2e83f5a590b91517a5d891d692bb12c88915d49643e3a5d7fd46deb973c6ffae",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
+      "name": "glance-canonical-layouts",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/glance-canonical-layouts"
+      },
+      "author": "",
+      "license": "Complete terms in LICENSE.txt",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "528bd4654ac518b66ac8a89b7ad91f3d4e97046f444c732ac9e1236a7a39f097",
+      "machines": [
         "randall"
       ]
     },
@@ -1823,15 +3266,148 @@
         "repo": "pbakaus/impeccable",
         "ref": "main",
         "path": ".agents/skills/impeccable",
-        "sha256": "7c06f7835f0aecb31f5a76e80d33db2703679c44e4a93fdf3af6d180f2b7465a"
+        "sha256": "a11f791e6224801ce30ccc89ddb29f988634bd5fa91b46b61538a40397893343"
       },
       "author": "",
       "license": "",
       "sizeKB": 0,
       "needsNodeModules": false,
-      "sha256": "7c06f7835f0aecb31f5a76e80d33db2703679c44e4a93fdf3af6d180f2b7465a",
+      "sha256": "a11f791e6224801ce30ccc89ddb29f988634bd5fa91b46b61538a40397893343",
       "machines": [
         "dracievajko",
+        "randall"
+      ]
+    },
+    {
+      "name": "improve-animations",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/improve-animations"
+      },
+      "author": "",
+      "license": "",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "632be90e04261192112571b05abd5708fbb846808a4a7780717ee206daa6c6f6",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
+      "name": "ink-app-builder",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/ink-app-builder"
+      },
+      "author": "",
+      "license": "Complete terms in LICENSE.txt",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "a444e03a94ea2916a31e5067b0b99c546b469229a3f0ab6c92f6b50b1e8a492f",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
+      "name": "ink-custom-brush-builder",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/ink-custom-brush-builder"
+      },
+      "author": "",
+      "license": "Complete terms in LICENSE.txt",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "ee48c45317e8ab1a10ffdf51b385ee7eb0aa876f235449621b20834cc086a51a",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
+      "name": "interaction-design",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/interaction-design"
+      },
+      "author": "",
+      "license": "",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "87f2765ed1deeef3f1c06f9e4338ff103c391c6c4adcdffc885f3516b7c34ff2",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
+      "name": "interface-review",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/interface-review"
+      },
+      "author": "",
+      "license": "",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "57dbc1dae8b3386a4dbd8ff8b359af255af4b9d3abea905a8959544a10b8efea",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
+      "name": "ios-to-android",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/ios-to-android"
+      },
+      "author": "",
+      "license": "Complete terms in LICENSE.txt",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "2287360020b876beecef884eebfcfacb493e70bfcec5a845e20f93ccd7ddac95",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
+      "name": "jetpack-compose-performance",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/jetpack-compose-performance"
+      },
+      "author": "",
+      "license": "Complete terms in LICENSE.txt",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "ee512f95f861c9c9672b06fcc8231486cef77f020738177c7368ad86e1fed78c",
+      "machines": [
         "randall"
       ]
     },
@@ -1840,16 +3416,17 @@
       "root": "opencode",
       "authorship": "third-party",
       "source": {
-        "type": "repo",
-        "repo": "DracieVajko/Dracievajko-SkillsSet",
-        "ref": "master",
-        "path": "skills/third-party/js-reverse"
+        "type": "github",
+        "repo": "zhaoxuya520/reverse-skill",
+        "ref": "main",
+        "path": "skills/js-reverse",
+        "sha256": "ba6379bb85d2f9d80c9b418867d9c4be810f8681db1f74098264fbd04d118dc8"
       },
       "author": "",
       "license": "",
       "sizeKB": 0,
       "needsNodeModules": false,
-      "sha256": "d4d18f2b8ed343e8dd89384bc935722b3dca6a6e69a64a9c8d43087e508e6723",
+      "sha256": "ba6379bb85d2f9d80c9b418867d9c4be810f8681db1f74098264fbd04d118dc8",
       "machines": [
         "dracievajko",
         "randall"
@@ -1872,6 +3449,25 @@
       "sha256": "63d47bc21d48da4d9a1f1b9146106ab01230fb3480718ad3a8c20d547f1718ba",
       "machines": [
         "dracievajko",
+        "randall"
+      ]
+    },
+    {
+      "name": "leanback-to-compose-tv-migration",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/leanback-to-compose-tv-migration"
+      },
+      "author": "",
+      "license": "Complete terms in LICENSE.txt",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "4d4b6c97d3bcb0fd3189245600e4344f59f52e3b14a4cbdeac61cd51898819ff",
+      "machines": [
         "randall"
       ]
     },
@@ -1912,6 +3508,82 @@
       "sha256": "5388ece3e1c780640b2b6d0a9fc5f4ca65c770db70ab8d8cb4eccff4d3ef35dc",
       "machines": [
         "dracievajko",
+        "randall"
+      ]
+    },
+    {
+      "name": "litert-lm",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/litert-lm"
+      },
+      "author": "",
+      "license": "Complete terms in LICENSE.txt",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "c3e1af59e63ee14df39bcd8f5383ff7b41dd06d590d5c7496ee9f42ae8d248c7",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
+      "name": "litert-runtime",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/litert-runtime"
+      },
+      "author": "",
+      "license": "Complete terms in LICENSE.txt",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "1d916c5a1dccbc494865c591234556be01fc9bd979baf5d945dd73418b0604f0",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
+      "name": "local-llm-optimization",
+      "root": "opencode",
+      "authorship": "original",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/original/local-llm-optimization"
+      },
+      "author": "DracieVajko",
+      "license": "",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "228078a5e32099bd43fd87e71693734d79bc2551a6ca7308df9cd63d27872f8b",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
+      "name": "low-memory-app-architecture",
+      "root": "opencode",
+      "authorship": "original",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/original/low-memory-app-architecture"
+      },
+      "author": "DracieVajko",
+      "license": "",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "a8c914cda16116ca8ad90017b2d56c05a3270e34044347b5036eccb57950c33a",
+      "machines": [
         "randall"
       ]
     },
@@ -1976,6 +3648,25 @@
       ]
     },
     {
+      "name": "media3-cast-integration",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/media3-cast-integration"
+      },
+      "author": "",
+      "license": "Complete terms in LICENSE.txt",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "bb008d73302ae9ce292ffa665ad571fe86862b7591f89c9d188ed539a02cc15c",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
       "name": "meeting-notes",
       "root": "agents",
       "authorship": "third-party",
@@ -1992,6 +3683,25 @@
       "sha256": "3a23090aa07a7ce102eae2b389efd71a73eef6d9f052a85b32b7f5f8202fbf9b",
       "machines": [
         "dracievajko",
+        "randall"
+      ]
+    },
+    {
+      "name": "migrate-xml-views-to-jetpack-compose",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/migrate-xml-views-to-jetpack-compose"
+      },
+      "author": "",
+      "license": "Complete terms in LICENSE.txt",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "6815f5157aa9a708124802792fab439174ddba628a7db453d68f5b1c2e0400cf",
+      "machines": [
         "randall"
       ]
     },
@@ -2016,22 +3726,194 @@
       ]
     },
     {
-      "name": "mobile-reverse",
+      "name": "ml-kit-genai-prompt-api",
       "root": "opencode",
       "authorship": "third-party",
       "source": {
         "type": "repo",
         "repo": "DracieVajko/Dracievajko-SkillsSet",
         "ref": "master",
-        "path": "skills/third-party/mobile-reverse"
+        "path": "skills/third-party/ml-kit-genai-prompt-api"
+      },
+      "author": "",
+      "license": "Complete terms in LICENSE.txt",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "9e25e98b6dd2abbe6ad2260a0d029034caa6bb84c077964982b746ad1a3ad5a5",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
+      "name": "mlkit-agent-api",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/mlkit-agent-api"
+      },
+      "author": "",
+      "license": "Complete terms in LICENSE.txt",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "99ef689b4683c4c6affd8f1033491379f5d8ef1839d81ebc3afe6202267b73b9",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
+      "name": "mobile-android-design",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/mobile-android-design"
       },
       "author": "",
       "license": "",
       "sizeKB": 0,
       "needsNodeModules": false,
-      "sha256": "d5be29b6ff44ed684d0f5cb9f9efbb7d721b2bf6020387e9205ebc9eef343214",
+      "sha256": "0a209a1c45585ce0056548cc2f0fd352b7fde5980a3b5dd397a9daf5dff19fe7",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
+      "name": "mobile-app-ui-design",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/mobile-app-ui-design"
+      },
+      "author": "",
+      "license": "",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "4858c80494603d55b34d212ea6e892bac0fa90e23885df2099dd31364a2c9220",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
+      "name": "mobile-ios-design",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/mobile-ios-design"
+      },
+      "author": "",
+      "license": "",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "2b3b2405aee645a345d137ce93bd86bac65d33da4ad40c4b6f007bf4a51b6c96",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
+      "name": "mobile-native",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/mobile-native"
+      },
+      "author": "",
+      "license": "",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "705e267bc47ea61e4c6f94d121efeebdb994055f482673b8a72f4a0dd62f1968",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
+      "name": "mobile-reverse",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "github",
+        "repo": "zhaoxuya520/reverse-skill",
+        "ref": "main",
+        "path": "skills/mobile-reverse",
+        "sha256": "42b79b9b6f4593b89a3d5db6b4f32aa2fb6c94c3070c892f0894ced7cfd10cad"
+      },
+      "author": "",
+      "license": "",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "42b79b9b6f4593b89a3d5db6b4f32aa2fb6c94c3070c892f0894ced7cfd10cad",
       "machines": [
         "dracievajko",
+        "randall"
+      ]
+    },
+    {
+      "name": "modern-jetpack-compose",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/modern-jetpack-compose"
+      },
+      "author": "",
+      "license": "MIT",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "c422bf8444142a5056870d4cddbf57a2ab8a3c93ddd6c6e5671c540c6b90c7b8",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
+      "name": "navigation-3",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/navigation-3"
+      },
+      "author": "",
+      "license": "Complete terms in LICENSE.txt",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "16393bb4c982c55c9c869bf0c8e85edaa98fe4c458cab000546ee24ea2f50e01",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
+      "name": "navigation-event",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/navigation-event"
+      },
+      "author": "",
+      "license": "Complete terms in LICENSE.txt",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "c355a0097c523452945774a1a650201133f7fdedb441c864d41ded8179bb9622",
+      "machines": [
         "randall"
       ]
     },
@@ -2044,15 +3926,34 @@
         "repo": "hyperb1iss/hyperskills",
         "ref": "main",
         "path": "skills/orchestrate",
-        "sha256": "0f9bee80237d991ff173dca498a6efa9d942b05659013a1211df55bd620d2faa"
+        "sha256": "2047cbc43d901720132dfde03bdf9b9710ac717a7b3fcacb02aa211058ccfbbb"
       },
       "author": "",
       "license": "",
       "sizeKB": 0,
       "needsNodeModules": false,
-      "sha256": "0f9bee80237d991ff173dca498a6efa9d942b05659013a1211df55bd620d2faa",
+      "sha256": "2047cbc43d901720132dfde03bdf9b9710ac717a7b3fcacb02aa211058ccfbbb",
       "machines": [
         "dracievajko",
+        "randall"
+      ]
+    },
+    {
+      "name": "pc-hardware-tuning",
+      "root": "opencode",
+      "authorship": "original",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/original/pc-hardware-tuning"
+      },
+      "author": "DracieVajko",
+      "license": "",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "8a37f18da8fb5566698a01a8e70f399f79b9cc945f728258f453a560f5c672d9",
+      "machines": [
         "randall"
       ]
     },
@@ -2065,13 +3966,13 @@
         "repo": "earthtojake/text-to-cad",
         "ref": "main",
         "path": "skills/pcb",
-        "sha256": "e6497d2b936c4411d05de9e7b61438ed3385de6dd2275206293bcb4fcd065f30"
+        "sha256": "1c700044c105c2ff074a8d30e6778cfa4e0906b7e452008708945f4a18c00604"
       },
       "author": "",
       "license": "MIT",
       "sizeKB": 0,
       "needsNodeModules": false,
-      "sha256": "e6497d2b936c4411d05de9e7b61438ed3385de6dd2275206293bcb4fcd065f30",
+      "sha256": "1c700044c105c2ff074a8d30e6778cfa4e0906b7e452008708945f4a18c00604",
       "machines": [
         "dracievajko",
         "randall"
@@ -2114,6 +4015,63 @@
       "sha256": "c4b75634fe5dd3ec91b65d6735d62247e1a0f1b108e64db7c3529656eefc6c5d",
       "machines": [
         "dracievajko",
+        "randall"
+      ]
+    },
+    {
+      "name": "phone-number-verification",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/phone-number-verification"
+      },
+      "author": "",
+      "license": "Complete terms in LICENSE.txt",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "298b8682d49c5123989737e1596e8b41a8615d330662a1899728489e881db920",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
+      "name": "play-billing-library-version-upgrade",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/play-billing-library-version-upgrade"
+      },
+      "author": "",
+      "license": "Complete terms in LICENSE.txt",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "e723040d7ae5690cf7ec6dd89ff546baab5beca92bf12760e0cd70c22bfbc281",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
+      "name": "play-policy-insights",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/play-policy-insights"
+      },
+      "author": "",
+      "license": "Complete terms in LICENSE.txt",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "c309ffdc3b44c6b513b15c812d7d29557b7f8f4ea4d9bd8c27be671ba948c8a9",
+      "machines": [
         "randall"
       ]
     },
@@ -2166,13 +4124,13 @@
         "repo": "earthtojake/text-to-cad",
         "ref": "main",
         "path": "skills/print3d",
-        "sha256": "9c6f0fafac1384ec7335421ee11c506b39ea215b9c30892655ccf80b2022e923"
+        "sha256": "917e112a50077510009dff69da66240a3e1c4e74195753f1dd1d953402f775b9"
       },
       "author": "",
       "license": "MIT",
       "sizeKB": 0,
       "needsNodeModules": false,
-      "sha256": "9c6f0fafac1384ec7335421ee11c506b39ea215b9c30892655ccf80b2022e923",
+      "sha256": "917e112a50077510009dff69da66240a3e1c4e74195753f1dd1d953402f775b9",
       "machines": [
         "dracievajko",
         "randall"
@@ -2257,6 +4215,82 @@
       ]
     },
     {
+      "name": "project-security-audit",
+      "root": "opencode",
+      "authorship": "original",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/original/project-security-audit"
+      },
+      "author": "DracieVajko",
+      "license": "MIT",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "6fc937cf51dc3f591988b51e78ecb440599708ffdc105076da9f7fe89ab96da0",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
+      "name": "projected-hardware",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/projected-hardware"
+      },
+      "author": "",
+      "license": "Complete terms in LICENSE.txt",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "e44250d98e7517cfb457b7af2bdac663f8abc9cad88a42a9d49484acd3961a09",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
+      "name": "prototype",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/prototype"
+      },
+      "author": "",
+      "license": "",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "30def86c5a5a0794a954b2a046d24c847c7129f316d79892abff73d54d79adc0",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
+      "name": "r8-analyzer",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/r8-analyzer"
+      },
+      "author": "",
+      "license": "Complete terms in LICENSE.txt",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "e23fb5b04092a786afcb59570a63aa6a53f344cf7b6ead7170f211b4132e5f2e",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
       "name": "rea-analysis-optimization",
       "root": "opencode",
       "authorship": "third-party",
@@ -2285,13 +4319,14 @@
         "type": "github",
         "repo": "morluto/rea",
         "ref": "main",
-        "path": ".agents/skills/rea-changelog-update"
+        "path": ".agents/skills/rea-changelog-update",
+        "sha256": "b8f37b542147ebdfcb78cd5c98dc3d0a68aed30f242345cf48e707ffaa5be64e"
       },
       "author": "",
       "license": "",
       "sizeKB": 0,
       "needsNodeModules": false,
-      "sha256": "8e96ab7ae894201b80a1b36aca2f6baab4ded023bd4e5ae4828c3da12bf2163b",
+      "sha256": "b8f37b542147ebdfcb78cd5c98dc3d0a68aed30f242345cf48e707ffaa5be64e",
       "machines": [
         "dracievajko",
         "randall"
@@ -2340,6 +4375,25 @@
       ]
     },
     {
+      "name": "react-native-design",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/react-native-design"
+      },
+      "author": "",
+      "license": "",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "71eacfb8d4a62142e135e8b1934ffb540b0d2703d6b6b273d4c0f255bb1aa68d",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
       "name": "render",
       "root": "agents",
       "authorship": "third-party",
@@ -2348,13 +4402,13 @@
         "repo": "earthtojake/text-to-cad",
         "ref": "main",
         "path": "skills/render",
-        "sha256": "b480f3ccfe8581903f3f3c1be239e98842d808c0c99276dac4ef6c3ddc89b1bc"
+        "sha256": "c7d3893a8db5693054847a47aebfc4c926ee102319bfea1ed97bd7ef29b20d0e"
       },
       "author": "",
       "license": "MIT",
       "sizeKB": 0,
       "needsNodeModules": false,
-      "sha256": "b480f3ccfe8581903f3f3c1be239e98842d808c0c99276dac4ef6c3ddc89b1bc",
+      "sha256": "c7d3893a8db5693054847a47aebfc4c926ee102319bfea1ed97bd7ef29b20d0e",
       "machines": [
         "dracievajko",
         "randall"
@@ -2381,22 +4435,80 @@
       ]
     },
     {
-      "name": "reverse-engineer-anything",
+      "name": "responsive-design",
       "root": "opencode",
       "authorship": "third-party",
       "source": {
         "type": "repo",
         "repo": "DracieVajko/Dracievajko-SkillsSet",
         "ref": "master",
-        "path": "skills/third-party/reverse-engineer-anything"
+        "path": "skills/third-party/responsive-design"
       },
       "author": "",
       "license": "",
       "sizeKB": 0,
       "needsNodeModules": false,
-      "sha256": "90608de63f2650a57437e037c1afa7afb6ebf4c8b9fd976fdb72caff6df443dc",
+      "sha256": "c8bd56f8fc0f122c4ff392b02617f0e6bb4a353b2d0189235c6ee77cdcfe8690",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
+      "name": "restore-credentials",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/restore-credentials"
+      },
+      "author": "",
+      "license": "Complete terms in LICENSE.txt",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "a5cde079952d1e5ec10391290915403d7f55fad6e6413c835cae7e0c34fae5c6",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
+      "name": "reverse-engineer-anything",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "github",
+        "repo": "morluto/rea",
+        "ref": "main",
+        "path": ".agents/skills/reverse-engineer-anything",
+        "sha256": "ea422ab849427b83eee8427c8d43033fb1d1c554cd893b480ea161d4909b783c"
+      },
+      "author": "",
+      "license": "",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "ea422ab849427b83eee8427c8d43033fb1d1c554cd893b480ea161d4909b783c",
       "machines": [
         "dracievajko",
+        "randall"
+      ]
+    },
+    {
+      "name": "review-animations",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/review-animations"
+      },
+      "author": "",
+      "license": "",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "9ceb5072ce5d5e51b07efa60817c66d06fc6492b7900b44dff5ff0f8f7bcf188",
+      "machines": [
         "randall"
       ]
     },
@@ -2409,13 +4521,13 @@
         "repo": "earthtojake/text-to-cad",
         "ref": "main",
         "path": "skills/robot-simulation",
-        "sha256": "5deed8bd7a27fb296b4fdca07c1b70f62238a50d293b000c58f61a4c231c641c"
+        "sha256": "47549fc55f6340ba119bc52d9bd3206850d7d9594ff7b02129333d0ada5a6fad"
       },
       "author": "",
       "license": "MIT",
       "sizeKB": 0,
       "needsNodeModules": false,
-      "sha256": "5deed8bd7a27fb296b4fdca07c1b70f62238a50d293b000c58f61a4c231c641c",
+      "sha256": "47549fc55f6340ba119bc52d9bd3206850d7d9594ff7b02129333d0ada5a6fad",
       "machines": [
         "dracievajko",
         "randall"
@@ -2430,13 +4542,13 @@
         "repo": "erkamyaman/safe-anything",
         "ref": "main",
         "path": "skills/safe-anything",
-        "sha256": "073df3b6823100cb2e8f184812b6080c7e4c40148f924a04f42f143b49ab8298"
+        "sha256": "cacfb8f3c0b0d821ebaaad6cc13e350a888494ffcf103b83a57a101a9bc32178"
       },
       "author": "",
       "license": "",
       "sizeKB": 0,
       "needsNodeModules": false,
-      "sha256": "073df3b6823100cb2e8f184812b6080c7e4c40148f924a04f42f143b49ab8298",
+      "sha256": "cacfb8f3c0b0d821ebaaad6cc13e350a888494ffcf103b83a57a101a9bc32178",
       "machines": [
         "dracievajko",
         "randall"
@@ -2451,13 +4563,13 @@
         "repo": "earthtojake/text-to-cad",
         "ref": "main",
         "path": "skills/sendcutsend",
-        "sha256": "6be176dcee81cca6c92507e5a6bb1508e33aef102bd7324b8f0eef6c54983f0c"
+        "sha256": "559e69d040632bdb0138c26ed43a466831d6f03932f53cc29923270e23147a04"
       },
       "author": "",
       "license": "MIT",
       "sizeKB": 0,
       "needsNodeModules": false,
-      "sha256": "6be176dcee81cca6c92507e5a6bb1508e33aef102bd7324b8f0eef6c54983f0c",
+      "sha256": "559e69d040632bdb0138c26ed43a466831d6f03932f53cc29923270e23147a04",
       "machines": [
         "dracievajko",
         "randall"
@@ -2504,6 +4616,44 @@
       ]
     },
     {
+      "name": "state-machine",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/state-machine"
+      },
+      "author": "",
+      "license": "",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "658ff671aaa710424520a99734adf44fc8b97baaf69e604b38776e7e96a7ae7e",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
+      "name": "system-maintenance-repair",
+      "root": "opencode",
+      "authorship": "original",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/original/system-maintenance-repair"
+      },
+      "author": "DracieVajko",
+      "license": "",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "b07f6df8ce83d240ff6b5d09a1722ef41c55eb4d2eb116a09d919f783ca5bc72",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
       "name": "systematic-debugging",
       "root": "agents",
       "authorship": "third-party",
@@ -2524,6 +4674,25 @@
       ]
     },
     {
+      "name": "testing-setup",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/testing-setup"
+      },
+      "author": "",
+      "license": "Complete terms in LICENSE.txt",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "c7ffbc1ed901d1c91e1414743d6db81a92dbbbde4b6a193c4246711d5a393021",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
       "name": "testing-skills",
       "root": "opencode",
       "authorship": "original",
@@ -2540,6 +4709,25 @@
       "sha256": "17bdcf6571c68530b78dc847cb34be719c98144fca15cd7ca37e6b4ec1b01712",
       "machines": [
         "dracievajko",
+        "randall"
+      ]
+    },
+    {
+      "name": "theme-colors",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/theme-colors"
+      },
+      "author": "",
+      "license": "",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "abd7bbdbb72976e9e9e0795ff6632c3efd9b5e1e1ca5b215b6303e9d34ce4611",
+      "machines": [
         "randall"
       ]
     },
@@ -2825,6 +5013,25 @@
       ]
     },
     {
+      "name": "tuya-home",
+      "root": "opencode",
+      "authorship": "unknown",
+      "source": {
+        "type": "unresolved",
+        "repo": null,
+        "ref": null,
+        "path": null
+      },
+      "author": "",
+      "license": "",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "2cc39f4d3db6d47b0f043b70f87cca2815372d4715b915e040e3042557f8c982",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
       "name": "ui-styling",
       "root": "agents",
       "authorship": "third-party",
@@ -2841,6 +5048,44 @@
       "sha256": "625e302c60ee8f2e22d56cbe638c4a739e2657f566dae42689503ad517c30f1e",
       "machines": [
         "dracievajko",
+        "randall"
+      ]
+    },
+    {
+      "name": "ui-ux-design-router",
+      "root": "opencode",
+      "authorship": "original",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/original/ui-ux-design-router"
+      },
+      "author": "DracieVajko",
+      "license": "",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "ad00e248890e05f0bbddd9c0d13c707b1a6bdd7a7e7f3e4938753e9323662b82",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
+      "name": "ui-ux-pro-max",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/ui-ux-pro-max"
+      },
+      "author": "",
+      "license": "",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "1bf284529a15d6ba4c4f36ae64a205b1330d2f01089148bef00351887f2b9f5c",
+      "machines": [
         "randall"
       ]
     },
@@ -2885,6 +5130,120 @@
       ]
     },
     {
+      "name": "variant",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/variant"
+      },
+      "author": "",
+      "license": "",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "4cfaf9113efa0ce3b41d6ece1c077067fbf1d4baf9bbd1f4ef902e69eff3abea",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
+      "name": "verified-email",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/verified-email"
+      },
+      "author": "",
+      "license": "Complete terms in LICENSE.txt",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "3905ffac38e3b6d0d496e5d12d509257cc163bd67915ac1ddc930ee2e9068fe4",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
+      "name": "visual-consistency",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/visual-consistency"
+      },
+      "author": "",
+      "license": "",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "eed0b68d9298d10a8e4f0fa639bff4efc5a58ec6fee9efd923146b6d9f629cef",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
+      "name": "visual-design-foundations",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/visual-design-foundations"
+      },
+      "author": "",
+      "license": "",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "0c6970d14f5d5df55c63d1be995205d140489e2d0c39896657fabee6f6a5df84",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
+      "name": "wear-compose-m3",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/wear-compose-m3"
+      },
+      "author": "",
+      "license": "Complete terms in LICENSE.txt",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "d1953fa1ee57bcfc7a789d9deb2aac3d77de4883c607f54de7d740088e675d5e",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
+      "name": "wear-widgets",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/wear-widgets"
+      },
+      "author": "",
+      "license": "Complete terms in LICENSE.txt",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "6492f40a986cbbd4186990c2a142ff230803b970b8a3a739c7725dcb2530843b",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
       "name": "web-artifacts-builder",
       "root": "agents",
       "authorship": "third-party",
@@ -2921,6 +5280,25 @@
       "sha256": "51b7349e77ec63b7744a6f63647e7566a0b4d2e301121cc10e8c2113af6556a2",
       "machines": [
         "dracievajko",
+        "randall"
+      ]
+    },
+    {
+      "name": "windows-performance-diagnostics",
+      "root": "opencode",
+      "authorship": "original",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/original/windows-performance-diagnostics"
+      },
+      "author": "DracieVajko",
+      "license": "",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "6bb55caf702f046d4dcf5eca71a9c5281e44ee9984ccce26fb3455dbaf334142",
+      "machines": [
         "randall"
       ]
     },
