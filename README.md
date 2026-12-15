@@ -86,7 +86,7 @@ by `scripts/update-category-index.py` - they are never maintained by hand.
 | Stable-branch links | 205 | `catalog/links/skill-links.txt` |
 | Pinned links | 45 | `catalog/links/pinned-links.txt` |
 | Catalog records | 281 | `catalog/items.json` |
-| System prompts | 13 | `prompts/system/` |
+| System prompts | 14 | `prompts/system/` |
 | Personas | 10 | `prompts/personas/` |
 | Image prompts | 4 | `prompts/image/` |
 | Instruction modules | 11 | `instructions/modules/` |
@@ -219,7 +219,7 @@ is configured in the OpenCode config on each machine
 │   ├── profiles/                # 9 specialized agent profiles
 │   └── opencode/                # OpenCode integration + project template
 ├── prompts/
-│   ├── system/                  # 13 system prompts
+│   ├── system/                  # 14 system prompts
 │   ├── personas/                # 10 chat personas
 │   └── image/                   # 4 image prompts
 ├── scripts/                     # validators, index generator, link checkers, installers, sync, tests
@@ -438,7 +438,8 @@ The full license texts are in
 System prompts in `prompts/system/` - including `opendesign-ui-code-audit.md`
 for UI and code audits, `repository-cleanup-audit.md` for a full repository
 hygiene/quality pass, `security-project-verify.md` for AppSec verification,
-`frontend-design-resources.md` for React/UI sites, and the compact
+`security-audit-hardening.md` for an autonomous security audit and hardening
+run, `frontend-design-resources.md` for React/UI sites, and the compact
 `deep-research-writing-short.md` - chat personas in `prompts/personas/`, and
 image prompts in `prompts/image/`. All plain Markdown - copy them in. The full
 list with links is in the [Complete file index](#complete-file-index); every
@@ -583,6 +584,7 @@ A dedicated Security & AppSec division now lives in this collection:
 - Third-party skills are either bundled with provenance under `skills/third-party/` or link-only.
 
 Reusable verification prompt: `prompts/system/security-project-verify.md`.
+Autonomous audit-and-hardening prompt: `prompts/system/security-audit-hardening.md`.
 
 ## Complete file index
 
@@ -726,6 +728,7 @@ then read the body. Generated outputs are marked as such.
 | [`prompts/system/overnight-handoff.md`](prompts/system/overnight-handoff.md) | Overnight Handoff — unattended continuation prompt |
 | [`prompts/system/repository-cleanup-audit.md`](prompts/system/repository-cleanup-audit.md) | Repository Cleanup & Quality Audit |
 | [`prompts/system/repository-hygiene.md`](prompts/system/repository-hygiene.md) | Repository Hygiene |
+| [`prompts/system/security-audit-hardening.md`](prompts/system/security-audit-hardening.md) | Autonomous Application Security Audit & Hardening |
 | [`prompts/system/security-project-verify.md`](prompts/system/security-project-verify.md) | Security Verification Prompt (paste to agent) |
 | [`prompts/system/trading.md`](prompts/system/trading.md) | Algorithmic Trading System Prompt |
 

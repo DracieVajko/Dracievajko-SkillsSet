@@ -209,6 +209,7 @@ Additional system prompts available in `prompts/system/`:
 - `repository-cleanup-audit.md` — Full repository audit, cleanup and quality pass
 - `repository-hygiene.md` — Repository cleanup and Git hygiene
 - `security-project-verify.md` — Security verification prompt to paste into an agent
+- `security-audit-hardening.md` — Autonomous security audit, remediation and verification run
 - `trading.md` — Algorithmic trading (15yr forex experience)
 
 ---
