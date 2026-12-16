@@ -1,0 +1,62 @@
+[
+  {
+    "path": "MAINTENANCE.md",
+    "sha256": "8acac4a3791d43b5763244096afc2619c13f6575182b0b15bff4e53c40a0d831"
+  },
+  {
+    "path": "SKILL.md",
+    "sha256": "fb6c4d710d78317226a9653fa5838cd3a79bf646f3361364410ebffacff921aa"
+  },
+  {
+    "path": "permissions.yaml",
+    "sha256": "a59c33d37ea2d14fbd0b443829a952a6a6ff099c8ffcdc1f12ff6a8e9c8112aa"
+  },
+  {
+    "path": "references/architecture.md",
+    "sha256": "2ec5e5d4ffae49079306fb438e3a035c2095bbbf51b24eab106963b4d2e9f5e0"
+  },
+  {
+    "path": "references/compose.md",
+    "sha256": "b3a0f1e4c2f9c46bd53fedc0a98259eea799141e175d45583d9140f4dd38092b"
+  },
+  {
+    "path": "references/data.md",
+    "sha256": "e57818c6e333883fad7ff25dbf5f148d4078d573f09b8f5485520f8ac7893b03"
+  },
+  {
+    "path": "references/index.md",
+    "sha256": "a0628550a509e3a42983d38defee6d152b84a06926032fc370c3c345794e2523"
+  },
+  {
+    "path": "references/interop.md",
+    "sha256": "64fb4b53971b650b6f9926998ac6b9093759c667ea050e1aa2909a9814da1c92"
+  },
+  {
+    "path": "references/material3-expressive.md",
+    "sha256": "706b56bdb97a87c13148f11608e306830fc2c289abd118e69d1ba0830637bac9"
+  },
+  {
+    "path": "references/navigation.md",
+    "sha256": "98a3d6927ebf15fc4946d4011ab8d7e67e18a7a8856ac4f434100a74fe95efa8"
+  },
+  {
+    "path": "references/performance.md",
+    "sha256": "79fe2809453b4455e4cc72e5a7d60f37bb112991e9189f16318f1cee936be4e9"
+  },
+  {
+    "path": "references/pitfalls.md",
+    "sha256": "2793d505c6c835bb9f7123607077e76d25fe531d89785b2c971350dfac66547e"
+  },
+  {
+    "path": "references/testing.md",
+    "sha256": "0df5b1ece090c4f42ecd9a7bccda627b854ffcc6ee31de8983eb72ff6e2b2c0d"
+  },
+  {
+    "path": "references/theming.md",
+    "sha256": "8ae6a5838640c5c886c0739a7c29715433d9a24848911cf923a1a95d50505078"
+  },
+  {
+    "path": "references/tooling.md",
+    "sha256": "0f31a64a2d5f726b636a0aeee7211c1d30451edec1c0137407415193a9525556"
+  }
+]
