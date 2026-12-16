@@ -80,8 +80,8 @@ by `scripts/update-category-index.py` - they are never maintained by hand.
 
 | What | Count | Where |
 |------|------:|-------|
-| Original skills | 42 | `skills/original/` - authored and maintained here |
-| Bundled third-party skills | 91 | `skills/third-party/` - upstream content with provenance |
+| Original skills | 33 | `skills/original/` - authored and maintained here |
+| Bundled third-party skills | 100 | `skills/third-party/` - upstream content with provenance |
 | External link-only skills | 250 | referenced by URL; no content copied |
 | Stable-branch links | 205 | `catalog/links/skill-links.txt` |
 | Pinned links | 45 | `catalog/links/pinned-links.txt` |
@@ -305,14 +305,14 @@ the single-file `AGENTS-combined.md` - not both in the same project.
 
 | Skill | Purpose |
 |-------|---------|
-| [`accessibility-testing`](skills/original/accessibility-testing/SKILL.md) | Complete guide to accessibility testing for web and mobile — WCAG 2.2 compliance, automated tools (axe, AccessLint, Lighthouse), manual testing with screen readers, mobile accessibility (VoiceOver, TalkBack), and CI/CD integration |
+| [`accessibility-testing`](skills/third-party/accessibility-testing/SKILL.md) | Complete guide to accessibility testing for web and mobile — WCAG 2.2 compliance, automated tools (axe, AccessLint, Lighthouse), manual testing with screen readers, mobile accessibility (VoiceOver, TalkBack), and CI/CD integration |
 | [`agent-operating-rules`](skills/original/agent-operating-rules/SKILL.md) | Project operating rules: evidence-first work, root-cause fixes, consent-gated git, coverage checklists, test discipline |
 | [`agent-skill-security-audit`](skills/original/agent-skill-security-audit/SKILL.md) | Audit AI skills/plugins/MCP for prompt injection, perms, exfil, supply-chain |
-| [`android-automation-testing-frameworks`](skills/original/android-automation-testing-frameworks/SKILL.md) | Complete guide to Android automation testing frameworks — Espresso, UIAutomator, Appium, Maestro, Calabash, Selendroid, Nightwatch, and cloud platforms (BrowserStack, Firebase Test Lab) |
+| [`android-automation-testing-frameworks`](skills/third-party/android-automation-testing-frameworks/SKILL.md) | Complete guide to Android automation testing frameworks — Espresso, UIAutomator, Appium, Maestro, Calabash, Selendroid, Nightwatch, and cloud platforms (BrowserStack, Firebase Test Lab) |
 | [`beyond-vibe-coding-autonomous-development`](skills/original/beyond-vibe-coding-autonomous-development/SKILL.md) | AI-era software development: intent-driven workflows, prompting, the 70% problem, review/refinement, prototyping, autonomous ag... |
 | [`book-to-skill`](skills/original/book-to-skill/SKILL.md) | Convert a book or article into a reusable skill using AI and web data |
-| [`ci-cd-ui-test-integration`](skills/original/ci-cd-ui-test-integration/SKILL.md) | Complete CI/CD integration guide for UI testing — GitHub Actions, GitLab CI, Jenkins, Bitrise, Azure DevOps. Covers parallelization, artifact collection, flakiness management, test sharding, and deployment gates |
-| [`cross-platform-ui-testing-strategy`](skills/original/cross-platform-ui-testing-strategy/SKILL.md) | Unified cross-platform UI testing strategy for web, iOS, Android, and desktop. Covers tool selection, shared test architecture, device matrices, cloud platforms, and maintaining parity across platforms |
+| [`ci-cd-ui-test-integration`](skills/third-party/ci-cd-ui-test-integration/SKILL.md) | Complete CI/CD integration guide for UI testing — GitHub Actions, GitLab CI, Jenkins, Bitrise, Azure DevOps. Covers parallelization, artifact collection, flakiness management, test sharding, and deployment gates |
+| [`cross-platform-ui-testing-strategy`](skills/third-party/cross-platform-ui-testing-strategy/SKILL.md) | Unified cross-platform UI testing strategy for web, iOS, Android, and desktop. Covers tool selection, shared test architecture, device matrices, cloud platforms, and maintaining parity across platforms |
 | [`detailed-source-rewrite-guide`](skills/original/detailed-source-rewrite-guide/SKILL.md) | Rewrite a source document (e |
 | [`document-editing-general`](skills/original/document-editing-general/SKILL.md) | General-purpose skill for creating, reading, editing and managing documents (markdown, text, code, etc |
 | [`enable-wake-on-lan-and-auto-shutdown-on-network-loss-for-ras`](skills/original/enable-wake-on-lan-and-auto-shutdown-on-network-loss-for-ras/SKILL.md) | Enable Wake-on-LAN and auto-shutdown on network loss for Raspberry Pi |
@@ -327,21 +327,21 @@ the single-file `AGENTS-combined.md` - not both in the same project.
 | [`local-llm-optimization`](skills/original/local-llm-optimization/SKILL.md) | Tune local LLMs: VRAM/KV cache, quantization, GPU offload and prompts without a bigger model |
 | [`low-memory-app-architecture`](skills/original/low-memory-app-architecture/SKILL.md) | Pick a UI stack and cut app RAM, startup time, CPU or size by measurement |
 | [`match-my-writing-style`](skills/original/match-my-writing-style/SKILL.md) | Draft/reply/rewrite in the user's voice by inferring tone, greetings, sign-offs and registers from sent Gmail and Docs |
-| [`mobile-ui-testing-best-practices`](skills/original/mobile-ui-testing-best-practices/SKILL.md) | Comprehensive mobile UI testing best practices for iOS and Android. Covers device fragmentation, screen sizes, dark mode, accessibility, gestures, keyboard, permissions, interruptions, OS versions, RTL, and real device vs emulator strategies |
+| [`mobile-ui-testing-best-practices`](skills/third-party/mobile-ui-testing-best-practices/SKILL.md) | Comprehensive mobile UI testing best practices for iOS and Android. Covers device fragmentation, screen sizes, dark mode, accessibility, gestures, keyboard, permissions, interruptions, OS versions, RTL, and real device vs emulator strategies |
 | [`pc-hardware-tuning`](skills/original/pc-hardware-tuning/SKILL.md) | Audit-first undervolt, overclock, power-limit and fan tuning with validation and rollback |
 | [`pen-testing`](skills/original/pen-testing/SKILL.md) | Authorized penetration testing: scoping, recon, scanning, controlled testing, reporting |
 | [`prep-for-meetings`](skills/original/prep-for-meetings/SKILL.md) | Prep for a meeting/1:1: scan Calendar, Gmail, Docs, Tasks for what you owe and need to know; deliver a 30-second glance card +... |
 | [`project-security-audit`](skills/original/project-security-audit/SKILL.md) | Security audit for repos: detect stack, run scanners, manual reasoning, structured findings |
 | [`repository-hygiene`](skills/original/repository-hygiene/SKILL.md) | Clean a repository, prepare a commit, remove temporary/generated files and ad-hoc fix scripts |
-| [`skydoves-android-testing-skills-integration`](skills/original/skydoves-android-testing-skills-integration/SKILL.md) | Integration guide for SkyDoves Android Testing Skills (54 skills across 7 sets) into this project. Covers Compose UI testing, fundamentals, JVM tests, instrumentation, platform migration, ADB automation, and Kotlin test tooling |
+| [`skydoves-android-testing-skills-integration`](skills/third-party/skydoves-android-testing-skills-integration/SKILL.md) | Integration guide for SkyDoves Android Testing Skills (54 skills across 7 sets) into this project. Covers Compose UI testing, fundamentals, JVM tests, instrumentation, platform migration, ADB automation, and Kotlin test tooling |
 | [`system-maintenance-repair`](skills/original/system-maintenance-repair/SKILL.md) | Clean, repair and troubleshoot a Windows PC or Android phone: storage, DISM/SFC, boot/update, BSOD, ADB |
 | [`testing-skills`](skills/original/testing-skills/SKILL.md) | Test skills that enforce discipline, compliance and verification using pressure scenarios and rationalization tables |
 | [`ticktick-tasks`](skills/original/ticktick-tasks/SKILL.md) | Manage TickTick tasks, projects, tags, habits, comments and focus through a connected MCP server |
-| [`ui-testing-tools-selection`](skills/original/ui-testing-tools-selection/SKILL.md) | Select the right UI testing tool using the VISTA framework (Visual coverage, Interface scope, Scripting model, Team model, Architecture for change). Covers ACCELQ, Playwright, Selenium, Cypress, Applitools, Appium, and cloud platforms like BrowserStack |
+| [`ui-testing-tools-selection`](skills/third-party/ui-testing-tools-selection/SKILL.md) | Select the right UI testing tool using the VISTA framework (Visual coverage, Interface scope, Scripting model, Team model, Architecture for change). Covers ACCELQ, Playwright, Selenium, Cypress, Applitools, Appium, and cloud platforms like BrowserStack |
 | [`ui-ux-design-router`](skills/original/ui-ux-design-router/SKILL.md) | Pick the right UI/UX skill for Android, desktop or web instead of stacking overlapping ones |
 | [`universal-listing-template`](skills/original/universal-listing-template/SKILL.md) | Generate structured lists (TODO lists, inventory, tables) using AI and file operations |
-| [`visual-regression-testing`](skills/original/visual-regression-testing/SKILL.md) | Complete guide to visual regression testing — tools (Percy, Applitools, Chromatic, Playwright built-in), strategies, workflows, CI/CD integration, and best practices for catching UI bugs that functional tests miss |
-| [`web-ui-testing-frameworks`](skills/original/web-ui-testing-frameworks/SKILL.md) | Complete guide to web UI testing frameworks — Playwright, Cypress, Selenium, Puppeteer, NightwatchJS, TestCafe, and visual testing tools (Percy, Applitools). Covers selection, architecture, best practices, and cross-browser strategies |
+| [`visual-regression-testing`](skills/third-party/visual-regression-testing/SKILL.md) | Complete guide to visual regression testing — tools (Percy, Applitools, Chromatic, Playwright built-in), strategies, workflows, CI/CD integration, and best practices for catching UI bugs that functional tests miss |
+| [`web-ui-testing-frameworks`](skills/third-party/web-ui-testing-frameworks/SKILL.md) | Complete guide to web UI testing frameworks — Playwright, Cypress, Selenium, Puppeteer, NightwatchJS, TestCafe, and visual testing tools (Percy, Applitools). Covers selection, architecture, best practices, and cross-browser strategies |
 | [`windows-performance-diagnostics`](skills/original/windows-performance-diagnostics/SKILL.md) | Gather read-only evidence (processes, startup, drivers, ETW, event logs) before tuning a slow Windows PC |
 | [`write-research-projects`](skills/original/write-research-projects/SKILL.md) | Deep research, academic writing, source verification, hardware/software design, experiments, presentations, multi-AI workflows |
 | [`yfinance-ai`](skills/original/yfinance-ai/SKILL.md) | World-class AI-powered Yahoo Finance integration: 56+ tools for stocks, crypto, forex, commodities and ETFs |

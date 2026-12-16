@@ -41,7 +41,7 @@ error. It never falls back to an empty collection.
 | Catalog records with `authorship: link-only` | 250 |  |
 | Stable-branch links | 205 | `catalog/links/skill-links.txt` |
 | Pinned links | 45 | `catalog/links/pinned-links.txt` |
-| Bundled third-party skills | 91 | `skills/third-party/` - upstream content with provenance |
+| Bundled third-party skills | 100 | `skills/third-party/` - upstream content with provenance |
 
 <!-- counts:end -->
 
