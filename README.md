@@ -52,7 +52,7 @@ Three kinds of content live here, and they are **never** the same category:
 2. **External skills referenced by URL** - upstream skills you can open and
    install yourself. No content is copied; their licenses stay with their
    authors.
-3. **Third-party skills physically bundled** - a small, explicit set of
+3. **Third-party skills physically bundled** - an explicit set of
    upstream skills copied into `skills/third-party/`, each with its upstream
    copyright notice and license text preserved.
 
@@ -64,7 +64,7 @@ copying anything from this repository into your own project.
 | Platform | How it consumes this collection |
 |----------|---------------------------------|
 | **OpenCode** | `scripts/install-skills.ps1` copies `skills/original/` into `~/.config/opencode/skills/`; `scripts/sync-skills.ps1` applies the shared collection from `sync/manifest.json`. |
-| **Cindy** | Reads `~/.agents/skills/`. The repository keeps one installed copy there and mirrors it with directory junctions; Cindy's four built-in skills are managed by the app and never copied. |
+| **Cindy** | Reads `~/.agents/skills/` (Unsloth reads the same directory). The repository keeps one installed copy there and mirrors it with directory junctions; Cindy's four built-in skills are managed by the app and never copied. |
 | **Odysseus** | Consumes the plain URL lists in `catalog/links/` directly. |
 | **OpenDesign** | Uses the `opendesign-trial` plugin from its marketplace plus `prompts/system/opendesign-ui-code-audit.md`; plugin files are per device and are not stored here. |
 
@@ -80,13 +80,13 @@ by `scripts/update-category-index.py` - they are never maintained by hand.
 
 | What | Count | Where |
 |------|------:|-------|
-| Original skills | 25 | `skills/original/` - authored and maintained here |
-| Bundled third-party skills | 0 | none; `skills/third-party/` holds provenance only |
+| Original skills | 42 | `skills/original/` - authored and maintained here |
+| Bundled third-party skills | 91 | `skills/third-party/` - upstream content with provenance |
 | External link-only skills | 250 | referenced by URL; no content copied |
 | Stable-branch links | 205 | `catalog/links/skill-links.txt` |
 | Pinned links | 45 | `catalog/links/pinned-links.txt` |
-| Catalog records | 275 | `catalog/items.json` |
-| System prompts | 12 | `prompts/system/` |
+| Catalog records | 281 | `catalog/items.json` |
+| System prompts | 14 | `prompts/system/` |
 | Personas | 10 | `prompts/personas/` |
 | Image prompts | 4 | `prompts/image/` |
 | Instruction modules | 11 | `instructions/modules/` |
@@ -99,7 +99,7 @@ by `scripts/update-category-index.py` - they are never maintained by hand.
 | Content | Install it? | How |
 |---------|-------------|-----|
 | Original skills | Yes | `scripts/install-skills.ps1` / `scripts/install-skills.sh` |
-| Bundled third-party skills | N/A | none; third-party skills are link-only references |
+| Bundled third-party skills | Yes | Copy the folder from `skills/third-party/` (Android/mobile UI gallery) |
 | External link-only skills | By reference | Open the upstream link and copy it yourself |
 | System prompts, personas | Yes | Copy the Markdown file |
 | Agent rules and profiles | Yes | Copy `AGENTS.md` + `instructions/`, or `AGENTS-combined.md` |
@@ -111,7 +111,7 @@ by `scripts/update-category-index.py` - they are never maintained by hand.
 computers has, described once, so any computer can be brought to the same
 state without duplicating skill content. A computer only writes its own
 evidence file; the shared files are built from all of them. The current
-collection has **118 enabled skills**; `sync/collection.json` is the source of
+collection has **121 enabled skills**; `sync/collection.json` is the source of
 truth.
 
 | File | Purpose |
@@ -200,7 +200,7 @@ is configured in the OpenCode config on each machine
 │   └── workflows/               # skills-tooling.yml, link-check.yml
 ├── catalog/
 │   ├── README.md
-│   ├── items.json               # 275 records: 25 original + 250 link-only
+│   ├── items.json               # 281 records: 31 original + 250 link-only
 │   └── links/
 │       ├── README.md
 │       ├── skill-links.txt      # 205 stable-branch links
@@ -212,13 +212,14 @@ is configured in the OpenCode config on each machine
 │   ├── SAFETY-AND-LICENSES.md   # safety notes and license boundaries
 │   ├── SKILL_SPEC.md            # the skill format specification
 │   ├── THIRD-PARTY-LICENSES.md  # upstream licenses of bundled content
+│   ├── LOCAL-MCP-AND-CONNECTORS.md # local MCP servers and connector sign-in
 │   └── templates/               # project, plan, decisions, handoff, sources
 ├── instructions/
 │   ├── modules/                 # 11 domain rule modules
 │   ├── profiles/                # 9 specialized agent profiles
 │   └── opencode/                # OpenCode integration + project template
 ├── prompts/
-│   ├── system/                  # 12 system prompts
+│   ├── system/                  # 14 system prompts
 │   ├── personas/                # 10 chat personas
 │   └── image/                   # 4 image prompts
 ├── scripts/                     # validators, index generator, link checkers, installers, sync, tests
@@ -234,8 +235,8 @@ is configured in the OpenCode config on each machine
 │   └── README.md                # apply the collection to a computer
 ├── skills/
 │   ├── README.md
-│   ├── original/                # 25 original skills, one folder each
-│   └── third-party/             # provenance and license notes; all skills linked, no bodies
+│   ├── original/                # 31 original skills, one folder each
+│   └── third-party/             # 91 bundled UI/UX skills + provenance and license texts
 ├── AGENTS.md                    # modular rules entry point
 ├── AGENTS-combined.md           # the same rules in one file
 ├── ATTRIBUTION.md               # authorship and license summary
@@ -304,10 +305,14 @@ the single-file `AGENTS-combined.md` - not both in the same project.
 
 | Skill | Purpose |
 |-------|---------|
+| [`accessibility-testing`](skills/original/accessibility-testing/SKILL.md) | Complete guide to accessibility testing for web and mobile — WCAG 2.2 compliance, automated tools (axe, AccessLint, Lighthouse), manual testing with screen readers, mobile accessibility (VoiceOver, TalkBack), and CI/CD integration |
 | [`agent-operating-rules`](skills/original/agent-operating-rules/SKILL.md) | Project operating rules: evidence-first work, root-cause fixes, consent-gated git, coverage checklists, test discipline |
 | [`agent-skill-security-audit`](skills/original/agent-skill-security-audit/SKILL.md) | Audit AI skills/plugins/MCP for prompt injection, perms, exfil, supply-chain |
+| [`android-automation-testing-frameworks`](skills/original/android-automation-testing-frameworks/SKILL.md) | Complete guide to Android automation testing frameworks — Espresso, UIAutomator, Appium, Maestro, Calabash, Selendroid, Nightwatch, and cloud platforms (BrowserStack, Firebase Test Lab) |
 | [`beyond-vibe-coding-autonomous-development`](skills/original/beyond-vibe-coding-autonomous-development/SKILL.md) | AI-era software development: intent-driven workflows, prompting, the 70% problem, review/refinement, prototyping, autonomous ag... |
 | [`book-to-skill`](skills/original/book-to-skill/SKILL.md) | Convert a book or article into a reusable skill using AI and web data |
+| [`ci-cd-ui-test-integration`](skills/original/ci-cd-ui-test-integration/SKILL.md) | Complete CI/CD integration guide for UI testing — GitHub Actions, GitLab CI, Jenkins, Bitrise, Azure DevOps. Covers parallelization, artifact collection, flakiness management, test sharding, and deployment gates |
+| [`cross-platform-ui-testing-strategy`](skills/original/cross-platform-ui-testing-strategy/SKILL.md) | Unified cross-platform UI testing strategy for web, iOS, Android, and desktop. Covers tool selection, shared test architecture, device matrices, cloud platforms, and maintaining parity across platforms |
 | [`detailed-source-rewrite-guide`](skills/original/detailed-source-rewrite-guide/SKILL.md) | Rewrite a source document (e |
 | [`document-editing-general`](skills/original/document-editing-general/SKILL.md) | General-purpose skill for creating, reading, editing and managing documents (markdown, text, code, etc |
 | [`enable-wake-on-lan-and-auto-shutdown-on-network-loss-for-ras`](skills/original/enable-wake-on-lan-and-auto-shutdown-on-network-loss-for-ras/SKILL.md) | Enable Wake-on-LAN and auto-shutdown on network loss for Raspberry Pi |
@@ -318,15 +323,26 @@ the single-file `AGENTS-combined.md` - not both in the same project.
 | [`generate-fresh-ideas`](skills/original/generate-fresh-ideas/SKILL.md) | Remix articles/posts/briefs/notes into 5 distinct content angles (Contrarian, Personal Story, Data, Playbook, What They Missed) |
 | [`get-more-perspectives`](skills/original/get-more-perspectives/SKILL.md) | Stress-test a decision across 5 advisor lenses (Operator, Skeptic, Visionary, Customer, Finance) with vote split and verdict |
 | [`github-code-documentation`](skills/original/github-code-documentation/SKILL.md) | Skill for creating detailed descriptions and high-quality README |
-| [`lenswright`](skills/original/lenswright/SKILL.md) | Operate Lenswright, a local OpenAI-compatible AI server on PC and Android: images, OCR, VLM, audio, FFmpeg, models, jobs |
+| [`lenswright`](skills/original/lenswright/SKILL.md) | Operate Lenswright, an Android-first local OpenAI-compatible AI server: images, OCR, VLM, audio, FFmpeg, models, jobs. The PC desktop build is legacy |
+| [`local-llm-optimization`](skills/original/local-llm-optimization/SKILL.md) | Tune local LLMs: VRAM/KV cache, quantization, GPU offload and prompts without a bigger model |
+| [`low-memory-app-architecture`](skills/original/low-memory-app-architecture/SKILL.md) | Pick a UI stack and cut app RAM, startup time, CPU or size by measurement |
 | [`match-my-writing-style`](skills/original/match-my-writing-style/SKILL.md) | Draft/reply/rewrite in the user's voice by inferring tone, greetings, sign-offs and registers from sent Gmail and Docs |
+| [`mobile-ui-testing-best-practices`](skills/original/mobile-ui-testing-best-practices/SKILL.md) | Comprehensive mobile UI testing best practices for iOS and Android. Covers device fragmentation, screen sizes, dark mode, accessibility, gestures, keyboard, permissions, interruptions, OS versions, RTL, and real device vs emulator strategies |
+| [`pc-hardware-tuning`](skills/original/pc-hardware-tuning/SKILL.md) | Audit-first undervolt, overclock, power-limit and fan tuning with validation and rollback |
 | [`pen-testing`](skills/original/pen-testing/SKILL.md) | Authorized penetration testing: scoping, recon, scanning, controlled testing, reporting |
 | [`prep-for-meetings`](skills/original/prep-for-meetings/SKILL.md) | Prep for a meeting/1:1: scan Calendar, Gmail, Docs, Tasks for what you owe and need to know; deliver a 30-second glance card +... |
 | [`project-security-audit`](skills/original/project-security-audit/SKILL.md) | Security audit for repos: detect stack, run scanners, manual reasoning, structured findings |
 | [`repository-hygiene`](skills/original/repository-hygiene/SKILL.md) | Clean a repository, prepare a commit, remove temporary/generated files and ad-hoc fix scripts |
+| [`skydoves-android-testing-skills-integration`](skills/original/skydoves-android-testing-skills-integration/SKILL.md) | Integration guide for SkyDoves Android Testing Skills (54 skills across 7 sets) into this project. Covers Compose UI testing, fundamentals, JVM tests, instrumentation, platform migration, ADB automation, and Kotlin test tooling |
+| [`system-maintenance-repair`](skills/original/system-maintenance-repair/SKILL.md) | Clean, repair and troubleshoot a Windows PC or Android phone: storage, DISM/SFC, boot/update, BSOD, ADB |
 | [`testing-skills`](skills/original/testing-skills/SKILL.md) | Test skills that enforce discipline, compliance and verification using pressure scenarios and rationalization tables |
 | [`ticktick-tasks`](skills/original/ticktick-tasks/SKILL.md) | Manage TickTick tasks, projects, tags, habits, comments and focus through a connected MCP server |
+| [`ui-testing-tools-selection`](skills/original/ui-testing-tools-selection/SKILL.md) | Select the right UI testing tool using the VISTA framework (Visual coverage, Interface scope, Scripting model, Team model, Architecture for change). Covers ACCELQ, Playwright, Selenium, Cypress, Applitools, Appium, and cloud platforms like BrowserStack |
+| [`ui-ux-design-router`](skills/original/ui-ux-design-router/SKILL.md) | Pick the right UI/UX skill for Android, desktop or web instead of stacking overlapping ones |
 | [`universal-listing-template`](skills/original/universal-listing-template/SKILL.md) | Generate structured lists (TODO lists, inventory, tables) using AI and file operations |
+| [`visual-regression-testing`](skills/original/visual-regression-testing/SKILL.md) | Complete guide to visual regression testing — tools (Percy, Applitools, Chromatic, Playwright built-in), strategies, workflows, CI/CD integration, and best practices for catching UI bugs that functional tests miss |
+| [`web-ui-testing-frameworks`](skills/original/web-ui-testing-frameworks/SKILL.md) | Complete guide to web UI testing frameworks — Playwright, Cypress, Selenium, Puppeteer, NightwatchJS, TestCafe, and visual testing tools (Percy, Applitools). Covers selection, architecture, best practices, and cross-browser strategies |
+| [`windows-performance-diagnostics`](skills/original/windows-performance-diagnostics/SKILL.md) | Gather read-only evidence (processes, startup, drivers, ETW, event logs) before tuning a slow Windows PC |
 | [`write-research-projects`](skills/original/write-research-projects/SKILL.md) | Deep research, academic writing, source verification, hardware/software design, experiments, presentations, multi-AI workflows |
 | [`yfinance-ai`](skills/original/yfinance-ai/SKILL.md) | World-class AI-powered Yahoo Finance integration: 56+ tools for stocks, crypto, forex, commodities and ETFs |
 
@@ -335,14 +351,16 @@ the single-file `AGENTS-combined.md` - not both in the same project.
 | Area | Original skills | Personas, prompts and rules |
 |------|-----------------|----------------------------|
 | **Research** | `write-research-projects`, `detailed-source-rewrite-guide`, `book-to-skill`, `generate-findings-report-from-pipeline-logs` | `orion-researcher` persona; `deep-research-writing-long.md` / `-short.md` prompts; `research-learning` module; `research-agent` profile |
-| **Software engineering** | `beyond-vibe-coding-autonomous-development`, `github-code-documentation`, `document-editing-general`, `enable-wake-on-lan-and-auto-shutdown-on-network-loss-for-ras`, `fix-inconclusive-skills` | `bruno-coder` persona; `coding`, `debugging`, `testing` modules; `coding-agent`, `debugging-agent` profiles |
+| **Software engineering** | `beyond-vibe-coding-autonomous-development`, `github-code-documentation`, `document-editing-general`, `enable-wake-on-lan-and-auto-shutdown-on-network-loss-for-ras`, `fix-inconclusive-skills`, `low-memory-app-architecture` | `bruno-coder` persona; `coding`, `debugging`, `testing` modules; `coding-agent`, `debugging-agent` profiles |
 | **Architecture** | `get-more-perspectives` (trade-off stress tests) | `atlas-architect` persona; `planning` module; `planning-agent` profile |
 | **Critical thinking** | `get-more-perspectives`, `generate-fresh-ideas` | `victor-thinker` persona; `thinking-frameworks` external skill category |
 | **Writing** | `match-my-writing-style`, `detailed-source-rewrite-guide` | `elias-writer` persona |
 | **Decision-making** | `get-more-perspectives`, `focus-my-energy` | `marcus-advisor` persona |
 | **Security and penetration testing** | `pen-testing`, `agent-skill-security-audit`, `project-security-audit` | `security` module |
-| **Frontend / React UI** | `frontend-design-resources` | `frontend` module; `design-taste-frontend` external link |
-| **Local AI server** | `lenswright` | `local-ai-infra` module |
+| **Frontend / UI design** | `frontend-design-resources`, `ui-ux-design-router` | `frontend` module; `design-taste-frontend` external link |
+| **UI Testing & Automation** | `ui-testing-tools-selection`, `web-ui-testing-frameworks`, `mobile-ui-testing-best-practices`, `android-automation-testing-frameworks`, `cross-platform-ui-testing-strategy`, `visual-regression-testing`, `accessibility-testing`, `ci-cd-ui-test-integration`, `skydoves-android-testing-skills-integration` | `testing` module; `frontend-agent` profile; `testing-skills` |
+| **Local AI server** | `lenswright`, `local-llm-optimization` | `local-ai-infra` module |
+| **Hardware and system maintenance** | `pc-hardware-tuning`, `system-maintenance-repair`, `windows-performance-diagnostics` | `engineering-3d`, `local-ai-infra` modules |
 | **Repository upkeep** | `repository-hygiene`, `agent-operating-rules`, `testing-skills`, `fix-inconclusive-skills`, `generate-findings-report-from-pipeline-logs` | `repository-hygiene.md` system prompt |
 
 External link-only skills extend these areas - the `deep-research` link for
@@ -355,8 +373,9 @@ for trading workflows. The complete external list is in
 - **Original skills** use the `SKILL.md` frontmatter convention (`name`,
   `description`, `version`, `author`, `authorship`, `category`). OpenCode reads
   this format directly; the other tested platforms use the routes above.
-- **Third-party skills** are link-only references; no upstream `SKILL.md` body
-  is stored in this repository. Authorship and licenses stay with upstream.
+- **Third-party skills** are either link-only references or the bundled
+  Android/mobile UI/UX gallery in `skills/third-party/`, which keeps its
+  upstream license texts. Authorship and licenses always stay with upstream.
 - **External skills** are URL references only. They are not tested here and may
   target a specific harness.
 - **Personas, system prompts and rule modules** are plain Markdown, consumed as
@@ -375,14 +394,19 @@ Two clearly separated groups. They are never counted as the same thing.
 - Raw URL lists: [catalog/links/](catalog/links/)
 - Generated index of every entry: [docs/CATEGORY_INDEX.md](docs/CATEGORY_INDEX.md)
 
-**No bundled third-party bodies** - the six reverse-engineering skills that
-were once copied from `zhaoxuya520/reverse-skill` and `morluto/rea` are now
-link-only catalog records. `skills/third-party/` keeps provenance and license
-notes only, so upstream authorship and licenses stay with their owners; see
+**Bundled gallery** - 91 Android and mobile UI/UX skills from nine upstream
+projects are stored under `skills/third-party/` with their upstream files
+intact, pinned commits and license texts; see
+[PROVENANCE.md](skills/third-party/PROVENANCE.md) and
 [docs/THIRD-PARTY-LICENSES.md](docs/THIRD-PARTY-LICENSES.md).
 
-| Bundled skill | Upstream |
-|---------------|----------|
+**Formerly bundled, now link-only** - the six reverse-engineering skills that
+were once copied from `zhaoxuya520/reverse-skill` and `morluto/rea` are now
+link-only catalog records; upstream authorship and licenses stay with their
+owners.
+
+| Now link-only skill | Upstream |
+|---------------------|----------|
 | `apk-reverse` | `zhaoxuya520/reverse-skill` |
 | `binary-diff` | `zhaoxuya520/reverse-skill` |
 | `ghidra-reverse` | `zhaoxuya520/reverse-skill` |
@@ -402,8 +426,11 @@ My work and other people's work are never mixed:
   have `author: DracieVajko` and `authorship: original`.
   `scripts/validate-frontmatter.py` fails the build when that is not true, and
   CI runs it on every push.
-- **Third-party skills are link-only.** No upstream `SKILL.md` body is stored
-  here; `skills/third-party/` keeps provenance and license notes only.
+- **Third-party skills stay third-party.** Link-only references live in the
+  catalog; the Android and mobile UI/UX gallery is bundled under
+  `skills/third-party/` with upstream license texts and
+  [`PROVENANCE.md`](skills/third-party/PROVENANCE.md). Nothing is promoted to
+  `skills/original/`.
 - **Every other foreign skill is a link only.** `catalog/items.json` records the
   repository, branch or commit, the path inside the repository, the direct raw
   `SKILL.md` URL and the license when known. No content is copied.
@@ -421,7 +448,8 @@ The full license texts are in
 System prompts in `prompts/system/` - including `opendesign-ui-code-audit.md`
 for UI and code audits, `repository-cleanup-audit.md` for a full repository
 hygiene/quality pass, `security-project-verify.md` for AppSec verification,
-`frontend-design-resources.md` for React/UI sites, and the compact
+`security-audit-hardening.md` for an autonomous security audit and hardening
+run, `frontend-design-resources.md` for React/UI sites, and the compact
 `deep-research-writing-short.md` - chat personas in `prompts/personas/`, and
 image prompts in `prompts/image/`. All plain Markdown - copy them in. The full
 list with links is in the [Complete file index](#complete-file-index); every
@@ -545,7 +573,7 @@ link checks, quality scans and everyday use.
 |---------|---------|
 | Original skills, prompts, personas, rules, docs and scripts | MIT (© 2026 DracieVajko) - [LICENSE](LICENSE) |
 | External skills (link-only) | Upstream licenses; no content copied here |
-| Bundled third-party skills | None - no third-party bodies are stored here |
+| Bundled third-party skills | Upstream licenses (Apache-2.0/MIT); texts in `skills/third-party/_licenses/` |
 
 [ATTRIBUTION.md](ATTRIBUTION.md) records authorship and provenance for every
 item, and [docs/SAFETY-AND-LICENSES.md](docs/SAFETY-AND-LICENSES.md) covers the
@@ -563,13 +591,17 @@ A dedicated Security & AppSec division now lives in this collection:
   SkillEvaluator, Semgrep, Trivy, Gitleaks, OSV-Scanner, Trail of Bits skills,
   Microsoft Security Skills. See `docs/security/TOOLING.md`.
 - SkillSpector OpenCode extension installed globally (`~/.config/opencode/.opencode/`).
-- Third-party skills are link-only; no third-party bodies are stored here.
+- Third-party skills are either bundled with provenance under `skills/third-party/` or link-only.
 
 Reusable verification prompt: `prompts/system/security-project-verify.md`.
+Autonomous audit-and-hardening prompt: `prompts/system/security-audit-hardening.md`.
 
 ## Complete file index
 
-Every tracked file in this repository, with a one-line description. This is
+Every first-party tracked file in this repository, with a one-line description.
+Bundled third-party files stay grouped under
+[`skills/third-party/`](skills/third-party/README.md) with their upstream
+licenses; they are not repeated here. This is
 the authoritative map when reading the repo directly (for example in ChatGPT):
 follow the link, read the `description` in frontmatter or the first heading,
 then read the body. Generated outputs are marked as such.
@@ -584,6 +616,7 @@ then read the body. Generated outputs are marked as such.
 | [`ATTRIBUTION.md`](ATTRIBUTION.md) | Authorship, counts and licensing summary |
 | [`LICENSE`](LICENSE) | Root MIT license for original content |
 | [`SECURITY.md`](SECURITY.md) | Security policy and reporting |
+| [`README.md`](README.md) | This overview, navigation and complete file index |
 
 ### GitHub automation and templates
 
@@ -605,7 +638,7 @@ then read the body. Generated outputs are marked as such.
 |------|------------|
 | [`catalog/README.md`](catalog/README.md) | Catalog structure and counts |
 | [`catalog/links/README.md`](catalog/links/README.md) | Provenance and verification note for URL lists |
-| [`catalog/items.json`](catalog/items.json) | Machine-readable catalog of all 275 skill records |
+| [`catalog/items.json`](catalog/items.json) | Machine-readable catalog of all 281 skill records |
 | [`catalog/links/pinned-links.txt`](catalog/links/pinned-links.txt) | Authoritative pinned commit/release URLs (45) |
 | [`catalog/links/skill-links.txt`](catalog/links/skill-links.txt) | Authoritative stable-branch external URLs (205) |
 
@@ -617,6 +650,8 @@ then read the body. Generated outputs are marked as such.
 | [`docs/CONTRIBUTING.md`](docs/CONTRIBUTING.md) | Contributing Guide |
 | [`docs/HELPFUL-WEBSITES.md`](docs/HELPFUL-WEBSITES.md) | Helpful Websites |
 | [`docs/INSTALL.md`](docs/INSTALL.md) | Installation and Usage |
+| [`docs/LOCAL-MCP-AND-CONNECTORS.md`](docs/LOCAL-MCP-AND-CONNECTORS.md) | Local MCP Servers and Connectors |
+| [`docs/UI-UX-RESOURCES.md`](docs/UI-UX-RESOURCES.md) | UI/UX and Mobile Design Resources |
 | [`docs/security/README.md`](docs/security/README.md) | Security architecture overview |
 | [`docs/SAFETY-AND-LICENSES.md`](docs/SAFETY-AND-LICENSES.md) | Safety and Licenses |
 | [`docs/SKILL_SPEC.md`](docs/SKILL_SPEC.md) | Skill Specification — How to Write Skills |
@@ -700,8 +735,10 @@ then read the body. Generated outputs are marked as such.
 | [`prompts/system/frontend-design-resources.md`](prompts/system/frontend-design-resources.md) | Frontend Design Resources — Helpful Websites |
 | [`prompts/system/general.md`](prompts/system/general.md) | General AI Instructions |
 | [`prompts/system/opendesign-ui-code-audit.md`](prompts/system/opendesign-ui-code-audit.md) | OpenDesign: UI and Code Audit |
+| [`prompts/system/overnight-handoff.md`](prompts/system/overnight-handoff.md) | Overnight Handoff — unattended continuation prompt |
 | [`prompts/system/repository-cleanup-audit.md`](prompts/system/repository-cleanup-audit.md) | Repository Cleanup & Quality Audit |
 | [`prompts/system/repository-hygiene.md`](prompts/system/repository-hygiene.md) | Repository Hygiene |
+| [`prompts/system/security-audit-hardening.md`](prompts/system/security-audit-hardening.md) | Autonomous Application Security Audit & Hardening |
 | [`prompts/system/security-project-verify.md`](prompts/system/security-project-verify.md) | Security Verification Prompt (paste to agent) |
 | [`prompts/system/trading.md`](prompts/system/trading.md) | Algorithmic Trading System Prompt |
 
@@ -740,18 +777,40 @@ then read the body. Generated outputs are marked as such.
 | [`scripts/check_markdown_links.py`](scripts/check_markdown_links.py) | Check that relative Markdown links in the repository point to existing files. |
 | [`scripts/check-sync.py`](scripts/check-sync.py) | Compatibility wrapper for `check_sync.py`. |
 | [`scripts/check_sync.py`](scripts/check_sync.py) | Check that duplicated rule copies have not drifted. |
-| [`scripts/install-skills.ps1`](scripts/install-skills.ps1) | <# |
+| [`scripts/install-skills.ps1`](scripts/install-skills.ps1) | Install or remove the original skills in an OpenCode skills directory (PowerShell). |
 | [`scripts/install-skills.sh`](scripts/install-skills.sh) | Install or remove the original skills in an OpenCode skills directory. |
 | [`scripts/requirements.txt`](scripts/requirements.txt) | Python dependency for validation scripts (PyYAML) |
-| [`scripts/sync-skills.ps1`](scripts/sync-skills.ps1) | Requires -Version 5.1 |
+| [`scripts/sync-skills.ps1`](scripts/sync-skills.ps1) | Install missing collection skills and recreate directory junctions (PowerShell 5.1+). |
 | [`scripts/_shared.py`](scripts/_shared.py) | Shared author, link-file and repository-root constants for the scripts. |
 | [`scripts/test_sync_tools.py`](scripts/test_sync_tools.py) | Unit tests for the sync pipeline helpers and pure functions. |
 | [`scripts/test_script_units.py`](scripts/test_script_units.py) | Unit tests for the skills tooling modules. |
-| [`scripts/test_skills_tooling.py`](scripts/test_skills_tooling.py) | Focused regression tests for the skills tooling: |
+| [`scripts/test_skills_tooling.py`](scripts/test_skills_tooling.py) | Focused regression tests for the skills tooling. |
 | [`scripts/update-category-index.py`](scripts/update-category-index.py) | Compatibility wrapper for `update_category_index.py`. |
-| [`scripts/update_category_index.py`](scripts/update_category_index.py) | Regenerate docs/CATEGORY_INDEX.md from the local original skill tree and the |
+| [`scripts/update_category_index.py`](scripts/update_category_index.py) | Regenerate `docs/CATEGORY_INDEX.md` and the generated count blocks. |
 | [`scripts/validate-frontmatter.py`](scripts/validate-frontmatter.py) | Compatibility wrapper for `validate_frontmatter.py`. |
 | [`scripts/validate_frontmatter.py`](scripts/validate_frontmatter.py) | Validate SKILL.md frontmatter across the collection's skill roots. |
+
+### Original skill support files
+
+| File | What it is |
+|------|------------|
+| [`skills/original/local-llm-optimization/references/inference-tuning.md`](skills/original/local-llm-optimization/references/inference-tuning.md) | Local inference tuning reference (KV cache math, quantization, offload). |
+| [`skills/original/local-llm-optimization/templates/Modelfile`](skills/original/local-llm-optimization/templates/Modelfile) | Ollama Modelfile template for a local assistant. |
+| [`skills/original/local-llm-optimization/templates/system-prompt.md`](skills/original/local-llm-optimization/templates/system-prompt.md) | System prompts for small local models. |
+| [`skills/original/low-memory-app-architecture/references/framework-selection.md`](skills/original/low-memory-app-architecture/references/framework-selection.md) | Desktop and mobile UI framework selection reference. |
+| [`skills/original/low-memory-app-architecture/scripts/measure-process.ps1`](skills/original/low-memory-app-architecture/scripts/measure-process.ps1) | Read-only process memory/CPU sampler. |
+| [`skills/original/pc-hardware-tuning/references/app-usage.md`](skills/original/pc-hardware-tuning/references/app-usage.md) | Per-app tuning usage and rollback notes. |
+| [`skills/original/pc-hardware-tuning/references/optimization-rules.md`](skills/original/pc-hardware-tuning/references/optimization-rules.md) | Optimization rules, capability matrix and tuning playbooks. |
+| [`skills/original/pc-hardware-tuning/references/tool-matrix.md`](skills/original/pc-hardware-tuning/references/tool-matrix.md) | Hardware monitoring and tuning tool matrix. |
+| [`skills/original/pc-hardware-tuning/scripts/hardware-inventory.ps1`](skills/original/pc-hardware-tuning/scripts/hardware-inventory.ps1) | Read-only hardware and system inventory. |
+| [`skills/original/system-maintenance-repair/references/android-maintenance.md`](skills/original/system-maintenance-repair/references/android-maintenance.md) | Android maintenance reference. |
+| [`skills/original/system-maintenance-repair/references/windows-repair.md`](skills/original/system-maintenance-repair/references/windows-repair.md) | Windows repair reference. |
+| [`skills/original/system-maintenance-repair/scripts/windows-health-check.ps1`](skills/original/system-maintenance-repair/scripts/windows-health-check.ps1) | Read-only Windows health report. |
+| [`skills/original/system-maintenance-repair/scripts/windows-safe-cleanup.ps1`](skills/original/system-maintenance-repair/scripts/windows-safe-cleanup.ps1) | Conservative Windows cache/temp cleanup with a dry run by default. |
+| [`skills/original/ui-ux-design-router/references/android-ui-skills.md`](skills/original/ui-ux-design-router/references/android-ui-skills.md) | Android UI/UX skill map. |
+| [`skills/original/ui-ux-design-router/references/desktop-web-ui-skills.md`](skills/original/ui-ux-design-router/references/desktop-web-ui-skills.md) | Desktop and web UI/UX skill map. |
+| [`skills/original/ui-ux-design-router/references/shared-craft-skills.md`](skills/original/ui-ux-design-router/references/shared-craft-skills.md) | Shared motion, visual quality, accessibility and writing skill map. |
+| [`skills/original/windows-performance-diagnostics/scripts/collect-baseline.ps1`](skills/original/windows-performance-diagnostics/scripts/collect-baseline.ps1) | Read-only Windows performance baseline collector. |
 
 ### Skills index and third-party provenance
 
