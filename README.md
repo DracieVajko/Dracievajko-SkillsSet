@@ -80,7 +80,7 @@ by `scripts/update-category-index.py` - they are never maintained by hand.
 
 | What | Count | Where |
 |------|------:|-------|
-| Original skills | 33 | `skills/original/` - authored and maintained here |
+| Original skills | 34 | `skills/original/` - authored and maintained here |
 | Bundled third-party skills | 100 | `skills/third-party/` - upstream content with provenance |
 | External link-only skills | 250 | referenced by URL; no content copied |
 | Stable-branch links | 205 | `catalog/links/skill-links.txt` |
@@ -330,6 +330,7 @@ the single-file `AGENTS-combined.md` - not both in the same project.
 | [`mobile-ui-testing-best-practices`](skills/third-party/mobile-ui-testing-best-practices/SKILL.md) | Comprehensive mobile UI testing best practices for iOS and Android. Covers device fragmentation, screen sizes, dark mode, accessibility, gestures, keyboard, permissions, interruptions, OS versions, RTL, and real device vs emulator strategies |
 | [`pc-hardware-tuning`](skills/original/pc-hardware-tuning/SKILL.md) | Audit-first undervolt, overclock, power-limit and fan tuning with validation and rollback |
 | [`pen-testing`](skills/original/pen-testing/SKILL.md) | Authorized penetration testing: scoping, recon, scanning, controlled testing, reporting |
+| [`webapp-security-testing-stack`](skills/original/webapp-security-testing-stack/SKILL.md) | Layered web app security testing stack: XBOW + PentestGPT (offensive) with HAProxy + CrowdSec + OWASP CRS (defensive WAF/IPS) |
 | [`prep-for-meetings`](skills/original/prep-for-meetings/SKILL.md) | Prep for a meeting/1:1: scan Calendar, Gmail, Docs, Tasks for what you owe and need to know; deliver a 30-second glance card +... |
 | [`project-security-audit`](skills/original/project-security-audit/SKILL.md) | Security audit for repos: detect stack, run scanners, manual reasoning, structured findings |
 | [`repository-hygiene`](skills/original/repository-hygiene/SKILL.md) | Clean a repository, prepare a commit, remove temporary/generated files and ad-hoc fix scripts |
@@ -356,7 +357,7 @@ the single-file `AGENTS-combined.md` - not both in the same project.
 | **Critical thinking** | `get-more-perspectives`, `generate-fresh-ideas` | `victor-thinker` persona; `thinking-frameworks` external skill category |
 | **Writing** | `match-my-writing-style`, `detailed-source-rewrite-guide` | `elias-writer` persona |
 | **Decision-making** | `get-more-perspectives`, `focus-my-energy` | `marcus-advisor` persona |
-| **Security and penetration testing** | `pen-testing`, `agent-skill-security-audit`, `project-security-audit` | `security` module |
+| **Security and penetration testing** | `pen-testing`, `agent-skill-security-audit`, `project-security-audit`, `webapp-security-testing-stack` | `security` module |
 | **Frontend / UI design** | `frontend-design-resources`, `ui-ux-design-router` | `frontend` module; `design-taste-frontend` external link |
 | **UI Testing & Automation** | `ui-testing-tools-selection`, `web-ui-testing-frameworks`, `mobile-ui-testing-best-practices`, `android-automation-testing-frameworks`, `cross-platform-ui-testing-strategy`, `visual-regression-testing`, `accessibility-testing`, `ci-cd-ui-test-integration`, `skydoves-android-testing-skills-integration` | `testing` module; `frontend-agent` profile; `testing-skills` |
 | **Local AI server** | `lenswright`, `local-llm-optimization` | `local-ai-infra` module |
