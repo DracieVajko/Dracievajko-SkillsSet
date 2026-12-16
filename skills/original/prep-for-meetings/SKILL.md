@@ -1,6 +1,6 @@
 ---
 name: prep-for-meetings
-description: "Prep for a meeting/1:1: scan Calendar, Gmail, Docs, Tasks for what you owe and need to know; deliver a 30-second glance card + TL;DR (Must Do, Must Know, Watch Out). Not for booking, task triage, drafting or decision panels."
+description: "Prep a meeting or 1:1 from Calendar, Gmail, Docs and Tasks: a glance card plus TL;DR (Must Do, Must Know, Watch Out). Not for booking or drafting."
 version: 1.1.0
 author: DracieVajko
 tags: [meetings, prep, workspace, calendar]

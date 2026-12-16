@@ -16,7 +16,7 @@ The files in `project-template/agent-rules/` are self-contained copies of
 
 ## Skills
 
-This repository bundles **25** original skills under `skills/original/`.
+This repository bundles **31** original skills under `skills/original/`.
 For agents with repository access only (no installer), open the relevant
 `SKILL.md` and follow its body. The task-to-skill table is
 [`skills/AGENT-NAVIGATION.md`](../../skills/AGENT-NAVIGATION.md).
@@ -35,7 +35,7 @@ For agents with repository access only (no installer), open the relevant
 - [`generate-fresh-ideas`](../../skills/original/generate-fresh-ideas/SKILL.md) - Remix articles/posts/briefs/notes into 5 distinct content angles (Contrarian, Personal Story, Data, Playbook, What Th...
 - [`get-more-perspectives`](../../skills/original/get-more-perspectives/SKILL.md) - Stress-test a decision across 5 advisor lenses (Operator, Skeptic, Visionary, Customer, Finance) with vote split and...
 - [`github-code-documentation`](../../skills/original/github-code-documentation/SKILL.md) - Skill for creating detailed descriptions and high-quality README
-- [`lenswright`](../../skills/original/lenswright/SKILL.md) - Operate Lenswright, a local OpenAI-compatible AI server on PC and Android: images, OCR, VLM, audio, FFmpeg, models, jobs
+- [`lenswright`](../../skills/original/lenswright/SKILL.md) - Operate Lenswright, an Android-first local OpenAI-compatible AI server: images, OCR, VLM, audio, FFmpeg, models, jobs. The PC desktop build is legacy
 - [`match-my-writing-style`](../../skills/original/match-my-writing-style/SKILL.md) - Draft/reply/rewrite in the user's voice by inferring tone, greetings, sign-offs and registers from sent Gmail and Docs
 - [`pen-testing`](../../skills/original/pen-testing/SKILL.md) - Authorized penetration testing: scoping, recon, scanning, controlled testing, reporting
 - [`prep-for-meetings`](../../skills/original/prep-for-meetings/SKILL.md) - Prep for a meeting/1:1: scan Calendar, Gmail, Docs, Tasks for what you owe and need to know; deliver a 30-second glan...
@@ -47,13 +47,14 @@ For agents with repository access only (no installer), open the relevant
 - [`write-research-projects`](../../skills/original/write-research-projects/SKILL.md) - Deep research, academic writing, source verification, hardware/software design, experiments, presentations, multi-AI...
 - [`yfinance-ai`](../../skills/original/yfinance-ai/SKILL.md) - World-class AI-powered Yahoo Finance integration: 56+ tools for stocks, crypto, forex, commodities and ETFs
 
-External skills are links only; use the catalog and the generated index:
+External link-only skills are references; the bundled third-party gallery is
+in `skills/third-party/`. Use the catalog and the generated index:
 
 - [`catalog/links/`](../../catalog/links/)
 - [`docs/CATEGORY_INDEX.md`](../../docs/CATEGORY_INDEX.md)
 - [`skills/third-party/README.md`](../../skills/third-party/README.md)
 
-No upstream skill implementation is installed by this repository. If you want to
+No link-only upstream skill is installed by this repository. If you want to
 use an external skill, install it from its original repository and keep the
 complete upstream folder, including dependencies. Do not install different
 skills with the same `name` without resolving the collision.

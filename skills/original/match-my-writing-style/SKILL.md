@@ -1,6 +1,6 @@
 ---
 name: match-my-writing-style
-description: "Draft/reply/rewrite in the user's voice by inferring tone, greetings, sign-offs and registers from sent Gmail and Docs. Also builds a Voice Card. Not for Q&A, code, translation, remixes or meeting briefs."
+description: "Draft, reply or rewrite in your voice by inferring tone and sign-offs from sent Gmail and Docs; also builds a Voice Card. Not for code or translation."
 version: 1.1.0
 author: DracieVajko
 tags: [writing, voice, email, style, workspace]

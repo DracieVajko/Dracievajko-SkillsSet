@@ -170,13 +170,30 @@ foreach ($skill in $data.skills) {
                 & git -C $cloneDir sparse-checkout init --cone 2>$null | Out-Null
                 & git -C $cloneDir sparse-checkout set $skill.source.path 2>$null | Out-Null
             }
-            & git -C $cloneDir checkout --quiet $skill.source.ref 2>$null | Out-Null
-            if ($LASTEXITCODE -ne 0) {
-                & git -C $cloneDir checkout --quiet 2>$null | Out-Null
+            $checkoutOk = $false
+            try {
+                & git -C $cloneDir checkout --quiet $skill.source.ref 2>$null | Out-Null
+                $checkoutOk = ($LASTEXITCODE -eq 0)
+            }
+            catch {
+                # Native git stderr is a terminating error under $ErrorActionPreference=Stop.
+                $checkoutOk = $false
+            }
+            if (-not $checkoutOk) {
+                try {
+                    & git -C $cloneDir checkout --quiet 2>$null | Out-Null
+                    $checkoutOk = ($LASTEXITCODE -eq 0)
+                }
+                catch {
+                    $checkoutOk = $false
+                }
             }
             $sourceDir = if ($isRootSkill) { $cloneDir } else { Join-Path $cloneDir ($skill.source.path -replace '/', '\') }
-            if (-not (Test-Path -LiteralPath $sourceDir -PathType Container)) {
-                throw "upstream folder not found after checkout: $($skill.source.repo)/$($skill.source.path)"
+            $needsExport = (-not $isRootSkill) -and (
+                (-not $checkoutOk) -or (-not (Test-Path -LiteralPath $sourceDir -PathType Container))
+            )
+            if ($isRootSkill -and -not $checkoutOk) {
+                throw "git checkout failed for $($skill.source.repo)"
             }
             if ($exists) { Backup-Skill $dest $name; Remove-SkillPath $dest }
             if ($isRootSkill) {
@@ -184,7 +201,16 @@ foreach ($skill in $data.skills) {
                 Get-ChildItem -LiteralPath $sourceDir -Force |
                     Where-Object { $_.Name -notin @('.git', 'node_modules') } |
                     Copy-Item -Destination $dest -Recurse -Force
-            } else {
+            }
+            elseif ($needsExport) {
+                # A path that is invalid on Windows (for example a file name with
+                # a double quote) makes git checkout fail for the whole clone,
+                # even when sparse-checkout only wants another folder. Export
+                # just the requested folder from the object database instead.
+                Write-Host "  checkout incomplete; exporting $($skill.source.path) from git objects"
+                & (Join-Path $PSScriptRoot 'git-export-path.ps1') -CloneDir $cloneDir -Ref $skill.source.ref -Path $skill.source.path -Destination $dest
+            }
+            else {
                 Copy-Item -LiteralPath $sourceDir -Destination $dest -Recurse -Force -Exclude 'node_modules'
             }
         }

@@ -1,6 +1,6 @@
 ---
 name: generate-fresh-ideas
-description: "Remix articles/posts/briefs/notes into 5 distinct content angles (Contrarian, Personal Story, Data, Playbook, What They Missed). Not for summaries, voice drafting, decision panels or meeting briefs."
+description: "Remix articles, posts, briefs or notes into 5 content angles: Contrarian, Personal Story, Data, Playbook, What They Missed. Not for summaries or drafting."
 version: 1.1.0
 author: DracieVajko
 tags: [content, ideas, creativity, remix, workspace]

@@ -28,7 +28,7 @@ plugin or MCP server as part of the audit.
 - MCP server definitions and their permissions.
 - Plugin configuration and dependency installation steps.
 - Arbitrary code execution and obfuscated content.
-- Instructions that bypass security controls or claim capabilities the tools
+- Instructions that circumvent security controls or claim capabilities the tools
   do not provide.
 - Provenance, license and attribution.
 
@@ -52,7 +52,8 @@ plugin or MCP server as part of the audit.
 ## Specific checks for agent security
 
 - Prompt injection in skill text or fetched content.
-- Instructions to ignore safety rules or exfiltrate data.
+- Instructions that ask the agent to disregard safety constraints or exfiltrate
+  data.
 - Unbounded shell or filesystem access.
 - Network calls to unknown endpoints.
 - Secrets or credentials referenced or embedded.

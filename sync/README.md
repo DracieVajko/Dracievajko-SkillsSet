@@ -2,8 +2,9 @@
 
 `sync/` is one collection for every computer, not one collection per machine.
 A skill is installed once from its source on each computer, and the other
-agents see it through a Windows directory junction. No third-party content is
-copied into this repository.
+agents see it through a Windows directory junction. Third-party content is
+either installed from upstream or bundled under `skills/third-party/` with its
+license; it is never relabeled as original.
 
 A computer only writes its own evidence file, `machines/<machineId>.json`.
 The shared files are built from all evidence files, so two computers cannot

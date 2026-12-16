@@ -58,7 +58,7 @@ prototype→production; autonomous background agents; team AI workflows.
 
 Vibe coding replacing judgment; accepting unread output; skipping intent/spec;
 letting AI pick architecture by default; no test strategy; agents without
-guardrails; ignoring IP/licensing; no rollback; skill atrophy.
+safety boundaries; ignoring IP/licensing; no rollback; skill atrophy.
 
 ## Verify
 
