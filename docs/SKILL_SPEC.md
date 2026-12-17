@@ -209,10 +209,11 @@ Before submitting a skill, verify:
 
 ## External Skills
 
-External skills are references only and are not copied into this repository,
-except for six reverse-engineering skills deliberately bundled under
-`skills/third-party/` (from `zhaoxuya520/reverse-skill` and `morluto/rea`).
-To add a regular external reference:
+External skills are references only and are not copied into this repository.
+Bundled third-party skills are managed separately under `skills/third-party/`
+with provenance and upstream licenses (see `skills/third-party/PROVENANCE.md`);
+the six former reverse-engineering copies from `zhaoxuya520/reverse-skill` and
+`morluto/rea` are now link-only. To add a regular external reference:
 
 1. Add the direct raw URL to `catalog/links/skill-links.txt` or
    `catalog/links/pinned-links.txt`.

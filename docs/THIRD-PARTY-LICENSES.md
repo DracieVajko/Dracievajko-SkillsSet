@@ -7,16 +7,18 @@ interchangeable, and this page records the licensing position of each.
 |---------------|----------------|-----------|
 | **Original content** | `skills/original/`, `prompts/`, `instructions/`, `docs/`, `scripts/`, `catalog/` | MIT, © 2026 DracieVajko - see the root [LICENSE](../LICENSE) |
 | **External content referenced by URL** | `catalog/links/*.txt`, `catalog/items.json` (250 `link-only` records) | Upstream licenses apply. No content is copied into this repository. |
-| **Third-party content bundled** | `skills/third-party/` (91 Android and mobile UI/UX skills) | Upstream Apache-2.0 or MIT; full texts in `skills/third-party/_licenses/` |
+| **Third-party content bundled** | `skills/third-party/` (100 skills: 91 from nine upstream projects plus 9 research-based testing guides) | Upstream Apache-2.0 or MIT for the 91 upstream skills; texts in `skills/third-party/_licenses/`. The 9 research-based guides are covered by the root MIT license. |
 
 Third-party work is always labeled third-party. It is never placed in
 `skills/original/`, and its upstream `name` and author fields are left intact.
 
 ## Bundled third-party skills
 
-91 skills from nine upstream projects are bundled under `skills/third-party/`.
+100 skills are bundled under `skills/third-party/`: 91 from nine upstream
+projects, plus nine research-based UI testing guides authored in this
+repository (`author: research-based`, no upstream repository).
 The upstream repository, pinned commit, license and per-skill mapping for every
-copy are recorded in
+upstream copy are recorded in
 [`skills/third-party/PROVENANCE.md`](../skills/third-party/PROVENANCE.md).
 
 | Upstream project | License | Skills |
@@ -30,6 +32,20 @@ copy are recorded in
 | [jakubkrehel/skills](https://github.com/jakubkrehel/skills) | MIT | `better-accessibility`, `better-colors`, `better-interface`, `better-layout`, `better-motion`, `better-typography`, `better-ui`, `better-writing`, `break`, `build-design`, `explain-interface`, `interface-review`, `state-machine`, `variant` |
 | [emilkowalski/skills](https://github.com/emilkowalski/skills) | MIT | `animate`, `animation-performance`, `animation-vocabulary`, `apple-design`, `choreograph`, `emil-design-eng`, `fix-layout-shift`, `gestures`, `improve-animations`, `mobile-native`, `prototype`, `review-animations` |
 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | MIT | `brand`, `design`, `ui-ux-pro-max` |
+
+### Research-based testing guides
+
+These nine skills are authored in this repository (commit `3d60ebf`) from
+public documentation; their frontmatter declares `author: research-based` and
+they have no upstream repository or separate license file. They live in
+`skills/third-party/` because the original-skill validator only accepts the
+repository author there:
+
+`accessibility-testing`, `android-automation-testing-frameworks`,
+`ci-cd-ui-test-integration`, `cross-platform-ui-testing-strategy`,
+`mobile-ui-testing-best-practices`, `skydoves-android-testing-skills-integration`,
+`ui-testing-tools-selection`, `visual-regression-testing`,
+`web-ui-testing-frameworks`.
 
 No functional content was changed. The skills are installed as real folders in
 `~/.config/opencode/skills/` and mirrored into `~/.agents/skills/` as Windows

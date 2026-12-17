@@ -1,8 +1,10 @@
 # Contributing Guide
 
-This repository contains original skills and links to external skills. Six
-reverse-engineering skills are additionally bundled as local copies under
-`skills/third-party/` (from `zhaoxuya520/reverse-skill` and `morluto/rea`).
+This repository contains original skills and links to external skills.
+Bundled third-party skills live under `skills/third-party/`: 91 skills from
+nine upstream projects (pinned commits and licenses in
+`skills/third-party/PROVENANCE.md`) plus nine research-based UI testing guides;
+the six former reverse-engineering copies are now link-only.
 
 ## Add an Original Skill
 
@@ -10,17 +12,24 @@ reverse-engineering skills are additionally bundled as local copies under
 2. Follow the [Skill Specification](SKILL_SPEC.md); start from the copy-ready
    skeleton in [`templates/SKILL-TEMPLATE.md`](templates/SKILL-TEMPLATE.md).
 3. Use imperative language, explicit triggers and concrete examples.
-4. Validate and regenerate the index:
+4. Add an `authorship: original` record for the skill to `catalog/items.json`
+   (copy an existing original record and keep `name`, `category` and paths in
+   sync with the frontmatter).
+5. Update the skill indexes (`AGENTS.md`, `skills/README.md`,
+   `skills/AGENT-NAVIGATION.md`, `ATTRIBUTION.md`, `README.md`) and add the
+   skill to `sync/collection.json` if it should be installed by the collection.
+6. Validate and regenerate the index:
 
 ```bash
 python scripts/validate-frontmatter.py
 python scripts/check-sync.py
 python scripts/update-category-index.py
 python scripts/check-markdown-links.py
+python sync/build-collection.py --check
 python -m unittest discover -s scripts -p "test_*.py"
 ```
 
-5. Open a pull request with the skill purpose, triggers and verification done.
+7. Open a pull request with the skill purpose, triggers and verification done.
 
 ## Add an External Skill Link
 

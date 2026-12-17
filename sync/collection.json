@@ -389,6 +389,7 @@
       "visual-design-foundations",
       "wear-compose-m3",
       "wear-widgets",
+      "webapp-security-testing-stack",
       "windows-performance-diagnostics"
     ],
     "randall": []
@@ -8340,6 +8341,41 @@
       "sha256": {
         "dracievajko": "81c5002c6643b0de7b8710b00e7a9038daa6fb9b68d59870ee6adb12da8d10f8",
         "randall": "81c5002c6643b0de7b8710b00e7a9038daa6fb9b68d59870ee6adb12da8d10f8"
+      },
+      "drift": false,
+      "needsNodeModules": false
+    },
+    {
+      "name": "webapp-security-testing-stack",
+      "enabled": true,
+      "disabledReason": "",
+      "authorship": "original",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/original/webapp-security-testing-stack"
+      },
+      "author": "DracieVajko",
+      "license": "",
+      "install": {
+        "method": "repository-copy",
+        "root": "opencode",
+        "target": "~/.config/opencode/skills"
+      },
+      "harnesses": [
+        "opencode",
+        "agents",
+        "cindy",
+        "claude",
+        "pi",
+        "qwen"
+      ],
+      "machines": [
+        "randall"
+      ],
+      "sha256": {
+        "randall": "1442ba4da28f169b91908f2af8e3c82b36d6c5c8a99f0d07de57de8a378e940e"
       },
       "drift": false,
       "needsNodeModules": false

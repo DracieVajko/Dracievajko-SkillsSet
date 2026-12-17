@@ -38,6 +38,7 @@ follow the body. The body is the operating procedure, not marketing text.
 | Remix source material into creative angles | [`generate-fresh-ideas`](original/generate-fresh-ideas/SKILL.md) |
 | Stress-test a decision with five advisor lenses | [`get-more-perspectives`](original/get-more-perspectives/SKILL.md) |
 | Write a README or detailed technical documentation | [`github-code-documentation`](original/github-code-documentation/SKILL.md) |
+| Create individual calendar events from an earnings dates list | [`create-individual-calendar-events-from-earnings-dates-list`](original/create-individual-calendar-events-from-earnings-dates-list/SKILL.md) |
 | Operate the Android-first Lenswright AI server (images, OCR, VLM, audio) | [`lenswright`](original/lenswright/SKILL.md) |
 | Tune or speed up a local LLM (VRAM, quant, offload, prompts) | [`local-llm-optimization`](original/local-llm-optimization/SKILL.md) |
 | Choose a UI stack / cut app RAM, startup, CPU or size | [`low-memory-app-architecture`](original/low-memory-app-architecture/SKILL.md) |
@@ -48,12 +49,14 @@ follow the body. The body is the operating procedure, not marketing text.
 | Audit a repository with scanners and manual reasoning | [`project-security-audit`](original/project-security-audit/SKILL.md) |
 | Clean a repository, prepare a commit | [`repository-hygiene`](original/repository-hygiene/SKILL.md) |
 | Clean/repair a PC or phone: storage, DISM/SFC, BSOD, Android debloat | [`system-maintenance-repair`](original/system-maintenance-repair/SKILL.md) |
+| Format content for Synology DS Note / Note Station | [`ds-note-formatter`](original/ds-note-formatter/SKILL.md) |
 | Test a discipline/compliance/verification skill | [`testing-skills`](original/testing-skills/SKILL.md) |
 | Manage TickTick tasks via MCP | [`ticktick-tasks`](original/ticktick-tasks/SKILL.md) |
 | Generate a structured TODO/inventory/table list | [`universal-listing-template`](original/universal-listing-template/SKILL.md) |
 | Pick the right UI/UX skill for Android, desktop or web | [`ui-ux-design-router`](original/ui-ux-design-router/SKILL.md) |
 | Deep research, academic writing, source verification | [`write-research-projects`](original/write-research-projects/SKILL.md) |
 | Diagnose a slow Windows PC with read-only evidence | [`windows-performance-diagnostics`](original/windows-performance-diagnostics/SKILL.md) |
+| Authorized web app security testing stack (offensive + WAF) | [`webapp-security-testing-stack`](original/webapp-security-testing-stack/SKILL.md) |
 | Yahoo Finance data: stocks, crypto, forex, commodities, ETFs | [`yfinance-ai`](original/yfinance-ai/SKILL.md) |
 
 ## All authored skills (descriptions from frontmatter)
@@ -64,8 +67,10 @@ follow the body. The body is the operating procedure, not marketing text.
 | `agent-skill-security-audit` | `security` | Audit AI skills/plugins/MCP for prompt injection, perms, exfil, supply-chain. Static only. | [`SKILL.md`](original/agent-skill-security-audit/SKILL.md) |
 | `beyond-vibe-coding-autonomous-development` | `development` | AI-era software development: intent-driven workflows, prompting, the 70% problem, review/refinement, prototyping, autonomous agents, production readiness. | [`SKILL.md`](original/beyond-vibe-coding-autonomous-development/SKILL.md) |
 | `book-to-skill` | `knowledge` | Convert a book or article into a reusable skill using AI and web data. | [`SKILL.md`](original/book-to-skill/SKILL.md) |
+| `create-individual-calendar-events-from-earnings-dates-list` | `productivity` | Create individual calendar events from an earnings dates list, one event per ticker with company name and reminder. | [`SKILL.md`](original/create-individual-calendar-events-from-earnings-dates-list/SKILL.md) |
 | `detailed-source-rewrite-guide` | `documents` | Rewrite a source document (e.g., article, research paper) into a structured, step-by-step guide using AI. | [`SKILL.md`](original/detailed-source-rewrite-guide/SKILL.md) |
 | `document-editing-general` | `development` | General-purpose skill for creating, reading, editing and managing documents (markdown, text, code, etc.) in an editor panel. | [`SKILL.md`](original/document-editing-general/SKILL.md) |
+| `ds-note-formatter` | `productivity` | Format content for Synology DS Note / Note Station so it pastes cleanly and preserves structure, readability and checklist usability. | [`SKILL.md`](original/ds-note-formatter/SKILL.md) |
 | `enable-wake-on-lan-and-auto-shutdown-on-network-loss-for-ras` | `engineering-3d` | Enable Wake-on-LAN and auto-shutdown on network loss for Raspberry Pi. | [`SKILL.md`](original/enable-wake-on-lan-and-auto-shutdown-on-network-loss-for-ras/SKILL.md) |
 | `fix-inconclusive-skills` | `development` | Identify and fix skills marked as inconclusive due to missing tools or other issues. | [`SKILL.md`](original/fix-inconclusive-skills/SKILL.md) |
 | `focus-my-energy` | `productivity` | Prioritize tasks by cognitive demand and recommend one action matched to current energy. Use when asked what to do next, tired/overwhelmed, or setting an energy profile. Not for scheduling, medical advice, meeting briefs, decision panels or drafting. | [`SKILL.md`](original/focus-my-energy/SKILL.md) |
@@ -88,6 +93,7 @@ follow the body. The body is the operating procedure, not marketing text.
 | `ticktick-tasks` | `productivity` | Manage TickTick tasks, projects, tags, habits, comments and focus through a connected MCP server. | [`SKILL.md`](original/ticktick-tasks/SKILL.md) |
 | `ui-ux-design-router` | `design` | Use when starting any UI/UX task on Android, desktop or web to pick the right design, motion, accessibility and review skills instead of stacking overlapping ones. | [`SKILL.md`](original/ui-ux-design-router/SKILL.md) |
 | `universal-listing-template` | `productivity` | Generate structured lists (TODO lists, inventory, tables) using AI and file operations. | [`SKILL.md`](original/universal-listing-template/SKILL.md) |
+| `webapp-security-testing-stack` | `security` | Authorized web app security testing stack - XBOW + PentestGPT offensive testing with HAProxy, CrowdSec and OWASP CRS WAF defense-in-depth. | [`SKILL.md`](original/webapp-security-testing-stack/SKILL.md) |
 | `windows-performance-diagnostics` | `development` | Use when Windows is slow, laggy, stuttering or high on RAM, CPU or disk. Gather read-only evidence from processes, startup, drivers, ETW and event logs before changing anything. | [`SKILL.md`](original/windows-performance-diagnostics/SKILL.md) |
 | `write-research-projects` | `writing-docs` | Deep research, academic writing, source verification, hardware/software design, experiments, presentations, multi-AI workflows. | [`SKILL.md`](original/write-research-projects/SKILL.md) |
 | `yfinance-ai` | `investing` | World-class AI-powered Yahoo Finance integration: 56+ tools for stocks, crypto, forex, commodities and ETFs. | [`SKILL.md`](original/yfinance-ai/SKILL.md) |
@@ -96,9 +102,9 @@ follow the body. The body is the operating procedure, not marketing text.
 
 `AGENTS.md`, `skills/README.md`, `ATTRIBUTION.md`, `README.md`,
 `catalog/README.md` and `instructions/opencode/README.md` must agree with the
-frontmatter descriptions and the 31/250/281 catalog counts. When adding or
+frontmatter descriptions and the 34/250/284 catalog counts. When adding or
 removing an authored skill: update this file plus those indexes, then run
 `python scripts/update-category-index.py`, `python sync/build-collection.py`,
 `python scripts/test_skills_tooling.py` and `python scripts/check-markdown-links.py`.
 
-Generated from 31 `skills/original/*/SKILL.md` frontmatter blocks.
+Generated from 34 `skills/original/*/SKILL.md` frontmatter blocks.

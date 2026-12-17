@@ -91,7 +91,7 @@ Keep the report proportional to the task.
 
 ## Available Skills
 
-The repository contains **31** locally authored skills under `skills/original/`.
+The repository contains **34** locally authored skills under `skills/original/`.
 Cloning the repository does not install them automatically. An agent with only
 repository access (for example ChatGPT) does **not** need an install: open the
 relevant `SKILL.md`, read its frontmatter `description`, then read and follow the
@@ -102,13 +102,15 @@ To install locally, copy the folders into the agent's skill directory, or run
 Linux/macOS. External link-only skills stay references; the bundled
 third-party gallery in `skills/third-party/` keeps its upstream licenses.
 
-### Local Skills (31)
+### Local Skills (34)
 - `agent-operating-rules` — evidence-first work, consent-gated git, verification
 - `agent-skill-security-audit` — static audit of skills/plugins/MCP for injection, permissions and exfiltration
 - `beyond-vibe-coding-autonomous-development` — AI-era software development: intent, prompts, 70% problem, review, prototyping
 - `book-to-skill` — convert a book or article into a reusable skill
+- `create-individual-calendar-events-from-earnings-dates-list` — create individual calendar events from an earnings dates list, one per ticker with company name and reminder
 - `detailed-source-rewrite-guide` — rewrite a source into a structured step-by-step guide
 - `document-editing-general` — create/read/edit documents in an editor panel
+- `ds-note-formatter` — format content for Synology DS Note / Note Station cleanly with structure and checklists
 - `enable-wake-on-lan-and-auto-shutdown-on-network-loss-for-ras` — Raspberry Pi Wake-on-LAN and auto-shutdown
 - `fix-inconclusive-skills` — fix skills marked inconclusive due to missing tools
 - `focus-my-energy` — prioritize by cognitive demand and current energy
@@ -131,6 +133,7 @@ third-party gallery in `skills/third-party/` keeps its upstream licenses.
 - `ticktick-tasks` — TickTick tasks via MCP
 - `ui-ux-design-router` — pick complementary UI/UX skills for Android, desktop or web
 - `universal-listing-template` — structured TODO/inventory/table lists
+- `webapp-security-testing-stack` — authorized web app security testing stack (XBOW + PentestGPT + HAProxy/CrowdSec/OWASP CRS)
 - `windows-performance-diagnostics` — read-only evidence workflow for a slow Windows PC
 - `write-research-projects` — deep research, academic writing, source verification
 - `yfinance-ai` — Yahoo Finance data (stocks, crypto, forex, commodities, ETFs)
@@ -201,16 +204,18 @@ Additional system prompts available in `prompts/system/`:
 - `coding.md` — Concise coding assistant
 - `combined-personas.md` — Dynamic multi-persona system prompt (Jayce coordinator
   + Orion/Victor/Elias/Atlas/Adrian/Marcus) with evidence-first directives
-- `deep-research-writing-long.md` — Self-contained deep-research & long-form writing workflow
-- `deep-research-writing-short.md` — Short companion prompt (≤1500 chars) for the same workflow
+- `deep-research-writing-long.md` — Self-contained deep-research & long-form writing workflow (includes a compact mode)
+- `desloppify-quality-loop.md` — Install and run desloppify, then work the fix/resolve loop until the strict score stops improving
+- `full-testing-security-execution.md` — Long-form execution prompt for a complete UI testing + security testing pass
 - `frontend-design-resources.md` — Frontend design reference sites for React UI
 - `general.md` — General expert consultant behavior
 - `opendesign-ui-code-audit.md` — UI and code audit for OpenDesign projects
+- `overnight-handoff.md` — Unattended continuation and handoff prompt
 - `repository-cleanup-audit.md` — Full repository audit, cleanup and quality pass
 - `repository-hygiene.md` — Repository cleanup and Git hygiene
-- `security-project-verify.md` — Security verification prompt to paste into an agent
-- `security-audit-hardening.md` — Autonomous security audit, remediation and verification run
+- `security-audit-hardening.md` — Autonomous security audit, remediation and verification run (includes a compact verification mode)
 - `trading.md` — Algorithmic trading (15yr forex experience)
+- `unified-ui-testing-strategy.md` — Master system prompt for unified UI testing across platforms
 
 ---
 
@@ -222,6 +227,6 @@ Additional system prompts available in `prompts/system/`:
 - `skills/original/` — Locally authored original skills
 - `skills/third-party/README.md` — External skills with purpose and link
 - `catalog/links/` — Authoritative external URL lists
-- `catalog/items.json` — Machine-readable catalog (31 original + 250 link-only)
+- `catalog/items.json` — Machine-readable catalog (284 records: 34 original + 250 link-only)
 - `docs/SKILL_SPEC.md` — How to write skills
 - `docs/CATEGORY_INDEX.md` — Complete generated listing

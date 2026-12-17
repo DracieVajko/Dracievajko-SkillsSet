@@ -85,7 +85,7 @@ by `scripts/update-category-index.py` - they are never maintained by hand.
 | External link-only skills | 250 | referenced by URL; no content copied |
 | Stable-branch links | 205 | `catalog/links/skill-links.txt` |
 | Pinned links | 45 | `catalog/links/pinned-links.txt` |
-| Catalog records | 281 | `catalog/items.json` |
+| Catalog records | 284 | `catalog/items.json` |
 | System prompts | 15 | `prompts/system/` |
 | Personas | 10 | `prompts/personas/` |
 | Image prompts | 4 | `prompts/image/` |
@@ -99,7 +99,7 @@ by `scripts/update-category-index.py` - they are never maintained by hand.
 | Content | Install it? | How |
 |---------|-------------|-----|
 | Original skills | Yes | `scripts/install-skills.ps1` / `scripts/install-skills.sh` |
-| Bundled third-party skills | Yes | Copy the folder from `skills/third-party/` (Android/mobile UI gallery) |
+| Bundled third-party skills | Yes | Copy the folder from `skills/third-party/` (91 upstream UI/Android/mobile skills + 9 research-based testing guides) |
 | External link-only skills | By reference | Open the upstream link and copy it yourself |
 | System prompts, personas | Yes | Copy the Markdown file |
 | Agent rules and profiles | Yes | Copy `AGENTS.md` + `instructions/`, or `AGENTS-combined.md` |
@@ -200,7 +200,7 @@ is configured in the OpenCode config on each machine
 │   └── workflows/               # skills-tooling.yml, link-check.yml
 ├── catalog/
 │   ├── README.md
-│   ├── items.json               # 281 records: 31 original + 250 link-only
+│   ├── items.json               # 284 records: 34 original + 250 link-only
 │   └── links/
 │       ├── README.md
 │       ├── skill-links.txt      # 205 stable-branch links
@@ -219,7 +219,7 @@ is configured in the OpenCode config on each machine
 │   ├── profiles/                # 9 specialized agent profiles
 │   └── opencode/                # OpenCode integration + project template
 ├── prompts/
-│   ├── system/                  # 14 system prompts
+│   ├── system/                  # 15 system prompts
 │   ├── personas/                # 10 chat personas
 │   └── image/                   # 4 image prompts
 ├── scripts/                     # validators, index generator, link checkers, installers, sync, tests
@@ -235,8 +235,8 @@ is configured in the OpenCode config on each machine
 │   └── README.md                # apply the collection to a computer
 ├── skills/
 │   ├── README.md
-│   ├── original/                # 31 original skills, one folder each
-│   └── third-party/             # 91 bundled UI/UX skills + provenance and license texts
+│   ├── original/                # 34 original skills, one folder each
+│   └── third-party/             # 100 bundled skills + provenance and license texts
 ├── AGENTS.md                    # modular rules entry point
 ├── AGENTS-combined.md           # the same rules in one file
 ├── ATTRIBUTION.md               # authorship and license summary
@@ -351,7 +351,7 @@ the single-file `AGENTS-combined.md` - not both in the same project.
 
 | Area | Original skills | Personas, prompts and rules |
 |------|-----------------|----------------------------|
-| **Research** | `write-research-projects`, `detailed-source-rewrite-guide`, `book-to-skill`, `generate-findings-report-from-pipeline-logs` | `orion-researcher` persona; `deep-research-writing-long.md` / `-short.md` prompts; `research-learning` module; `research-agent` profile |
+| **Research** | `write-research-projects`, `detailed-source-rewrite-guide`, `book-to-skill`, `generate-findings-report-from-pipeline-logs` | `orion-researcher` persona; `deep-research-writing-long.md` prompt (with compact mode); `research-learning` module; `research-agent` profile |
 | **Software engineering** | `beyond-vibe-coding-autonomous-development`, `github-code-documentation`, `document-editing-general`, `enable-wake-on-lan-and-auto-shutdown-on-network-loss-for-ras`, `fix-inconclusive-skills`, `low-memory-app-architecture` | `bruno-coder` persona; `coding`, `debugging`, `testing` modules; `coding-agent`, `debugging-agent` profiles |
 | **Architecture** | `get-more-perspectives` (trade-off stress tests) | `atlas-architect` persona; `planning` module; `planning-agent` profile |
 | **Critical thinking** | `get-more-perspectives`, `generate-fresh-ideas` | `victor-thinker` persona; `thinking-frameworks` external skill category |
@@ -395,9 +395,10 @@ Two clearly separated groups. They are never counted as the same thing.
 - Raw URL lists: [catalog/links/](catalog/links/)
 - Generated index of every entry: [docs/CATEGORY_INDEX.md](docs/CATEGORY_INDEX.md)
 
-**Bundled gallery** - 91 Android and mobile UI/UX skills from nine upstream
-projects are stored under `skills/third-party/` with their upstream files
-intact, pinned commits and license texts; see
+**Bundled gallery** - 100 skills are stored under `skills/third-party/`: 91
+Android, mobile and UI/UX skills from nine upstream projects plus nine
+research-based UI testing guides authored in this repository, with pinned
+commits and license texts where applicable; see
 [PROVENANCE.md](skills/third-party/PROVENANCE.md) and
 [docs/THIRD-PARTY-LICENSES.md](docs/THIRD-PARTY-LICENSES.md).
 
@@ -640,7 +641,7 @@ then read the body. Generated outputs are marked as such.
 |------|------------|
 | [`catalog/README.md`](catalog/README.md) | Catalog structure and counts |
 | [`catalog/links/README.md`](catalog/links/README.md) | Provenance and verification note for URL lists |
-| [`catalog/items.json`](catalog/items.json) | Machine-readable catalog of all 281 skill records |
+| [`catalog/items.json`](catalog/items.json) | Machine-readable catalog of all 284 skill records |
 | [`catalog/links/pinned-links.txt`](catalog/links/pinned-links.txt) | Authoritative pinned commit/release URLs (45) |
 | [`catalog/links/skill-links.txt`](catalog/links/skill-links.txt) | Authoritative stable-branch external URLs (205) |
 
@@ -654,6 +655,7 @@ then read the body. Generated outputs are marked as such.
 | [`docs/INSTALL.md`](docs/INSTALL.md) | Installation and Usage |
 | [`docs/LOCAL-MCP-AND-CONNECTORS.md`](docs/LOCAL-MCP-AND-CONNECTORS.md) | Local MCP Servers and Connectors |
 | [`docs/UI-UX-RESOURCES.md`](docs/UI-UX-RESOURCES.md) | UI/UX and Mobile Design Resources |
+| [`docs/UI-TESTING-QUICK-REFERENCE.md`](docs/UI-TESTING-QUICK-REFERENCE.md) | UI Testing Quick Reference |
 | [`docs/security/README.md`](docs/security/README.md) | Security architecture overview |
 | [`docs/SAFETY-AND-LICENSES.md`](docs/SAFETY-AND-LICENSES.md) | Safety and Licenses |
 | [`docs/SKILL_SPEC.md`](docs/SKILL_SPEC.md) | Skill Specification — How to Write Skills |
@@ -733,7 +735,9 @@ then read the body. Generated outputs are marked as such.
 | [`prompts/system/coding.md`](prompts/system/coding.md) | Coding AI Instructions |
 | [`prompts/system/combined-personas.md`](prompts/system/combined-personas.md) | Combined Personas System Prompt |
 | [`prompts/system/deep-research-writing-long.md`](prompts/system/deep-research-writing-long.md) | SYSTEM PROMPT — DEEP RESEARCH, ACADEMIC WRITING & COMPLEX PROJECTS (v2.3) |
+| [`prompts/system/desloppify-quality-loop.md`](prompts/system/desloppify-quality-loop.md) | Desloppify Quality Loop |
 | [`prompts/system/frontend-design-resources.md`](prompts/system/frontend-design-resources.md) | Frontend Design Resources — Helpful Websites |
+| [`prompts/system/full-testing-security-execution.md`](prompts/system/full-testing-security-execution.md) | Full Testing & Security Execution Prompt |
 | [`prompts/system/general.md`](prompts/system/general.md) | General AI Instructions |
 | [`prompts/system/opendesign-ui-code-audit.md`](prompts/system/opendesign-ui-code-audit.md) | OpenDesign: UI and Code Audit |
 | [`prompts/system/overnight-handoff.md`](prompts/system/overnight-handoff.md) | Overnight Handoff — unattended continuation prompt |
@@ -741,6 +745,7 @@ then read the body. Generated outputs are marked as such.
 | [`prompts/system/repository-hygiene.md`](prompts/system/repository-hygiene.md) | Repository Hygiene |
 | [`prompts/system/security-audit-hardening.md`](prompts/system/security-audit-hardening.md) | Autonomous Application Security Audit & Hardening |
 | [`prompts/system/trading.md`](prompts/system/trading.md) | Algorithmic Trading System Prompt |
+| [`prompts/system/unified-ui-testing-strategy.md`](prompts/system/unified-ui-testing-strategy.md) | Unified UI Testing Strategy — Master System Prompt |
 
 ### Prompts — personas
 
@@ -777,12 +782,16 @@ then read the body. Generated outputs are marked as such.
 | [`scripts/check_markdown_links.py`](scripts/check_markdown_links.py) | Check that relative Markdown links in the repository point to existing files. |
 | [`scripts/check-sync.py`](scripts/check-sync.py) | Compatibility wrapper for `check_sync.py`. |
 | [`scripts/check_sync.py`](scripts/check_sync.py) | Check that duplicated rule copies have not drifted. |
+| [`scripts/git-export-path.ps1`](scripts/git-export-path.ps1) | Export one folder from a git clone without checking out the work tree (skips paths invalid on Windows). |
 | [`scripts/install-skills.ps1`](scripts/install-skills.ps1) | Install or remove the original skills in an OpenCode skills directory (PowerShell). |
 | [`scripts/install-skills.sh`](scripts/install-skills.sh) | Install or remove the original skills in an OpenCode skills directory. |
 | [`scripts/requirements.txt`](scripts/requirements.txt) | Python dependency for validation scripts (PyYAML) |
+| [`scripts/setup-ui-testing.ps1`](scripts/setup-ui-testing.ps1) | Scaffold unified UI testing infrastructure (Windows/PowerShell). |
+| [`scripts/setup-ui-testing.sh`](scripts/setup-ui-testing.sh) | Scaffold unified UI testing infrastructure (Linux/macOS). |
 | [`scripts/sync-skills.ps1`](scripts/sync-skills.ps1) | Install missing collection skills and recreate directory junctions (PowerShell 5.1+). |
 | [`scripts/_shared.py`](scripts/_shared.py) | Shared author, link-file and repository-root constants for the scripts. |
 | [`scripts/test_sync_tools.py`](scripts/test_sync_tools.py) | Unit tests for the sync pipeline helpers and pure functions. |
+| [`scripts/test_import_smoke.py`](scripts/test_import_smoke.py) | Import smoke tests for the skills tooling modules. |
 | [`scripts/test_script_units.py`](scripts/test_script_units.py) | Unit tests for the skills tooling modules. |
 | [`scripts/test_skills_tooling.py`](scripts/test_skills_tooling.py) | Focused regression tests for the skills tooling. |
 | [`scripts/update-category-index.py`](scripts/update-category-index.py) | Compatibility wrapper for `update_category_index.py`. |
@@ -822,8 +831,10 @@ then read the body. Generated outputs are marked as such.
 | [`skills/original/agent-skill-security-audit/SKILL.md`](skills/original/agent-skill-security-audit/SKILL.md) | Audit AI skills/plugins/MCP for prompt injection, perms, exfil, supply-chain. Static only. |
 | [`skills/original/beyond-vibe-coding-autonomous-development/SKILL.md`](skills/original/beyond-vibe-coding-autonomous-development/SKILL.md) | AI-era software development: intent-driven workflows, prompting, the 70% problem, review/refinement, prototyping, autonomous agents, production readin |
 | [`skills/original/book-to-skill/SKILL.md`](skills/original/book-to-skill/SKILL.md) | Convert a book or article into a reusable skill using AI and web data. |
+| [`skills/original/create-individual-calendar-events-from-earnings-dates-list/SKILL.md`](skills/original/create-individual-calendar-events-from-earnings-dates-list/SKILL.md) | Create individual calendar events from an earnings dates list, one event per ticker with company name and reminder. |
 | [`skills/original/detailed-source-rewrite-guide/SKILL.md`](skills/original/detailed-source-rewrite-guide/SKILL.md) | Rewrite a source document (e.g., article, research paper) into a structured, step-by-step guide using AI. |
 | [`skills/original/document-editing-general/SKILL.md`](skills/original/document-editing-general/SKILL.md) | General-purpose skill for creating, reading, editing and managing documents (markdown, text, code, etc.) in an editor panel. |
+| [`skills/original/ds-note-formatter/SKILL.md`](skills/original/ds-note-formatter/SKILL.md) | Format content for Synology DS Note / Note Station so it pastes cleanly and preserves structure, readability and checklist usability. |
 | [`skills/original/enable-wake-on-lan-and-auto-shutdown-on-network-loss-for-ras/SKILL.md`](skills/original/enable-wake-on-lan-and-auto-shutdown-on-network-loss-for-ras/SKILL.md) | Enable Wake-on-LAN and auto-shutdown on network loss for Raspberry Pi. |
 | [`skills/original/fix-inconclusive-skills/SKILL.md`](skills/original/fix-inconclusive-skills/SKILL.md) | Identify and fix skills marked as inconclusive due to missing tools or other issues. |
 | [`skills/original/focus-my-energy/SKILL.md`](skills/original/focus-my-energy/SKILL.md) | Prioritize tasks by cognitive demand and recommend one action matched to current energy. Use when asked what to do next, tired/overwhelmed, or setting |
@@ -833,14 +844,21 @@ then read the body. Generated outputs are marked as such.
 | [`skills/original/get-more-perspectives/SKILL.md`](skills/original/get-more-perspectives/SKILL.md) | Stress-test a decision across 5 advisor lenses (Operator, Skeptic, Visionary, Customer, Finance) with vote split and verdict. Not for Q&A, remixes, me |
 | [`skills/original/github-code-documentation/SKILL.md`](skills/original/github-code-documentation/SKILL.md) | Skill for creating detailed descriptions and high-quality README.md files for scripts and programs intended for GitHub upload, push and commit. Includ |
 | [`skills/original/lenswright/SKILL.md`](skills/original/lenswright/SKILL.md) | Operate Lenswright, a local OpenAI-compatible AI server on PC and Android: images, OCR, VLM, audio, FFmpeg, models, jobs. Port 8101. |
+| [`skills/original/local-llm-optimization/SKILL.md`](skills/original/local-llm-optimization/SKILL.md) | Use when running or tuning local LLMs (LM Studio, Ollama, llama.cpp): VRAM/KV cache, quantization, GPU offload, speed, or better answers without a bigger model. |
+| [`skills/original/low-memory-app-architecture/SKILL.md`](skills/original/low-memory-app-architecture/SKILL.md) | Use when choosing a UI stack or cutting an app's RAM, startup time, CPU or size: Tauri vs Electron, Slint, egui, Rust profiling, measurement. |
 | [`skills/original/match-my-writing-style/SKILL.md`](skills/original/match-my-writing-style/SKILL.md) | Draft/reply/rewrite in the user's voice by inferring tone, greetings, sign-offs and registers from sent Gmail and Docs. Also builds a Voice Card. Not  |
+| [`skills/original/pc-hardware-tuning/SKILL.md`](skills/original/pc-hardware-tuning/SKILL.md) | Tune or diagnose PC hardware: undervolt, overclock, power limits, fan curves, thermals, stability. Audit first, change one variable, validate, roll back. |
 | [`skills/original/pen-testing/SKILL.md`](skills/original/pen-testing/SKILL.md) | Authorized penetration testing: scoping, recon, scanning, controlled testing, reporting. Refuses targets without written approval. |
 | [`skills/original/prep-for-meetings/SKILL.md`](skills/original/prep-for-meetings/SKILL.md) | Prep for a meeting/1:1: scan Calendar, Gmail, Docs, Tasks for what you owe and need to know; deliver a 30-second glance card + TL;DR (Must Do, Must Kn |
 | [`skills/original/project-security-audit/SKILL.md`](skills/original/project-security-audit/SKILL.md) | Security audit for repos: detect stack, run scanners, manual reasoning, structured findings. Read-only. |
 | [`skills/original/repository-hygiene/SKILL.md`](skills/original/repository-hygiene/SKILL.md) | Clean a repository, prepare a commit, remove temporary/generated files and ad-hoc fix scripts. |
+| [`skills/original/system-maintenance-repair/SKILL.md`](skills/original/system-maintenance-repair/SKILL.md) | Clean, repair or troubleshoot a Windows PC or Android phone: temp cleanup, disk space, DISM/SFC, boot/update repair, BSOD triage, ADB storage and battery. |
 | [`skills/original/testing-skills/SKILL.md`](skills/original/testing-skills/SKILL.md) | Test skills that enforce discipline, compliance and verification using pressure scenarios and rationalization tables. |
 | [`skills/original/ticktick-tasks/SKILL.md`](skills/original/ticktick-tasks/SKILL.md) | Manage TickTick tasks, projects, tags, habits, comments and focus through a connected MCP server. |
+| [`skills/original/ui-ux-design-router/SKILL.md`](skills/original/ui-ux-design-router/SKILL.md) | Route a UI/UX task on Android, desktop or web to the right design, motion, accessibility and review skills instead of stacking overlapping ones. |
 | [`skills/original/universal-listing-template/SKILL.md`](skills/original/universal-listing-template/SKILL.md) | Generate structured lists (TODO lists, inventory, tables) using AI and file operations. |
+| [`skills/original/webapp-security-testing-stack/SKILL.md`](skills/original/webapp-security-testing-stack/SKILL.md) | Authorized web app security testing stack - XBOW + PentestGPT offensive testing with HAProxy, CrowdSec and OWASP CRS WAF defense-in-depth. |
+| [`skills/original/windows-performance-diagnostics/SKILL.md`](skills/original/windows-performance-diagnostics/SKILL.md) | Diagnose a slow Windows PC: gather read-only evidence from processes, startup, drivers, ETW and event logs before tuning RAM, CPU or disk. |
 | [`skills/original/write-research-projects/SKILL.md`](skills/original/write-research-projects/SKILL.md) | Deep research, academic writing, source verification, hardware/software design, experiments, presentations, multi-AI workflows. |
 | [`skills/original/write-research-projects/references/ai-collaboration.md`](skills/original/write-research-projects/references/ai-collaboration.md) | Cooperation with AI Agents |
 | [`skills/original/write-research-projects/references/engineering-hardware.md`](skills/original/write-research-projects/references/engineering-hardware.md) | Engineering and Hardware |

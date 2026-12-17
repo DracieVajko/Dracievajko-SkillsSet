@@ -22,7 +22,7 @@ sections; never skip verification. This is a general method, not a replacement
 for school rules, approved requirements, safety standards or expert review.
 
 Companion prompts: `prompts/system/deep-research-writing-long.md` (fresh
-session), `deep-research-writing-short.md` (tight context). This SKILL.md is
+session), `deep-research-writing-long.md` compact mode (tight context). This SKILL.md is
 authoritative; prompts are variants.
 
 ## Core Rules

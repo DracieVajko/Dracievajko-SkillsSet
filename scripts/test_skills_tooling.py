@@ -470,9 +470,9 @@ class CatalogDataTests(unittest.TestCase):
     def test_items_authorship_partition(self):
         items = self.load('items.json')
         counts = Counter(i['authorship'] for i in items)
-        self.assertEqual(len(items), 281)
+        self.assertEqual(len(items), 284)
         self.assertEqual(counts['link-only'], 250)
-        self.assertEqual(counts['original'], 31)
+        self.assertEqual(counts['original'], 34)
         self.assertEqual(set(counts), {'link-only', 'original'})
 
     def test_link_file_counts(self):
@@ -497,7 +497,7 @@ class CatalogDataTests(unittest.TestCase):
     def test_original_catalog_paths_exist(self):
         items = self.load('items.json')
         originals = [i for i in items if i['authorship'] == 'original']
-        self.assertEqual(len(originals), 31)
+        self.assertEqual(len(originals), 34)
         for item in originals:
             path = self.repo / item['local_skill_path']
             self.assertTrue(path.is_file(), item['local_skill_path'])
@@ -506,7 +506,7 @@ class CatalogDataTests(unittest.TestCase):
         """The catalog must not drift from the skills it describes."""
         items = self.load('items.json')
         originals = [i for i in items if i['authorship'] == 'original']
-        self.assertEqual(len(originals), 31)
+        self.assertEqual(len(originals), 34)
         for item in originals:
             path = self.repo / item['local_skill_path']
             frontmatter = self.read_frontmatter(path)

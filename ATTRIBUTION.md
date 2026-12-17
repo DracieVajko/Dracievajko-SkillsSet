@@ -13,9 +13,9 @@ The machine-readable catalog (`catalog/items.json`) tracks:
 
 | What | Count | Where |
 |------|------:|-------|
-| Catalog records with `authorship: original` | 31 |  |
+| Catalog records with `authorship: original` | 34 |  |
 | Catalog records with `authorship: link-only` | 250 |  |
-| Catalog records | 281 | `catalog/items.json` |
+| Catalog records | 284 | `catalog/items.json` |
 | Bundled third-party skills | 100 | `skills/third-party/` - upstream content with provenance |
 
 <!-- counts:end -->
@@ -28,7 +28,7 @@ now link-only. See `skills/third-party/PROVENANCE.md`.
 
 ## Original Skills
 
-All 31 authored skills are MIT (© 2026 DracieVajko). Their current descriptions
+All 34 authored skills are MIT (© 2026 DracieVajko). Their current descriptions
 and paths are generated from frontmatter in
 [`skills/AGENT-NAVIGATION.md`](skills/AGENT-NAVIGATION.md) and
 [`docs/CATEGORY_INDEX.md`](docs/CATEGORY_INDEX.md).
@@ -38,9 +38,9 @@ and paths are generated from frontmatter in
 | `agent-operating-rules` | Evidence-first work, consent-gated git, verification | DracieVajko | MIT |
 | `agent-skill-security-audit` | Static audit of skills/plugins/MCP | DracieVajko | MIT |
 | `beyond-vibe-coding-autonomous-development` | AI-era software development workflow | DracieVajko | MIT |
-| `book-to-skill` | Convert a book/article into a reusable skill | DracieVajko | MIT |
+| `create-individual-calendar-events-from-earnings-dates-list` | Calendar events from an earnings dates list | DracieVajko | MIT |
 | `detailed-source-rewrite-guide` | Source into a step-by-step guide | DracieVajko | MIT |
-| `document-editing-general` | Create/read/edit documents in an editor panel | DracieVajko | MIT |
+| `ds-note-formatter` | Format content for Synology DS Note / Note Station | DracieVajko | MIT |
 | `enable-wake-on-lan-and-auto-shutdown-on-network-loss-for-ras` | Raspberry Pi WoL and auto-shutdown | DracieVajko | MIT |
 | `fix-inconclusive-skills` | Fix skills blocked by missing tools | DracieVajko | MIT |
 | `focus-my-energy` | Prioritize by cognitive demand and energy | DracieVajko | MIT |
@@ -49,15 +49,17 @@ and paths are generated from frontmatter in
 | `generate-fresh-ideas` | Remix material into creative angles | DracieVajko | MIT |
 | `get-more-perspectives` | Five-advisor decision stress-test | DracieVajko | MIT |
 | `github-code-documentation` | READMEs and technical documentation | DracieVajko | MIT |
-| `lenswright` | Local OpenAI-compatible AI server | DracieVajko | MIT |
-| `match-my-writing-style` | Draft in the user's authentic voice | DracieVajko | MIT |
+| `local-llm-optimization` | Local LLM VRAM/KV cache, quantization, offload, prompts | DracieVajko | MIT |
+| `low-memory-app-architecture` | Pick a UI stack and cut RAM/startup/CPU/size | DracieVajko | MIT |
+| `pc-hardware-tuning` | Audit-first undervolt/overclock/power-limit/fan tuning | DracieVajko | MIT |
 | `pen-testing` | Authorized penetration testing | DracieVajko | MIT |
 | `prep-for-meetings` | Pre-meeting brief | DracieVajko | MIT |
 | `project-security-audit` | Read-only repository security audit | DracieVajko | MIT |
-| `repository-hygiene` | Repository cleanup and commit prep | DracieVajko | MIT |
+| `system-maintenance-repair` | Windows PC and Android maintenance/repair | DracieVajko | MIT |
 | `testing-skills` | Test discipline/compliance skills | DracieVajko | MIT |
-| `ticktick-tasks` | TickTick tasks via MCP | DracieVajko | MIT |
-| `universal-listing-template` | Structured lists | DracieVajko | MIT |
+| `ui-ux-design-router` | Route a UI/UX task to complementary design skills | DracieVajko | MIT |
+| `webapp-security-testing-stack` | Authorized web app security testing stack (offensive + WAF) | DracieVajko | MIT |
+| `windows-performance-diagnostics` | Read-only Windows performance evidence workflow | DracieVajko | MIT |
 | `write-research-projects` | Deep research and academic writing | DracieVajko | MIT |
 | `yfinance-ai` | Yahoo Finance data | DracieVajko | MIT |
 

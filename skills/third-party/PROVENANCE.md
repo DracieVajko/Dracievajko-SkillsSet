@@ -1,9 +1,10 @@
 # Bundled Third-Party Skill Provenance
 
-This directory bundles Android and mobile UI/UX skills from nine upstream
-repositories. The content is copied unchanged (folder names are the upstream
-skill names); each upstream's license continues to apply. License texts are in
-[`_licenses/`](_licenses/).
+This directory bundles 100 skills: 91 Android, mobile and UI/UX skills copied
+unchanged from nine upstream repositories (folder names are the upstream skill
+names; each upstream's license continues to apply), plus nine research-based
+UI testing guides authored in this repository (`author: research-based`, see
+below). Upstream license texts are in [`_licenses/`](_licenses/).
 
 Collected on 2026-12-07. Upstream repositories are pinned to these commits:
 
@@ -18,6 +19,19 @@ Collected on 2026-12-07. Upstream repositories are pinned to these commits:
 | [jakubkrehel/skills](https://github.com/jakubkrehel/skills) | `0a657eaee0c43cbc6ec32ccb92abe9a946c972a6` | MIT | `better-accessibility`, `better-colors`, `better-interface`, `better-layout`, `better-motion`, `better-typography`, `better-ui`, `better-writing`, `break`, `build-design`, `explain-interface`, `interface-review`, `state-machine`, `variant` |
 | [emilkowalski/skills](https://github.com/emilkowalski/skills) | `f2a50de0df80919bea4a498af1c7d2b38bce5ebf` | MIT | `animate`, `animation-performance`, `animation-vocabulary`, `apple-design`, `choreograph`, `emil-design-eng`, `fix-layout-shift`, `gestures`, `improve-animations`, `mobile-native`, `prototype`, `review-animations` |
 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | `10228aa6ab781b803a3f3fe9e47c19344376d728` | MIT | `brand`, `design`, `ui-ux-pro-max` |
+
+## Research-based testing guides
+
+These nine skills were authored in this repository (commit `3d60ebf`) from
+public documentation. Their frontmatter declares `author: research-based`; they
+have no upstream repository, commit or separate license file and are covered by
+the root MIT license:
+
+`accessibility-testing`, `android-automation-testing-frameworks`,
+`ci-cd-ui-test-integration`, `cross-platform-ui-testing-strategy`,
+`mobile-ui-testing-best-practices`, `skydoves-android-testing-skills-integration`,
+`ui-testing-tools-selection`, `visual-regression-testing`,
+`web-ui-testing-frameworks`.
 
 ## Install Locations
 

@@ -7,10 +7,11 @@ live here, always clearly labeled:
 copied here. Their licenses and provenance stay with the upstream owners.
 The curated table below (purpose and license) and the direct upstream link
 list cover these link-only references.
-* **Bundled third-party skills** - Android and mobile UI/UX skills stored under
-  this directory with their upstream files intact. See
-  [`PROVENANCE.md`](PROVENANCE.md) for upstream repositories, pinned commits and
-  licenses.
+* **Bundled third-party skills** - 100 skills stored under this directory: 91
+  Android, mobile and UI/UX skills from nine upstream repositories with their
+  upstream files intact, plus nine research-based UI testing guides authored in
+  this repository. See [`PROVENANCE.md`](PROVENANCE.md) for upstream
+  repositories, pinned commits, licenses and the research-based list.
 
 The catalog's complete list of external link-only skills is generated at
 [`docs/CATEGORY\\\_INDEX.md`](../../docs/CATEGORY_INDEX.md).

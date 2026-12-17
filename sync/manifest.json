@@ -173,6 +173,7 @@
         "visual-design-foundations",
         "wear-compose-m3",
         "wear-widgets",
+        "webapp-security-testing-stack",
         "windows-performance-diagnostics",
         "wordpress-pro",
         "write-research-projects",
@@ -472,6 +473,7 @@
         "wear-compose-m3",
         "wear-widgets",
         "web-artifacts-builder",
+        "webapp-security-testing-stack",
         "webapp-testing",
         "windows-performance-diagnostics",
         "wordpress-pro",
@@ -701,6 +703,7 @@
         "wear-compose-m3",
         "wear-widgets",
         "web-artifacts-builder",
+        "webapp-security-testing-stack",
         "webapp-testing",
         "windows-performance-diagnostics",
         "wordpress-pro",
@@ -930,6 +933,7 @@
         "wear-compose-m3",
         "wear-widgets",
         "web-artifacts-builder",
+        "webapp-security-testing-stack",
         "webapp-testing",
         "windows-performance-diagnostics",
         "wordpress-pro",
@@ -4667,7 +4671,7 @@
       "license": "",
       "sizeKB": 0,
       "needsNodeModules": false,
-      "sha256": "51c6435d98c83c42c96ba7c35725a0b2c376cd487fb1a4e6bd0ddbe7e33ef202",
+      "sha256": "4dde5f76c1be1fa303299b7396dfe628ea91ed46e77287886894192647ef7ea8",
       "machines": [
         "dracievajko",
         "randall"
@@ -5264,6 +5268,25 @@
       ]
     },
     {
+      "name": "webapp-security-testing-stack",
+      "root": "opencode",
+      "authorship": "original",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/original/webapp-security-testing-stack"
+      },
+      "author": "DracieVajko",
+      "license": "",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "1442ba4da28f169b91908f2af8e3c82b36d6c5c8a99f0d07de57de8a378e940e",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
       "name": "webapp-testing",
       "root": "agents",
       "authorship": "third-party",
@@ -5336,7 +5359,7 @@
       "license": "MIT",
       "sizeKB": 0,
       "needsNodeModules": false,
-      "sha256": "273e7e7a747e1ee78eac6a44880509276865b16f763ae018fbf88b88d0bf84af",
+      "sha256": "838e5bc8ea162ef3f01d4adbf86171367f2cf60508833d7446b46b3fd76e5818",
       "machines": [
         "dracievajko",
         "randall"
@@ -5356,7 +5379,7 @@
       "license": "",
       "sizeKB": 0,
       "needsNodeModules": false,
-      "sha256": "a6c67c1900064347c2a329990dd3c555657c51c3ec53b259a08aa01a2c26139a",
+      "sha256": "8b9dc99f47da6f61983203fe4dc0f47d4ca7bdb75bfe81964b2ccbf3b32e3b3b",
       "machines": [
         "dracievajko",
         "randall"
