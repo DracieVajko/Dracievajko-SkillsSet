@@ -86,7 +86,7 @@ by `scripts/update-category-index.py` - they are never maintained by hand.
 | Stable-branch links | 205 | `catalog/links/skill-links.txt` |
 | Pinned links | 45 | `catalog/links/pinned-links.txt` |
 | Catalog records | 281 | `catalog/items.json` |
-| System prompts | 16 | `prompts/system/` |
+| System prompts | 15 | `prompts/system/` |
 | Personas | 10 | `prompts/personas/` |
 | Image prompts | 4 | `prompts/image/` |
 | Instruction modules | 11 | `instructions/modules/` |
@@ -448,10 +448,11 @@ The full license texts are in
 
 System prompts in `prompts/system/` - including `opendesign-ui-code-audit.md`
 for UI and code audits, `repository-cleanup-audit.md` for a full repository
-hygiene/quality pass, `security-project-verify.md` for AppSec verification,
-`security-audit-hardening.md` for an autonomous security audit and hardening
-run, `frontend-design-resources.md` for React/UI sites, and the compact
-`deep-research-writing-short.md` - chat personas in `prompts/personas/`, and
+hygiene/quality pass, `security-audit-hardening.md` for an autonomous security
+audit and hardening run (with a compact verification mode), `desloppify-quality-loop.md`
+for a desloppify-driven quality pass, `frontend-design-resources.md` for React/UI
+sites, and `deep-research-writing-long.md` (with a compact mode) - chat personas
+in `prompts/personas/`, and
 image prompts in `prompts/image/`. All plain Markdown - copy them in. The full
 list with links is in the [Complete file index](#complete-file-index); every
 prompt file carries a frontmatter `description`.
@@ -594,8 +595,8 @@ A dedicated Security & AppSec division now lives in this collection:
 - SkillSpector OpenCode extension installed globally (`~/.config/opencode/.opencode/`).
 - Third-party skills are either bundled with provenance under `skills/third-party/` or link-only.
 
-Reusable verification prompt: `prompts/system/security-project-verify.md`.
-Autonomous audit-and-hardening prompt: `prompts/system/security-audit-hardening.md`.
+Reusable verification prompt (quick mode) and autonomous audit-and-hardening
+prompt: `prompts/system/security-audit-hardening.md`.
 
 ## Complete file index
 
@@ -732,7 +733,6 @@ then read the body. Generated outputs are marked as such.
 | [`prompts/system/coding.md`](prompts/system/coding.md) | Coding AI Instructions |
 | [`prompts/system/combined-personas.md`](prompts/system/combined-personas.md) | Combined Personas System Prompt |
 | [`prompts/system/deep-research-writing-long.md`](prompts/system/deep-research-writing-long.md) | SYSTEM PROMPT — DEEP RESEARCH, ACADEMIC WRITING & COMPLEX PROJECTS (v2.3) |
-| [`prompts/system/deep-research-writing-short.md`](prompts/system/deep-research-writing-short.md) | Senior assistant for deep research, academic/technical writing, hardware/software design, and thesis-level projects. You may be one AI among several:  |
 | [`prompts/system/frontend-design-resources.md`](prompts/system/frontend-design-resources.md) | Frontend Design Resources — Helpful Websites |
 | [`prompts/system/general.md`](prompts/system/general.md) | General AI Instructions |
 | [`prompts/system/opendesign-ui-code-audit.md`](prompts/system/opendesign-ui-code-audit.md) | OpenDesign: UI and Code Audit |
@@ -740,7 +740,6 @@ then read the body. Generated outputs are marked as such.
 | [`prompts/system/repository-cleanup-audit.md`](prompts/system/repository-cleanup-audit.md) | Repository Cleanup & Quality Audit |
 | [`prompts/system/repository-hygiene.md`](prompts/system/repository-hygiene.md) | Repository Hygiene |
 | [`prompts/system/security-audit-hardening.md`](prompts/system/security-audit-hardening.md) | Autonomous Application Security Audit & Hardening |
-| [`prompts/system/security-project-verify.md`](prompts/system/security-project-verify.md) | Security Verification Prompt (paste to agent) |
 | [`prompts/system/trading.md`](prompts/system/trading.md) | Algorithmic Trading System Prompt |
 
 ### Prompts — personas
