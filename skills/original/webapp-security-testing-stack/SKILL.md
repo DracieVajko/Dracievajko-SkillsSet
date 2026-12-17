@@ -1,6 +1,6 @@
 ---
 name: webapp-security-testing-stack
-description: Build and operate a web application security testing stack combining XBOW (autonomous AI pentesting), PentestGPT (LLM-driven pentest assistant), OWASP CRS (WAF rules), HAProxy (edge proxy) and CrowdSec (collaborative IPS with AppSec). Use for authorized security testing, WAF tuning, and defense-in-depth setup.
+description: Authorized web app security testing stack - XBOW + PentestGPT offensive testing with HAProxy, CrowdSec and OWASP CRS WAF defense-in-depth.
 author: DracieVajko
 authorship: original
 version: 1.0.0
