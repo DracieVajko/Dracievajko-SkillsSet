@@ -86,7 +86,7 @@ by `scripts/update-category-index.py` - they are never maintained by hand.
 | Stable-branch links | 205 | `catalog/links/skill-links.txt` |
 | Pinned links | 45 | `catalog/links/pinned-links.txt` |
 | Catalog records | 284 | `catalog/items.json` |
-| System prompts | 15 | `prompts/system/` |
+| System prompts | 16 | `prompts/system/` |
 | Personas | 10 | `prompts/personas/` |
 | Image prompts | 4 | `prompts/image/` |
 | Instruction modules | 11 | `instructions/modules/` |
