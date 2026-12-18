@@ -16,7 +16,7 @@ The machine-readable catalog (`catalog/items.json`) tracks:
 | Catalog records with `authorship: original` | 34 |  |
 | Catalog records with `authorship: link-only` | 250 |  |
 | Catalog records | 284 | `catalog/items.json` |
-| Bundled third-party skills | 100 | `skills/third-party/` - upstream content with provenance |
+| Bundled third-party skills | 101 | `skills/third-party/` - upstream content with provenance |
 
 <!-- counts:end -->
 

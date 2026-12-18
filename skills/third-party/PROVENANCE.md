@@ -1,10 +1,10 @@
 # Bundled Third-Party Skill Provenance
 
-This directory bundles 100 skills: 91 Android, mobile and UI/UX skills copied
+This directory bundles 101 skills: 91 Android, mobile and UI/UX skills copied
 unchanged from nine upstream repositories (folder names are the upstream skill
-names; each upstream's license continues to apply), plus nine research-based
+names; each upstream's license continues to apply), nine research-based
 UI testing guides authored in this repository (`author: research-based`, see
-below). Upstream license texts are in [`_licenses/`](_licenses/).
+below), and one prompt catalog by Mark Fulton (see the last section). Upstream license texts are in [`_licenses/`](_licenses/).
 
 Collected on 2026-12-07. Upstream repositories are pinned to these commits:
 
@@ -44,3 +44,12 @@ as a Windows directory junction, so OpenCode and Cindy both see the same copy.
 Re-pull the upstream repository, check the new commit, and replace the skill
 folder. Keep the upstream `SKILL.md` name and author fields intact; this
 collection does not relabel third-party work as original.
+
+
+## Prompt catalog by Mark Fulton
+
+`ui-effects-prompts` - 39 UI effect prompts ("39 UI Effects Your AI Builder
+Won't Add Unless You Ask") by **Mark Fulton** ([Reinventing.AI](https://club.reinventing.ai/)),
+shared publicly in a [Canva design](https://www.canva.com/design/DAHduUh3xas/7Z0HegkpBI7vLqDHTWEErA/view).
+No license is stated upstream; all rights remain with the author. Stored for
+personal reference only, not promoted to `skills/original/`.
