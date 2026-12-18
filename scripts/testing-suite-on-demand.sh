@@ -162,13 +162,13 @@ run_security() {
   cd "$PROJECT_DIR" || return 1
 
   if command -v uvx >/dev/null 2>&1; then
-    uvx semgrep --config auto --quiet . > "$SANDBOX/reports/semgrep.txt" 2>&1 || FAILED=1
+    uvx semgrep --config auto --quiet --error . > "$SANDBOX/reports/semgrep.txt" 2>&1 || FAILED=1
   elif command -v pipx >/dev/null 2>&1; then
-    pipx run semgrep --config auto --quiet . > "$SANDBOX/reports/semgrep.txt" 2>&1 || FAILED=1
+    pipx run semgrep --config auto --quiet --error . > "$SANDBOX/reports/semgrep.txt" 2>&1 || FAILED=1
   elif have python3; then
     python3 -m venv "$SANDBOX/venv"
     "$SANDBOX/venv/bin/pip" -q install semgrep &&
-      "$SANDBOX/venv/bin/semgrep" --config auto --quiet . > "$SANDBOX/reports/semgrep.txt" 2>&1 || FAILED=1
+      "$SANDBOX/venv/bin/semgrep" --config auto --quiet --error . > "$SANDBOX/reports/semgrep.txt" 2>&1 || FAILED=1
   else
     warn "No uvx/pipx/python3 - skipping semgrep"
   fi
