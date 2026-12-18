@@ -421,6 +421,7 @@ APPROVED_THIRD_PARTY_SKILLS = [
     'state-machine/SKILL.md',
     'testing-setup/SKILL.md',
     'theme-colors/SKILL.md',
+    'ui-effects-prompts/SKILL.md',
     'ui-testing-tools-selection/SKILL.md',
     'ui-ux-pro-max/SKILL.md',
     'variant/SKILL.md',
