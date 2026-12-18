@@ -162,6 +162,39 @@ External skills are URL references: open the link, read the upstream file and
 place it wherever the platform expects it. Compatibility of an external skill
 with a specific platform is not guaranteed by this repository.
 
+## Testing a project on demand
+
+Nothing has to be installed permanently to test a project. The runner installs
+what a run needs into a throwaway sandbox, runs the tests, and deletes the
+sandbox afterwards:
+
+```bash
+# Web UI: Playwright + axe (WCAG 2.2 AA) + responsive overflow check
+./scripts/testing-suite-on-demand.sh web      <project-dir> <url>
+
+# Android instrumented tests (uses the project's own Gradle wrapper)
+./scripts/testing-suite-on-demand.sh android  <project-dir>
+
+# iOS XCUITest (macOS)
+./scripts/testing-suite-on-demand.sh ios      <project-dir>
+
+# Security: semgrep + gitleaks + trivy through ephemeral runners
+./scripts/testing-suite-on-demand.sh security <project-dir>
+
+# Everything this machine supports
+./scripts/testing-suite-on-demand.sh all      <project-dir> [url]
+```
+
+`--keep` copies the reports to `<project-dir>/test-artifacts/` before the
+sandbox is removed; `--headed` shows the browser. Missing tools are reported
+and that mode is skipped, never guessed.
+
+To scaffold a full testing setup inside a new project instead (test folders,
+Playwright config, Espresso/XCUITest examples, CI workflow), run
+`scripts/setup-ui-testing.sh <project>` (or `.ps1` on Windows). See
+[docs/UI-TESTING-QUICK-REFERENCE.md](UI-TESTING-QUICK-REFERENCE.md) for the
+one-page cheat sheet.
+
 ## Verifying the installation
 
 After installing, you can check the collection itself:

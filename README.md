@@ -26,6 +26,7 @@ pin a commit hash in your own fork.
 | Platforms used and tested | [Platforms](#platforms-i-use-and-test) |
 | Exact contents and counts | [Repository contents](#repository-contents) |
 | Install into OpenCode | [Quick Start](#quick-start) |
+| Test a project on demand (nothing left behind) | [docs/UI-TESTING-QUICK-REFERENCE.md](docs/UI-TESTING-QUICK-REFERENCE.md) · `scripts/testing-suite-on-demand.sh` |
 | The other tested platforms | [Platforms](#the-other-tested-platforms) |
 | Machine sync and manifest | [Machine sync](#machine-sync) |
 | Cindy plugins | [Cindy plugins](#cindy-plugins-i-track) |
@@ -744,6 +745,7 @@ then read the body. Generated outputs are marked as such.
 | [`prompts/system/repository-cleanup-audit.md`](prompts/system/repository-cleanup-audit.md) | Repository Cleanup & Quality Audit |
 | [`prompts/system/repository-hygiene.md`](prompts/system/repository-hygiene.md) | Repository Hygiene |
 | [`prompts/system/security-audit-hardening.md`](prompts/system/security-audit-hardening.md) | Autonomous Application Security Audit & Hardening |
+| [`prompts/system/testing-suite-on-demand.md`](prompts/system/testing-suite-on-demand.md) | Testing Suite On Demand — ephemeral install, run, clean up |
 | [`prompts/system/trading.md`](prompts/system/trading.md) | Algorithmic Trading System Prompt |
 | [`prompts/system/unified-ui-testing-strategy.md`](prompts/system/unified-ui-testing-strategy.md) | Unified UI Testing Strategy — Master System Prompt |
 
@@ -789,6 +791,7 @@ then read the body. Generated outputs are marked as such.
 | [`scripts/setup-ui-testing.ps1`](scripts/setup-ui-testing.ps1) | Scaffold unified UI testing infrastructure (Windows/PowerShell). |
 | [`scripts/setup-ui-testing.sh`](scripts/setup-ui-testing.sh) | Scaffold unified UI testing infrastructure (Linux/macOS). |
 | [`scripts/sync-skills.ps1`](scripts/sync-skills.ps1) | Install missing collection skills and recreate directory junctions (PowerShell 5.1+). |
+| [`scripts/testing-suite-on-demand.sh`](scripts/testing-suite-on-demand.sh) | Install what a test run needs into a throwaway sandbox, run it, then remove everything (web/android/ios/security). |
 | [`scripts/_shared.py`](scripts/_shared.py) | Shared author, link-file and repository-root constants for the scripts. |
 | [`scripts/test_sync_tools.py`](scripts/test_sync_tools.py) | Unit tests for the sync pipeline helpers and pure functions. |
 | [`scripts/test_import_smoke.py`](scripts/test_import_smoke.py) | Import smoke tests for the skills tooling modules. |
