@@ -87,7 +87,7 @@ by `scripts/update-category-index.py` - they are never maintained by hand.
 | Stable-branch links | 205 | `catalog/links/skill-links.txt` |
 | Pinned links | 45 | `catalog/links/pinned-links.txt` |
 | Catalog records | 284 | `catalog/items.json` |
-| System prompts | 16 | `prompts/system/` |
+| System prompts | 17 | `prompts/system/` |
 | Personas | 10 | `prompts/personas/` |
 | Image prompts | 4 | `prompts/image/` |
 | Instruction modules | 11 | `instructions/modules/` |
@@ -742,6 +742,7 @@ then read the body. Generated outputs are marked as such.
 | [`prompts/system/general.md`](prompts/system/general.md) | General AI Instructions |
 | [`prompts/system/opendesign-ui-code-audit.md`](prompts/system/opendesign-ui-code-audit.md) | OpenDesign: UI and Code Audit |
 | [`prompts/system/overnight-handoff.md`](prompts/system/overnight-handoff.md) | Overnight Handoff — unattended continuation prompt |
+| [`prompts/system/overnight-full-maintenance.md`](prompts/system/overnight-full-maintenance.md) | Overnight Full Maintenance — one prompt for cleanup, desloppify, tests, UI polish and plugin updates |
 | [`prompts/system/repository-cleanup-audit.md`](prompts/system/repository-cleanup-audit.md) | Repository Cleanup & Quality Audit |
 | [`prompts/system/repository-hygiene.md`](prompts/system/repository-hygiene.md) | Repository Hygiene |
 | [`prompts/system/security-audit-hardening.md`](prompts/system/security-audit-hardening.md) | Autonomous Application Security Audit & Hardening |
