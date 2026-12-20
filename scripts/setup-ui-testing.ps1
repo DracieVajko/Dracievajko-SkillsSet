@@ -878,7 +878,7 @@ Write-Host "7. Customize selectors.ts for your app's actual elements" -Foregroun
 Write-Host "8. Add more test flows following the same patterns" -ForegroundColor White
 Write-Host ""
 Write-Host "DOCUMENTATION:" -ForegroundColor Yellow
-Write-Host "  Master strategy: prompts/system/unified-ui-testing-strategy.md" -ForegroundColor White
+Write-Host "  Master strategy: docs/UI-TESTING-QUICK-REFERENCE.md" -ForegroundColor White
 Write-Host "  Skills to invoke: ui-testing-tools-selection, mobile-ui-testing-best-practices," -ForegroundColor White
 Write-Host "  android-automation-testing-frameworks, web-ui-testing-frameworks," -ForegroundColor White
 Write-Host "  visual-regression-testing, accessibility-testing, cross-platform-ui-testing-strategy," -ForegroundColor White

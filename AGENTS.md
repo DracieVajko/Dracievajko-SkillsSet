@@ -190,7 +190,7 @@ combined, but the profile's rules take precedence over persona style.
 | "Deep research", "write a thesis", "verify sources" | `write-research-projects` |
 | "Pen-test my lab", "security assessment" | `pen-testing` |
 | "How should we work here", "commit rules", "project workflow" | `agent-operating-rules` |
-| "Clean this repository", "prepare a commit" | `repository-hygiene` (full checklist: `prompts/system/repository-hygiene.md`) |
+| "Clean this repository", "prepare a commit" | `repository-hygiene` |
 
 Triggers for external skills require installing the upstream skill first. The
 repository only provides the link.
@@ -205,17 +205,12 @@ Additional system prompts available in `prompts/system/`:
 - `combined-personas.md` — Dynamic multi-persona system prompt (Jayce coordinator
   + Orion/Victor/Elias/Atlas/Adrian/Marcus) with evidence-first directives
 - `deep-research-writing-long.md` — Self-contained deep-research & long-form writing workflow (includes a compact mode)
-- `desloppify-quality-loop.md` — Install and run desloppify, then work the fix/resolve loop until the strict score stops improving
-- `full-testing-security-execution.md` — Long-form execution prompt for a complete UI testing + security testing pass
 - `frontend-design-resources.md` — Frontend design reference sites for React UI
 - `general.md` — General expert consultant behavior
 - `opendesign-ui-code-audit.md` — UI and code audit for OpenDesign projects
-- `overnight-handoff.md` — Unattended continuation and handoff prompt
-- `repository-cleanup-audit.md` — Full repository audit, cleanup and quality pass
-- `repository-hygiene.md` — Repository cleanup and Git hygiene
 - `security-audit-hardening.md` — Autonomous security audit, remediation and verification run (includes a compact verification mode)
 - `trading.md` — Algorithmic trading (15yr forex experience)
-- `unified-ui-testing-strategy.md` — Master system prompt for unified UI testing across platforms
+- `overnight-full-maintenance.md` — One unattended run: cleanup, desloppify, tests, UI polish, plugin updates and a morning report
 
 ---
 

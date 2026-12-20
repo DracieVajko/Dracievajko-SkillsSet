@@ -87,7 +87,7 @@ by `scripts/update-category-index.py` - they are never maintained by hand.
 | Stable-branch links | 205 | `catalog/links/skill-links.txt` |
 | Pinned links | 45 | `catalog/links/pinned-links.txt` |
 | Catalog records | 284 | `catalog/items.json` |
-| System prompts | 17 | `prompts/system/` |
+| System prompts | 10 | `prompts/system/` |
 | Personas | 10 | `prompts/personas/` |
 | Image prompts | 4 | `prompts/image/` |
 | Instruction modules | 11 | `instructions/modules/` |
@@ -363,7 +363,7 @@ the single-file `AGENTS-combined.md` - not both in the same project.
 | **UI Testing & Automation** | `ui-testing-tools-selection`, `web-ui-testing-frameworks`, `mobile-ui-testing-best-practices`, `android-automation-testing-frameworks`, `cross-platform-ui-testing-strategy`, `visual-regression-testing`, `accessibility-testing`, `ci-cd-ui-test-integration`, `skydoves-android-testing-skills-integration` | `testing` module; `frontend-agent` profile; `testing-skills` |
 | **Local AI server** | `lenswright`, `local-llm-optimization` | `local-ai-infra` module |
 | **Hardware and system maintenance** | `pc-hardware-tuning`, `system-maintenance-repair`, `windows-performance-diagnostics` | `engineering-3d`, `local-ai-infra` modules |
-| **Repository upkeep** | `repository-hygiene`, `agent-operating-rules`, `testing-skills`, `fix-inconclusive-skills`, `generate-findings-report-from-pipeline-logs` | `repository-hygiene.md` system prompt |
+| **Repository upkeep** | `repository-hygiene`, `agent-operating-rules`, `testing-skills`, `fix-inconclusive-skills`, `generate-findings-report-from-pipeline-logs` | `repository-hygiene` skill |
 
 External link-only skills extend these areas - the `deep-research` link for
 research, `frontend-design-systems` for frontend work, or the day-trader suite
@@ -449,11 +449,11 @@ The full license texts are in
 ## Prompts and personas
 
 System prompts in `prompts/system/` - including `opendesign-ui-code-audit.md`
-for UI and code audits, `repository-cleanup-audit.md` for a full repository
-hygiene/quality pass, `security-audit-hardening.md` for an autonomous security
-audit and hardening run (with a compact verification mode), `desloppify-quality-loop.md`
-for a desloppify-driven quality pass, `frontend-design-resources.md` for React/UI
-sites, and `deep-research-writing-long.md` (with a compact mode) - chat personas
+for UI and code audits, `overnight-full-maintenance.md` for one unattended run
+(cleanup, desloppify, tests, UI polish, plugin updates), `security-audit-hardening.md`
+for an autonomous security audit and hardening run (with a compact verification
+mode), `frontend-design-resources.md` for React/UI sites, and
+`deep-research-writing-long.md` (with a compact mode) - chat personas
 in `prompts/personas/`, and
 image prompts in `prompts/image/`. All plain Markdown - copy them in. The full
 list with links is in the [Complete file index](#complete-file-index); every
@@ -736,19 +736,12 @@ then read the body. Generated outputs are marked as such.
 | [`prompts/system/coding.md`](prompts/system/coding.md) | Coding AI Instructions |
 | [`prompts/system/combined-personas.md`](prompts/system/combined-personas.md) | Combined Personas System Prompt |
 | [`prompts/system/deep-research-writing-long.md`](prompts/system/deep-research-writing-long.md) | SYSTEM PROMPT — DEEP RESEARCH, ACADEMIC WRITING & COMPLEX PROJECTS (v2.3) |
-| [`prompts/system/desloppify-quality-loop.md`](prompts/system/desloppify-quality-loop.md) | Desloppify Quality Loop |
 | [`prompts/system/frontend-design-resources.md`](prompts/system/frontend-design-resources.md) | Frontend Design Resources — Helpful Websites |
-| [`prompts/system/full-testing-security-execution.md`](prompts/system/full-testing-security-execution.md) | Full Testing & Security Execution Prompt |
 | [`prompts/system/general.md`](prompts/system/general.md) | General AI Instructions |
 | [`prompts/system/opendesign-ui-code-audit.md`](prompts/system/opendesign-ui-code-audit.md) | OpenDesign: UI and Code Audit |
-| [`prompts/system/overnight-handoff.md`](prompts/system/overnight-handoff.md) | Overnight Handoff — unattended continuation prompt |
 | [`prompts/system/overnight-full-maintenance.md`](prompts/system/overnight-full-maintenance.md) | Overnight Full Maintenance — one prompt for cleanup, desloppify, tests, UI polish and plugin updates |
-| [`prompts/system/repository-cleanup-audit.md`](prompts/system/repository-cleanup-audit.md) | Repository Cleanup & Quality Audit |
-| [`prompts/system/repository-hygiene.md`](prompts/system/repository-hygiene.md) | Repository Hygiene |
 | [`prompts/system/security-audit-hardening.md`](prompts/system/security-audit-hardening.md) | Autonomous Application Security Audit & Hardening |
-| [`prompts/system/testing-suite-on-demand.md`](prompts/system/testing-suite-on-demand.md) | Testing Suite On Demand — ephemeral install, run, clean up |
 | [`prompts/system/trading.md`](prompts/system/trading.md) | Algorithmic Trading System Prompt |
-| [`prompts/system/unified-ui-testing-strategy.md`](prompts/system/unified-ui-testing-strategy.md) | Unified UI Testing Strategy — Master System Prompt |
 
 ### Prompts — personas
 

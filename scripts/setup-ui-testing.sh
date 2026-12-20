@@ -789,7 +789,7 @@ NEXT STEPS:
 8. Add more test flows following the same patterns
 
 DOCUMENTATION:
-- Master strategy: prompts/system/unified-ui-testing-strategy.md
+- Master strategy: docs/UI-TESTING-QUICK-REFERENCE.md
 - Skills to invoke: ui-testing-tools-selection, mobile-ui-testing-best-practices, 
   android-automation-testing-frameworks, web-ui-testing-frameworks,
   visual-regression-testing, accessibility-testing, cross-platform-ui-testing-strategy,
