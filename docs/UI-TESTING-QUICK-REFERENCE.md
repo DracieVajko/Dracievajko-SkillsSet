@@ -201,7 +201,7 @@ tests/
 
 | File | Purpose |
 |------|---------|
-| `prompts/system/overnight-full-maintenance.md` | Master maintenance prompt (UI review is Phase 6) |
+| `prompts/system/unified-ui-testing-strategy.md` | Complete master prompt (use as system prompt) |
 | `scripts/setup-ui-testing.sh` / `.ps1` | Scaffold new project in 1 command |
 | `README-TESTING.md` | Project-specific testing guide |
 | `docs/UI-TESTING-QUICK-REFERENCE.md` | This card |

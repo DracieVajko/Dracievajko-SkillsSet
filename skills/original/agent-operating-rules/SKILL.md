@@ -116,7 +116,8 @@ Never commit secrets; if exposed, remove, replace with a safe example and tell
 the user to rotate. One canonical implementation; delete parallel copies and
 dead experiments after integrating anything useful. Stage explicit paths,
 inspect the final diff, run relevant checks before calling the repo clean. Full
-checklist: the `repository-hygiene` skill.
+checklist: `prompts/system/repository-hygiene.md`; executable short form:
+`repository-hygiene` skill.
 
 ## Durable state
 

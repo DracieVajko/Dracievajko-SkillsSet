@@ -16,7 +16,8 @@ authorship: original
 # Repository Hygiene
 
 Keep the repo cloneable, understandable, installable, runnable and verifiable.
-Classification before deletion, never blind deletion.
+Classification before deletion, never blind deletion. Full checklist:
+`prompts/system/repository-hygiene.md`; this is the executable short form.
 
 ## When to use
 
@@ -115,4 +116,5 @@ history rewrite/force-push to hide a secret; cleaning unrelated parts; reporting
 
 ## Related
 
-`agent-operating-rules` (consent-gated git, evidence).
+`agent-operating-rules` (consent-gated git, evidence); full checklist
+`prompts/system/repository-hygiene.md`.

@@ -28,12 +28,13 @@ validated against the controls that are supposed to stop them.
 
 ---
 
-## The five components
+## The components
 
 | Component | Role | Layer |
 |-----------|------|-------|
 | **XBOW** | Autonomous AI pentesting platform that probes a target web app, chains findings and reports validated vulnerabilities | Offensive |
 | **PentestGPT** | LLM-assisted pentesting assistant that reasons through recon, enumeration and exploitation steps interactively | Offensive |
+| **Strix** | Open-source AI hacking agents that run autonomous pentest-style attacks (recon, exploit attempts, reporting) against an authorized target | Offensive |
 | **HAProxy** | Edge reverse proxy / load balancer; terminates TLS, routes traffic, supports ACLs, rate limiting and stick tables | Defensive edge |
 | **CrowdSec** | Collaborative intrusion prevention system: parses logs, makes decisions, bans IPs via "bouncers" | Defensive detection |
 | **OWASP CRS** | The Core Rule Set: generic WAF rules for ModSecurity / Coraza; anomaly scoring with paranoia levels | Defensive detection rules |
@@ -184,7 +185,22 @@ destructive, so validate every command before running it.
 
 ---
 
-## 5. XBOW (offensive, autonomous)
+## 5. Strix (offensive, autonomous AI agents)
+
+[Strix](https://github.com/usestrix/strix) runs AI agents that behave like
+human pentesters: they map the target, try exploits and write up findings.
+Use it for depth on a specific surface when you want an autonomous agent to
+actually attempt exploitation.
+
+Rules:
+- Authorized, isolated targets only - a local/staging deployment with
+  disposable data, never production.
+- Give it a scope (URL, credentials for each role) and a stop condition.
+- Reproduce every reported finding manually before you trust it.
+- Do not run Strix and Shannon at the same time by default; pick one.
+- Do not let it upload private source code to external services.
+
+## 6. XBOW (offensive, autonomous)
 
 XBOW runs continuous, autonomous black-box probing of a web app and reports
 validated vulnerabilities with evidence (request/response pairs).
@@ -201,7 +217,7 @@ surfaces).
 
 ---
 
-## End-to-end workflow
+## 7. End-to-end workflow
 
 1. **Scope** the target and get written authorization (`pen-testing` skill).
 2. **Deploy** HAProxy → CrowdSec(+AppSec/CRS) in front of a staging app.
@@ -259,6 +275,7 @@ needs a code-level remediation.
 
 ## References (upstream, link-only)
 
+- Strix — https://github.com/usestrix/strix
 - XBOW — https://xbow.com/
 - PentestGPT (GreyDGL) — https://github.com/GreyDGL/PentestGPT
 - OWASP Core Rule Set — https://github.com/coreruleset/coreruleset
