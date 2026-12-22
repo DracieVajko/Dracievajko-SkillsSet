@@ -91,7 +91,7 @@ test('page loads without console errors', async ({ page }) => {
 test('no WCAG 2.2 AA axe violations', async ({ page }) => {
   await page.goto(URL, { waitUntil: 'networkidle' });
   const results = await new AxeBuilder({ page })
-    .withTags(['wcag2aa', 'wcag21aa'])
+    .withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22a', 'wcag22aa'])
     .analyze();
   expect(results.violations).toEqual([]);
 });
@@ -131,7 +131,7 @@ run_android() {
   if [[ ! -x "$PROJECT_DIR/gradlew" && ! -f "$PROJECT_DIR/gradlew.bat" ]]; then
     warn "No Gradle wrapper in $PROJECT_DIR - skipping android"; return 1
   fi
-  if ! have adb || [[ -z "$(adb devices | awk 'NR>1 && $2==\"device\"')" ]]; then
+  if ! have adb || [[ -z "$(adb devices | awk 'NR>1 && $2 == "device" {print $1; exit}')" ]]; then
     warn "No adb/emulator connected - run ./gradlew <managedDevice>DebugAndroidTest or start an emulator"
   fi
   RAN+=("android")
@@ -177,7 +177,7 @@ run_security() {
     docker run --rm -v "$PROJECT_DIR:/repo" zricethezav/gitleaks:latest detect \
       --source /repo --no-banner > "$SANDBOX/reports/gitleaks.txt" 2>&1 || FAILED=1
     docker run --rm -v "$PROJECT_DIR:/repo" aquasec/trivy fs \
-      --quiet /repo > "$SANDBOX/reports/trivy.txt" 2>&1 || FAILED=1
+      --quiet --exit-code 1 /repo > "$SANDBOX/reports/trivy.txt" 2>&1 || FAILED=1
   else
     warn "docker not found - skipping gitleaks/trivy"
   fi
@@ -188,13 +188,17 @@ run_security() {
 # ─────────────────────────────────────────────────────────────────────────────
 # Dispatch
 # ─────────────────────────────────────────────────────────────────────────────
+SKIPPED=""
 case "$MODE" in
-  web)      run_web ;;
-  android)  run_android ;;
-  ios)      run_ios ;;
-  security) run_security ;;
+  web)      run_web || SKIPPED="$MODE" ;;
+  android)  run_android || SKIPPED="$MODE" ;;
+  ios)      run_ios || SKIPPED="$MODE" ;;
+  security) run_security || SKIPPED="$MODE" ;;
   all)
-    run_web; run_android; run_ios; run_security ;;
+    run_web || SKIPPED="$SKIPPED web"
+    run_android || SKIPPED="$SKIPPED android"
+    run_ios || SKIPPED="$SKIPPED ios"
+    run_security || SKIPPED="$SKIPPED security" ;;
   *)
     echo "Usage: $0 {web|android|ios|security|all} <project-dir> [url] [--keep] [--headed]"
     exit 2 ;;
@@ -202,8 +206,17 @@ esac
 
 echo
 echo "Modes run: ${RAN[*]:-none}"
+if [[ ${#RAN[@]} -eq 0 ]]; then
+  echo "RESULT: NOTHING RAN - every requested mode was skipped; see the warnings above."
+  exit 2
+fi
 if [[ "$FAILED" -ne 0 ]]; then
   [[ "$KEEP" -eq 1 ]] && echo "RESULT: FAILURES - see the output above (artifacts kept)" || echo "RESULT: FAILURES - see the output above"
   exit 1
 fi
+if [[ "$MODE" != "all" && -n "$SKIPPED" ]]; then
+  echo "RESULT: SKIPPED - $MODE did not run; see the warnings above."
+  exit 1
+fi
+[[ -n "$SKIPPED" ]] && echo "Note: skipped modes:$SKIPPED"
 echo "RESULT: OK"
