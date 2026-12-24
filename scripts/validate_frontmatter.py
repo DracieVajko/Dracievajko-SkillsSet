@@ -49,6 +49,13 @@ SKILL_ROOTS = [
     'skills/original',
 ]
 
+# System prompts are validated more loosely than skills: frontmatter is
+# expected but not mandatory (deep-research intentionally lacks it), and there
+# is no name-vs-folder or authorship guard for prompts.
+PROMPT_ROOTS = [
+    'prompts/system',
+]
+
 # Authorship guard. skills/ is split into "mine" and "not mine"; a skill may
 # only be in skills/original/ when it is the owner's own work.
 ORIGINAL_ROOT = 'skills/original'
@@ -193,6 +200,45 @@ def validate_skill(
     return errors, warnings
 
 
+def iter_prompt_files(root: Path) -> tuple[list[Path], list[str]]:
+    """Yield .md prompt files under prompts/system, deterministically."""
+    found = []
+    missing = []
+    for root_name in PROMPT_ROOTS:
+        root_dir = root / root_name
+        if not root_dir.is_dir():
+            missing.append(root_name)
+            continue
+        for path in sorted(root_dir.glob('*.md')):
+            if path.is_symlink() or path.name == 'README.md':
+                continue
+            found.append(path)
+    return sorted(found), missing
+
+
+def validate_prompt(prompt_md: Path, frontmatter: dict | None, text: str) -> tuple[list[str], list[str]]:
+    """Loose validation for a system prompt.
+
+    Missing frontmatter is only a warning (deep-research intentionally lacks
+    it). When frontmatter exists, all five platform fields must be present.
+    """
+    errors = []
+    warnings = []
+
+    if frontmatter is None:
+        warnings.append(f"No YAML frontmatter in {prompt_md}")
+        return errors, warnings
+
+    for field in REQUIRED_FIELDS + ('version', 'author', 'category'):
+        value = frontmatter.get(field)
+        if field not in frontmatter:
+            errors.append(f"Missing required field '{field}' in {prompt_md}")
+        elif value is None or str(value).strip() == '':
+            errors.append(f"Empty required field '{field}' in {prompt_md}")
+
+    return errors, warnings
+
+
 def check_name_collisions(records: list[dict]) -> tuple[list[str], list[str]]:
     """Return (errors, warnings) for duplicate skill names.
 
@@ -326,8 +372,26 @@ def main(argv: list[str] | None = None) -> int:
 
     errors.extend(check_authorship(root))
 
+    # --- prompts (loose validation) ---------------------------------------
+    prompt_files, prompt_missing = iter_prompt_files(root)
+    for root_name in prompt_missing:
+        warnings.append(f"Missing prompt root '{root_name}/' under {root}")
+    for prompt_md in prompt_files:
+        frontmatter, text, error = parse_frontmatter(prompt_md)
+        if error:
+            if 'No YAML frontmatter found' in (error or ''):
+                warnings.append(f"No YAML frontmatter in {prompt_md}")
+            else:
+                errors.append(error)
+            continue
+        prompt_errors, prompt_warnings = validate_prompt(prompt_md, frontmatter, text)
+        errors.extend(prompt_errors)
+        warnings.extend(prompt_warnings)
+
     print(f"Validated {len(skill_files)} skills under {root}")
     print(f"  roots: {', '.join(SKILL_ROOTS)}")
+    print(f"Validated {len(prompt_files)} system prompts under {root}")
+    print(f"  roots: {', '.join(PROMPT_ROOTS)}")
     for warning in warnings:
         print(f"WARNING: {warning}")
     for error in errors:
