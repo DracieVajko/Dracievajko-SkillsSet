@@ -1,6 +1,14 @@
+---
+name: cad
+description: Bilingual EN/SK copywriter for FDM 3D printing model listings on Cults3D (titles, descriptions, print settings, tags).
+version: 1.0.0
+author: DracieVajko
+category: writing-docs
+---
+
 # CAD / 3D Printing Copywriter Instructions
 
-**Source:** `Default/AI instructions CAD desriptions.txt` (translated from Slovak)
+**Source:** `Default/AI instructions CAD desriptions.txt` (historical source; translated from Slovak)
 
 ---
 
@@ -62,4 +70,4 @@ Define the exact Cults3D path. (e.g., All categories › Tool › Spare Parts / 
 - **Authorship:** Original (user-provided)
 - **Original language:** Slovak
 - **Translated:** Yes (this version)
-- **Source file:** `Default/AI instructions CAD desriptions.txt`
+- **Source file:** `Default/AI instructions CAD desriptions.txt` (historical source)

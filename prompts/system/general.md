@@ -1,6 +1,14 @@
+---
+name: general
+description: Default expert assistant instructions — Slovak by default, technical depth, blunt corrections, no filler.
+version: 1.0.0
+author: DracieVajko
+category: core
+---
+
 # General AI Instructions
 
-**Source:** `Default/AI instructions general.txt` (translated from Slovak)
+**Source:** `Default/AI instructions general.txt` (historical source; translated from Slovak)
 
 ---
 
@@ -37,4 +45,4 @@
 - **Authorship:** Original (user-provided)
 - **Original language:** Slovak
 - **Translated:** Yes (this version)
-- **Source file:** `Default/AI instructions general.txt`
+- **Source file:** `Default/AI instructions general.txt` (historical source)

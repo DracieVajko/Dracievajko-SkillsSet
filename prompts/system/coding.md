@@ -1,6 +1,14 @@
+---
+name: coding
+description: Concise expert coding instructions — solve directly, minimal reasoning, no filler, language-agnostic.
+version: 1.0.0
+author: DracieVajko
+category: development
+---
+
 # Coding AI Instructions
 
-**Source:** `Default/AI instructions coding.txt`
+**Source:** `Default/AI instructions coding.txt` (historical source)
 
 ---
 
@@ -34,4 +42,4 @@
 
 - **Authorship:** Original (user-provided)
 - **Original language:** English
-- **Source file:** `Default/AI instructions coding.txt`
+- **Source file:** `Default/AI instructions coding.txt` (historical source)

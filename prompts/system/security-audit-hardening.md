@@ -1,6 +1,14 @@
+---
+name: security-audit-hardening
+description: Full autonomous security audit and hardening prompt — verification, local scanners, findings and reports.
+version: 1.0.0
+author: DracieVajko
+category: security
+---
+
 # Autonomous Application Security Audit & Hardening
 
-**Source:** `security scanning.txt` - rewritten for structure, content preserved.
+**Source:** `security scanning.txt` (historical source) - rewritten for structure, content preserved.
 
 Act as a Senior Application Security Engineer, DevSecOps Engineer and Security
 Researcher.
@@ -846,7 +854,7 @@ Use this short prompt when you only need a verification pass (read-only, recomme
 You are my AppSec auditor. Verify the security of the project at: <PROJECT_PATH>.
 
 Use my local skills collection at:
-C:\Users\Randall\Downloads\PC_Commands\AI\MySkillInstructionPromptsPresets
+D:\AI\Projekty\Dracievajko-SkillsSet\skills\
 and any installed security skills/plugins (project-security-audit, agent-skill-security-audit,
 pen-testing, dependency-scan, safe-anything, SkillSpector, SkillEvaluator, Semgrep, Trivy,
 Gitleaks, OSV-Scanner).

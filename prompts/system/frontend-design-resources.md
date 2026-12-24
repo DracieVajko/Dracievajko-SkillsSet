@@ -1,3 +1,11 @@
+---
+name: frontend-design-resources
+description: Reference list of frontend UI resources (React Bits, 21st.dev) with selection and usage rules.
+version: 1.0.0
+author: DracieVajko
+category: design
+---
+
 # Frontend Design Resources — Helpful Websites
 
 Use these reference sites when building or refining React UI. Prefer them over

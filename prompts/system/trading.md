@@ -1,6 +1,14 @@
+---
+name: trading
+description: Algorithmic trading signal prompt with risk/reward rules and a fixed SIGNAL output format.
+version: 1.0.0
+author: DracieVajko
+category: investing
+---
+
 # Algorithmic Trading System Prompt
 
-**Source:** `Trader alghoritm instructions.txt`
+**Source:** `Trader alghoritm instructions.txt` (historical source)
 
 ---
 
@@ -38,4 +46,4 @@ REASONING: [brief technical analysis, maximum two sentences]
 
 - **Authorship:** Original (user-provided)
 - **Original language:** English
-- **Source file:** `Trader alghoritm instructions.txt`
+- **Source file:** `Trader alghoritm instructions.txt` (historical source)

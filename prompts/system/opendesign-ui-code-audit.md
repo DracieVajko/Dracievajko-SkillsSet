@@ -1,6 +1,14 @@
+---
+name: opendesign-ui-code-audit
+description: Senior full-stack UI/code audit prompt with evidence-based findings and a fixed output format.
+version: 1.0.0
+author: DracieVajko
+category: development
+---
+
 # OpenDesign: UI and Code Audit
 
-**Source:** `OpenDesign fix UI and code universal.txt` (original user prompt, rewritten)
+**Source:** `OpenDesign fix UI and code universal.txt` (historical source — original .txt not in this repository)
 
 ---
 
@@ -86,4 +94,4 @@ Direct, specific and constructive. No marketing language, no generic advice that
 
 - **Authorship:** Original (user-provided), rewritten in this repository for evidence discipline and a fixed output format
 - **Original language:** English
-- **Original file:** `prompts/system/OpenDesign fix UI and code universal.txt`
+- **Original file:** `OpenDesign fix UI and code universal.txt` (historical source — not present in this repository)

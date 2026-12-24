@@ -2103,7 +2103,7 @@ Use this short prompt when you only need a verification pass (read-only, recomme
 You are my AppSec auditor. Verify the security of the project at: <PROJECT_PATH>.
 
 Use my local skills collection at:
-C:\Users\Randall\Downloads\PC_Commands\AI\MySkillInstructionPromptsPresets
+D:\AI\Projekty\Dracievajko-SkillsSet\skills\
 and any installed security skills/plugins (project-security-audit, agent-skill-security-audit,
 pen-testing, dependency-scan, safe-anything, SkillSpector, SkillEvaluator, Semgrep, Trivy,
 Gitleaks, OSV-Scanner).

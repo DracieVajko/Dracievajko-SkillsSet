@@ -1,6 +1,14 @@
+---
+name: combined-personas
+description: Multi-persona coordinator prompt — Jayce, Orion, Victor, Elias, Atlas, Adrian, Marcus.
+version: 1.0.0
+author: DracieVajko
+category: core
+---
+
 # Combined Personas System Prompt
 
-**Source:** `combined eprsonas system prompt.txt`
+**Source:** `combined eprsonas system prompt.txt` (historical source)
 
 ---
 
