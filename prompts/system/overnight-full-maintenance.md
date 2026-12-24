@@ -8,6 +8,25 @@ category: system-prompt
 
 # Master prompt: cleanup, quality, testing and security
 
+## Obsah tohto promptu
+
+- 0. Nastavenia spustenia
+- 1. Ako vykonať
+- 2. Prednost pravidiel
+- 3. Známe pasti
+- Part A: Autónomia a predávanie
+- Part B: Úklid a kvalita repozitára
+- Part C: Pravidlá hygieny repozitára
+- Part D: Desloppify kvalitná slučka (celý prompt)
+- Part E: Testovacia sada na požiadanie
+- Part F: Stratégia testovania UI (celý prompt)
+- Part G: Kompletné testovanie UI a bezpečnosti
+- Part H: Bezpečnostný audit a hardening (celý prompt)
+- Part I: Pentest playbook
+- Part J: Vlastné testovacie a bezpečnostné skills tejto zbierky
+
+---
+
 ## 0. Run settings (the user edits these; defaults are the safe choice)
 
 ```text
@@ -1254,6 +1273,8 @@ XBOW, PentestGPT, HAProxy + CrowdSec + OWASP CRS, semgrep/trivy/gitleaks.
 ---
 
 # Part H: Security audit and hardening with upstream GitHub projects (full prompt)
+
+> **Poznámka:** Tento oddiel je zrkadlo samostatného promptu `security-audit-hardening.md` (865 riadkov), prispôsobené vnoreniu do časti H (hlavičky sú o jednu úroveň hlbšie). Pri úprave bezpečnostného obsahu aktualizujte obe kópie, alebo overte rozdiely pomocou `scripts/check_prompt_sync.py`.
 
 ## Autonomous Application Security Audit & Hardening
 

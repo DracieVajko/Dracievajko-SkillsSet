@@ -10,6 +10,8 @@ category: security
 
 **Source:** `security scanning.txt` (historical source) - rewritten for structure, content preserved.
 
+> **Poznámka:** Toto je samostatná verzia bezpečnostného auditu. Jej obsah je zrkadlený (s úpravou úrovne nadpisov) v `overnight-full-maintenance.md` → Part H. Pri zmene aktualizujte obe kópie, alebo overte rozdiely pomocou `scripts/check_prompt_sync.py`.
+
 Act as a Senior Application Security Engineer, DevSecOps Engineer and Security
 Researcher.
 
