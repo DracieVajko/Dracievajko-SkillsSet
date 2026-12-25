@@ -7,15 +7,15 @@ interchangeable, and this page records the licensing position of each.
 |---------------|----------------|-----------|
 | **Original content** | `skills/original/`, `prompts/`, `instructions/`, `docs/`, `scripts/`, `catalog/` | MIT, © 2026 DracieVajko - see the root [LICENSE](../LICENSE) |
 | **External content referenced by URL** | `catalog/links/*.txt`, `catalog/items.json` (250 `link-only` records) | Upstream licenses apply. No content is copied into this repository. |
-| **Third-party content bundled** | `skills/third-party/` (100 skills: 91 from nine upstream projects plus 9 research-based testing guides) | Upstream Apache-2.0 or MIT for the 91 upstream skills; texts in `skills/third-party/_licenses/`. The 9 research-based guides are covered by the root MIT license. |
+| **Third-party content bundled** | `skills/third-party/` (147 skills: 137 from sixteen upstream projects, 9 research-based testing guides and 1 prompt catalog) | Upstream Apache-2.0, MIT or CC-BY-4.0 (`unslop`) for the upstream skills; texts in `skills/third-party/_licenses/`. The 9 research-based guides are covered by the root MIT license. |
 
 Third-party work is always labeled third-party. It is never placed in
 `skills/original/`, and its upstream `name` and author fields are left intact.
 
 ## Bundled third-party skills
 
-100 skills are bundled under `skills/third-party/`: 91 from nine upstream
-projects, plus nine research-based UI testing guides authored in this
+147 skills are bundled under `skills/third-party/`: 137 from sixteen upstream
+projects, one prompt catalog, plus nine research-based UI testing guides authored in this
 repository (`author: research-based`, no upstream repository).
 The upstream repository, pinned commit, license and per-skill mapping for every
 upstream copy are recorded in
@@ -32,6 +32,13 @@ upstream copy are recorded in
 | [jakubkrehel/skills](https://github.com/jakubkrehel/skills) | MIT | `better-accessibility`, `better-colors`, `better-interface`, `better-layout`, `better-motion`, `better-typography`, `better-ui`, `better-writing`, `break`, `build-design`, `explain-interface`, `interface-review`, `state-machine`, `variant` |
 | [emilkowalski/skills](https://github.com/emilkowalski/skills) | MIT | `animate`, `animation-performance`, `animation-vocabulary`, `apple-design`, `choreograph`, `emil-design-eng`, `fix-layout-shift`, `gestures`, `improve-animations`, `mobile-native`, `prototype`, `review-animations` |
 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | MIT | `brand`, `design`, `ui-ux-pro-max` |
+| [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | MIT | `accessibility-engineering`, `api-and-interface-design`, `browser-testing-with-devtools`, `ci-cd-and-automation`, `code-review-and-quality`, `code-simplification`, `constraint-driven-development`, `context-engineering`, `debugging-and-error-recovery`, `deprecation-and-migration`, `documentation-and-adrs`, `doubt-driven-development`, `frontend-ui-engineering`, `git-workflow-and-versioning`, `idea-refine`, `incremental-implementation`, `interview-me`, `observability-and-instrumentation`, `performance-optimization`, `planning-and-task-breakdown`, `security-and-hardening`, `shipping-and-launch`, `source-driven-development`, `spec-driven-development`, `test-driven-development`, `using-agent-skills` |
+| [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | MIT | `ponytail`, `ponytail-audit`, `ponytail-debt`, `ponytail-gain`, `ponytail-help`, `ponytail-review`, `ponytail-task-to-pr` |
+| [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) | Apache-2.0 | `egm`, `egm-bootstrap`, `egm-brainstorm`, `egm-draft`, `egm-drift-report`, `egm-lite`, `egm-resolve`, `egm-review`, `egm-review-loop` |
+| [heydamir/unslop](https://github.com/heydamir/unslop) | CC-BY-4.0 | `unslop` |
+| [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | Apache-2.0 (parts MIT, see NOTICE) | `graphify` |
+| [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | MIT | `agent-reach` |
+| [qybaihe/bla](https://github.com/qybaihe/bla) | MIT | `blind-llm-agents` |
 
 ### Research-based testing guides
 

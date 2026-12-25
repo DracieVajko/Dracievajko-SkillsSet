@@ -21,8 +21,10 @@
       "dir": "~/.agents/skills",
       "only": [
         "accessibility-compliance",
+        "accessibility-engineering",
         "adaptive",
         "agent-operating-rules",
+        "agent-reach",
         "agent-skill-security-audit",
         "agp-9-upgrade",
         "android-cli",
@@ -36,6 +38,7 @@
         "animation-performance",
         "animation-vocabulary",
         "anr-audit-and-fix",
+        "api-and-interface-design",
         "apk-reverse",
         "appfunctions",
         "apple-design",
@@ -56,37 +59,56 @@
         "blender-hard-surface-modeling",
         "blender-python-integration",
         "blender-rigging-animation",
+        "blind-llm-agents",
         "book-to-skill",
         "brainstorming",
         "brand",
         "break",
+        "browser-testing-with-devtools",
         "build-design",
         "building-mcp-servers",
         "camerax",
         "choreograph",
+        "ci-cd-and-automation",
         "code-documenter",
+        "code-review-and-quality",
+        "code-simplification",
         "compose-animations",
         "compose-component-design",
         "compose-focus-navigation",
         "compose-performance",
         "compose-state-and-effects",
         "compose-ui-testing-patterns",
+        "constraint-driven-development",
         "context-engineering",
         "create-individual-calendar-events-from-earnings-dates-list",
         "credential-holder",
         "credential-issuer",
         "credential-verifier",
         "deal-hunter",
+        "debugging-and-error-recovery",
         "deep-research",
+        "deprecation-and-migration",
         "design",
         "design-system-patterns",
         "desloppify",
         "detailed-source-rewrite-guide",
         "display-glasses-with-jetpack-compose-glimmer",
         "document-editing-general",
+        "documentation-and-adrs",
+        "doubt-driven-development",
         "ds-note",
         "ds-note-formatter",
         "edge-to-edge",
+        "egm",
+        "egm-bootstrap",
+        "egm-brainstorm",
+        "egm-draft",
+        "egm-drift-report",
+        "egm-lite",
+        "egm-resolve",
+        "egm-review",
+        "egm-review-loop",
         "emil-design-eng",
         "enable-wake-on-lan-and-auto-shutdown-on-network-loss-for-ras",
         "engage-sdk-integration",
@@ -97,20 +119,26 @@
         "focus-my-energy",
         "frontend-design-resources",
         "frontend-design-systems",
+        "frontend-ui-engineering",
         "generate-findings-report-from-pipeline-logs",
         "generate-fresh-ideas",
         "gestures",
         "get-more-perspectives",
         "ghidra-reverse",
+        "git-workflow-and-versioning",
         "github-code-documentation",
         "glance-appwidget-updates-and-memory",
         "glance-canonical-layouts",
+        "graphify",
+        "idea-refine",
         "idea-to-plan",
         "improve-animations",
+        "incremental-implementation",
         "ink-app-builder",
         "ink-custom-brush-builder",
         "interaction-design",
         "interface-review",
+        "interview-me",
         "ios-to-android",
         "jetpack-compose-performance",
         "js-reverse",
@@ -133,12 +161,22 @@
         "modern-jetpack-compose",
         "navigation-3",
         "navigation-event",
+        "observability-and-instrumentation",
         "pc-hardware-tuning",
         "pen-testing",
+        "performance-optimization",
         "phone-number-verification",
+        "planning-and-task-breakdown",
         "play-billing-library-version-upgrade",
         "play-policy-insights",
         "playwright-skill",
+        "ponytail",
+        "ponytail-audit",
+        "ponytail-debt",
+        "ponytail-gain",
+        "ponytail-help",
+        "ponytail-review",
+        "ponytail-task-to-pr",
         "prep-for-meetings",
         "prism",
         "prism-local",
@@ -156,16 +194,25 @@
         "restore-credentials",
         "reverse-engineer-anything",
         "review-animations",
+        "security-and-hardening",
+        "shipping-and-launch",
+        "source-driven-development",
+        "spec-driven-development",
         "state-machine",
+        "synthtest",
         "system-maintenance-repair",
+        "test-driven-development",
         "testing-setup",
         "testing-skills",
         "theme-colors",
         "ticktick-tasks",
         "tuya-home",
+        "ui-effects-prompts",
         "ui-ux-design-router",
         "ui-ux-pro-max",
         "universal-listing-template",
+        "unslop",
+        "using-agent-skills",
         "using-superpowers",
         "variant",
         "verified-email",
@@ -186,7 +233,6 @@
         "ai-vibe-slides",
         "android-adb-control",
         "android-development",
-        "api-and-interface-design",
         "avoid-ai-design",
         "browser-automation",
         "cad",
@@ -256,8 +302,10 @@
       "dir": "~/.claude/skills",
       "only": [
         "accessibility-compliance",
+        "accessibility-engineering",
         "adaptive",
         "agent-operating-rules",
+        "agent-reach",
         "agent-skill-security-audit",
         "agp-9-upgrade",
         "ai-vibe-slides",
@@ -296,24 +344,30 @@
         "blender-hard-surface-modeling",
         "blender-python-integration",
         "blender-rigging-animation",
+        "blind-llm-agents",
         "book-to-skill",
         "brainstorming",
         "brand",
         "break",
         "browser-automation",
+        "browser-testing-with-devtools",
         "build-design",
         "building-mcp-servers",
         "cad",
         "camerax",
         "choreograph",
+        "ci-cd-and-automation",
         "code-documenter",
         "code-review",
+        "code-review-and-quality",
+        "code-simplification",
         "compose-animations",
         "compose-component-design",
         "compose-focus-navigation",
         "compose-performance",
         "compose-state-and-effects",
         "compose-ui-testing-patterns",
+        "constraint-driven-development",
         "context-engineering",
         "create-individual-calendar-events-from-earnings-dates-list",
         "credential-holder",
@@ -321,9 +375,11 @@
         "credential-verifier",
         "dcf-valuation",
         "deal-hunter",
+        "debugging-and-error-recovery",
         "deep-agents-memory",
         "deep-research",
         "dependency-scan",
+        "deprecation-and-migration",
         "design",
         "design-catalogue",
         "design-system-patterns",
@@ -333,10 +389,21 @@
         "display-glasses-with-jetpack-compose-glimmer",
         "doc",
         "document-editing-general",
+        "documentation-and-adrs",
+        "doubt-driven-development",
         "ds-note",
         "ds-note-formatter",
         "edge-to-edge",
         "editor-v1",
+        "egm",
+        "egm-bootstrap",
+        "egm-brainstorm",
+        "egm-draft",
+        "egm-drift-report",
+        "egm-lite",
+        "egm-resolve",
+        "egm-review",
+        "egm-review-loop",
         "emil-design-eng",
         "enable-wake-on-lan-and-auto-shutdown-on-network-loss-for-ras",
         "engage-sdk-integration",
@@ -350,14 +417,17 @@
         "frontend-design",
         "frontend-design-resources",
         "frontend-design-systems",
+        "frontend-ui-engineering",
         "generate-findings-report-from-pipeline-logs",
         "generate-fresh-ideas",
         "gestures",
         "get-more-perspectives",
         "ghidra-reverse",
+        "git-workflow-and-versioning",
         "github-code-documentation",
         "glance-appwidget-updates-and-memory",
         "glance-canonical-layouts",
+        "graphify",
         "gsap-core",
         "gsap-frameworks",
         "gsap-performance",
@@ -370,13 +440,16 @@
         "higgsfield",
         "home-assistant",
         "humanizer",
+        "idea-refine",
         "idea-to-plan",
         "impeccable",
         "improve-animations",
+        "incremental-implementation",
         "ink-app-builder",
         "ink-custom-brush-builder",
         "interaction-design",
         "interface-review",
+        "interview-me",
         "ios-to-android",
         "jetpack-compose-performance",
         "js-reverse",
@@ -405,15 +478,25 @@
         "modern-jetpack-compose",
         "navigation-3",
         "navigation-event",
+        "observability-and-instrumentation",
         "orchestrate",
         "pc-hardware-tuning",
         "pcb",
         "pdf",
         "pen-testing",
+        "performance-optimization",
         "phone-number-verification",
+        "planning-and-task-breakdown",
         "play-billing-library-version-upgrade",
         "play-policy-insights",
         "playwright-skill",
+        "ponytail",
+        "ponytail-audit",
+        "ponytail-debt",
+        "ponytail-gain",
+        "ponytail-help",
+        "ponytail-review",
+        "ponytail-task-to-pr",
         "prep-for-meetings",
         "print3d",
         "prism",
@@ -437,12 +520,18 @@
         "review-animations",
         "robot-simulation",
         "safe-anything",
+        "security-and-hardening",
         "sendcutsend",
+        "shipping-and-launch",
         "skill-creator",
+        "source-driven-development",
+        "spec-driven-development",
         "spreadsheet",
         "state-machine",
+        "synthtest",
         "system-maintenance-repair",
         "systematic-debugging",
+        "test-driven-development",
         "testing-setup",
         "testing-skills",
         "theme-colors",
@@ -461,10 +550,13 @@
         "transitions-dev",
         "transitions-polish",
         "tuya-home",
+        "ui-effects-prompts",
         "ui-styling",
         "ui-ux-design-router",
         "ui-ux-pro-max",
         "universal-listing-template",
+        "unslop",
+        "using-agent-skills",
         "using-superpowers",
         "variant",
         "verified-email",
@@ -486,8 +578,10 @@
       "dir": "~/.pi/agent/skills",
       "only": [
         "accessibility-compliance",
+        "accessibility-engineering",
         "adaptive",
         "agent-operating-rules",
+        "agent-reach",
         "agent-skill-security-audit",
         "agp-9-upgrade",
         "ai-vibe-slides",
@@ -526,24 +620,30 @@
         "blender-hard-surface-modeling",
         "blender-python-integration",
         "blender-rigging-animation",
+        "blind-llm-agents",
         "book-to-skill",
         "brainstorming",
         "brand",
         "break",
         "browser-automation",
+        "browser-testing-with-devtools",
         "build-design",
         "building-mcp-servers",
         "cad",
         "camerax",
         "choreograph",
+        "ci-cd-and-automation",
         "code-documenter",
         "code-review",
+        "code-review-and-quality",
+        "code-simplification",
         "compose-animations",
         "compose-component-design",
         "compose-focus-navigation",
         "compose-performance",
         "compose-state-and-effects",
         "compose-ui-testing-patterns",
+        "constraint-driven-development",
         "context-engineering",
         "create-individual-calendar-events-from-earnings-dates-list",
         "credential-holder",
@@ -551,9 +651,11 @@
         "credential-verifier",
         "dcf-valuation",
         "deal-hunter",
+        "debugging-and-error-recovery",
         "deep-agents-memory",
         "deep-research",
         "dependency-scan",
+        "deprecation-and-migration",
         "design",
         "design-catalogue",
         "design-system-patterns",
@@ -563,10 +665,21 @@
         "display-glasses-with-jetpack-compose-glimmer",
         "doc",
         "document-editing-general",
+        "documentation-and-adrs",
+        "doubt-driven-development",
         "ds-note",
         "ds-note-formatter",
         "edge-to-edge",
         "editor-v1",
+        "egm",
+        "egm-bootstrap",
+        "egm-brainstorm",
+        "egm-draft",
+        "egm-drift-report",
+        "egm-lite",
+        "egm-resolve",
+        "egm-review",
+        "egm-review-loop",
         "emil-design-eng",
         "enable-wake-on-lan-and-auto-shutdown-on-network-loss-for-ras",
         "engage-sdk-integration",
@@ -580,14 +693,17 @@
         "frontend-design",
         "frontend-design-resources",
         "frontend-design-systems",
+        "frontend-ui-engineering",
         "generate-findings-report-from-pipeline-logs",
         "generate-fresh-ideas",
         "gestures",
         "get-more-perspectives",
         "ghidra-reverse",
+        "git-workflow-and-versioning",
         "github-code-documentation",
         "glance-appwidget-updates-and-memory",
         "glance-canonical-layouts",
+        "graphify",
         "gsap-core",
         "gsap-frameworks",
         "gsap-performance",
@@ -600,13 +716,16 @@
         "higgsfield",
         "home-assistant",
         "humanizer",
+        "idea-refine",
         "idea-to-plan",
         "impeccable",
         "improve-animations",
+        "incremental-implementation",
         "ink-app-builder",
         "ink-custom-brush-builder",
         "interaction-design",
         "interface-review",
+        "interview-me",
         "ios-to-android",
         "jetpack-compose-performance",
         "js-reverse",
@@ -635,15 +754,25 @@
         "modern-jetpack-compose",
         "navigation-3",
         "navigation-event",
+        "observability-and-instrumentation",
         "orchestrate",
         "pc-hardware-tuning",
         "pcb",
         "pdf",
         "pen-testing",
+        "performance-optimization",
         "phone-number-verification",
+        "planning-and-task-breakdown",
         "play-billing-library-version-upgrade",
         "play-policy-insights",
         "playwright-skill",
+        "ponytail",
+        "ponytail-audit",
+        "ponytail-debt",
+        "ponytail-gain",
+        "ponytail-help",
+        "ponytail-review",
+        "ponytail-task-to-pr",
         "prep-for-meetings",
         "print3d",
         "prism",
@@ -667,12 +796,18 @@
         "review-animations",
         "robot-simulation",
         "safe-anything",
+        "security-and-hardening",
         "sendcutsend",
+        "shipping-and-launch",
         "skill-creator",
+        "source-driven-development",
+        "spec-driven-development",
         "spreadsheet",
         "state-machine",
+        "synthtest",
         "system-maintenance-repair",
         "systematic-debugging",
+        "test-driven-development",
         "testing-setup",
         "testing-skills",
         "theme-colors",
@@ -691,10 +826,13 @@
         "transitions-dev",
         "transitions-polish",
         "tuya-home",
+        "ui-effects-prompts",
         "ui-styling",
         "ui-ux-design-router",
         "ui-ux-pro-max",
         "universal-listing-template",
+        "unslop",
+        "using-agent-skills",
         "using-superpowers",
         "variant",
         "verified-email",
@@ -716,8 +854,10 @@
       "dir": "~/.qwen/skills",
       "only": [
         "accessibility-compliance",
+        "accessibility-engineering",
         "adaptive",
         "agent-operating-rules",
+        "agent-reach",
         "agent-skill-security-audit",
         "agp-9-upgrade",
         "ai-vibe-slides",
@@ -756,24 +896,30 @@
         "blender-hard-surface-modeling",
         "blender-python-integration",
         "blender-rigging-animation",
+        "blind-llm-agents",
         "book-to-skill",
         "brainstorming",
         "brand",
         "break",
         "browser-automation",
+        "browser-testing-with-devtools",
         "build-design",
         "building-mcp-servers",
         "cad",
         "camerax",
         "choreograph",
+        "ci-cd-and-automation",
         "code-documenter",
         "code-review",
+        "code-review-and-quality",
+        "code-simplification",
         "compose-animations",
         "compose-component-design",
         "compose-focus-navigation",
         "compose-performance",
         "compose-state-and-effects",
         "compose-ui-testing-patterns",
+        "constraint-driven-development",
         "context-engineering",
         "create-individual-calendar-events-from-earnings-dates-list",
         "credential-holder",
@@ -781,9 +927,11 @@
         "credential-verifier",
         "dcf-valuation",
         "deal-hunter",
+        "debugging-and-error-recovery",
         "deep-agents-memory",
         "deep-research",
         "dependency-scan",
+        "deprecation-and-migration",
         "design",
         "design-catalogue",
         "design-system-patterns",
@@ -793,10 +941,21 @@
         "display-glasses-with-jetpack-compose-glimmer",
         "doc",
         "document-editing-general",
+        "documentation-and-adrs",
+        "doubt-driven-development",
         "ds-note",
         "ds-note-formatter",
         "edge-to-edge",
         "editor-v1",
+        "egm",
+        "egm-bootstrap",
+        "egm-brainstorm",
+        "egm-draft",
+        "egm-drift-report",
+        "egm-lite",
+        "egm-resolve",
+        "egm-review",
+        "egm-review-loop",
         "emil-design-eng",
         "enable-wake-on-lan-and-auto-shutdown-on-network-loss-for-ras",
         "engage-sdk-integration",
@@ -810,14 +969,17 @@
         "frontend-design",
         "frontend-design-resources",
         "frontend-design-systems",
+        "frontend-ui-engineering",
         "generate-findings-report-from-pipeline-logs",
         "generate-fresh-ideas",
         "gestures",
         "get-more-perspectives",
         "ghidra-reverse",
+        "git-workflow-and-versioning",
         "github-code-documentation",
         "glance-appwidget-updates-and-memory",
         "glance-canonical-layouts",
+        "graphify",
         "gsap-core",
         "gsap-frameworks",
         "gsap-performance",
@@ -830,13 +992,16 @@
         "higgsfield",
         "home-assistant",
         "humanizer",
+        "idea-refine",
         "idea-to-plan",
         "impeccable",
         "improve-animations",
+        "incremental-implementation",
         "ink-app-builder",
         "ink-custom-brush-builder",
         "interaction-design",
         "interface-review",
+        "interview-me",
         "ios-to-android",
         "jetpack-compose-performance",
         "js-reverse",
@@ -865,15 +1030,25 @@
         "modern-jetpack-compose",
         "navigation-3",
         "navigation-event",
+        "observability-and-instrumentation",
         "orchestrate",
         "pc-hardware-tuning",
         "pcb",
         "pdf",
         "pen-testing",
+        "performance-optimization",
         "phone-number-verification",
+        "planning-and-task-breakdown",
         "play-billing-library-version-upgrade",
         "play-policy-insights",
         "playwright-skill",
+        "ponytail",
+        "ponytail-audit",
+        "ponytail-debt",
+        "ponytail-gain",
+        "ponytail-help",
+        "ponytail-review",
+        "ponytail-task-to-pr",
         "prep-for-meetings",
         "print3d",
         "prism",
@@ -897,12 +1072,18 @@
         "review-animations",
         "robot-simulation",
         "safe-anything",
+        "security-and-hardening",
         "sendcutsend",
+        "shipping-and-launch",
         "skill-creator",
+        "source-driven-development",
+        "spec-driven-development",
         "spreadsheet",
         "state-machine",
+        "synthtest",
         "system-maintenance-repair",
         "systematic-debugging",
+        "test-driven-development",
         "testing-setup",
         "testing-skills",
         "theme-colors",
@@ -921,10 +1102,13 @@
         "transitions-dev",
         "transitions-polish",
         "tuya-home",
+        "ui-effects-prompts",
         "ui-styling",
         "ui-ux-design-router",
         "ui-ux-pro-max",
         "universal-listing-template",
+        "unslop",
+        "using-agent-skills",
         "using-superpowers",
         "variant",
         "verified-email",
@@ -952,6 +1136,7 @@
   "codexManagedSkills": [
     "create-statusline",
     "imagegen",
+    "match-settings-to-the-task",
     "openai-docs",
     "review-agent",
     "skill-creator",
@@ -1004,6 +1189,25 @@
       ]
     },
     {
+      "name": "accessibility-engineering",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/accessibility-engineering"
+      },
+      "author": "",
+      "license": "",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "32e0a4cc5e4d4169c9368c370bd943b445ccbd6e048db57c96673e72ba3f19e9",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
       "name": "adaptive",
       "root": "opencode",
       "authorship": "third-party",
@@ -1039,6 +1243,25 @@
       "sha256": "042f2c059fc534f4d83b878477e49e24b784a39173410b513d912f774d5ab75c",
       "machines": [
         "dracievajko",
+        "randall"
+      ]
+    },
+    {
+      "name": "agent-reach",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/agent-reach"
+      },
+      "author": "",
+      "license": "",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "ce9ec510fe2c322d871aa5555c8d9c6486466c5e2a71bacfad5a6bdeea5924a6",
+      "machines": [
         "randall"
       ]
     },
@@ -1351,19 +1574,19 @@
     },
     {
       "name": "api-and-interface-design",
-      "root": "agents",
+      "root": "opencode",
       "authorship": "third-party",
       "source": {
-        "type": "github",
-        "repo": "addyosmani/agent-skills",
-        "ref": "main",
-        "path": "skills/api-and-interface-design"
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/api-and-interface-design"
       },
       "author": "",
       "license": "",
       "sizeKB": 0,
       "needsNodeModules": false,
-      "sha256": "cc5e2166c484b2c297e8253f56e7525e5031f81d66101ca4e760ef378ea6bad0",
+      "sha256": "4c26e25ed6bdb60001aba81d5f106751fccc8e5830343c0989c7a0d04f4250db",
       "machines": [
         "dracievajko",
         "randall"
@@ -1780,6 +2003,25 @@
       ]
     },
     {
+      "name": "blind-llm-agents",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/blind-llm-agents"
+      },
+      "author": "",
+      "license": "",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "24beec25127169c1afe24c8ad979ec024264f7481a31792e22c6b971eff69ec1",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
       "name": "book-to-skill",
       "root": "opencode",
       "authorship": "original",
@@ -1874,6 +2116,25 @@
       "sha256": "9aa7c602a7004e53beb99c4399ec61773395d328b0faf64b968086d44b4c59b5",
       "machines": [
         "dracievajko",
+        "randall"
+      ]
+    },
+    {
+      "name": "browser-testing-with-devtools",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/browser-testing-with-devtools"
+      },
+      "author": "",
+      "license": "",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "16375691721c2dd26b36037d2090509ea5c10628f336161a591900e25ca3fd00",
+      "machines": [
         "randall"
       ]
     },
@@ -1976,6 +2237,25 @@
       ]
     },
     {
+      "name": "ci-cd-and-automation",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/ci-cd-and-automation"
+      },
+      "author": "",
+      "license": "",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "4258e51435b3c3db19450a83930ae38dc5e868bcc145f8ed1fff6baa52980a6a",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
       "name": "code-documenter",
       "root": "opencode",
       "authorship": "third-party",
@@ -2013,6 +2293,44 @@
       "sha256": "034f9ad06a221478f76139f907727782a4f30514142838136761c7b5446bb06d",
       "machines": [
         "dracievajko",
+        "randall"
+      ]
+    },
+    {
+      "name": "code-review-and-quality",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/code-review-and-quality"
+      },
+      "author": "",
+      "license": "",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "56a436f56ccc9863081f57ea779f7a8c5b043eab13c3031240d23582d849313d",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
+      "name": "code-simplification",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/code-simplification"
+      },
+      "author": "",
+      "license": "",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "e13b433345e6bf425c3625442ac1b3507b371c18d7ea3e3db822da7a7f742a29",
+      "machines": [
         "randall"
       ]
     },
@@ -2131,20 +2449,39 @@
       ]
     },
     {
-      "name": "context-engineering",
+      "name": "constraint-driven-development",
       "root": "opencode",
       "authorship": "third-party",
       "source": {
-        "type": "github",
-        "repo": "addyosmani/agent-skills",
-        "ref": "aeac41d4d005999432bb7312f7ff06383a91d59d",
-        "path": "skills/context-engineering"
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/constraint-driven-development"
       },
       "author": "",
       "license": "",
       "sizeKB": 0,
       "needsNodeModules": false,
-      "sha256": "8b736cb9e55b82b265ab6ff78349c0e826e8a6df550deddf665b7fb3ff858b63",
+      "sha256": "d0828c321be248912c0475b596b2270b6cdbb5d6c06988e54f8639e3033f34cf",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
+      "name": "context-engineering",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/context-engineering"
+      },
+      "author": "",
+      "license": "",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "aaa46e0956c9c46a303772134fde44aab75db05a36b851b0b72526fb545650a7",
       "machines": [
         "dracievajko",
         "randall"
@@ -2267,6 +2604,25 @@
       ]
     },
     {
+      "name": "debugging-and-error-recovery",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/debugging-and-error-recovery"
+      },
+      "author": "",
+      "license": "",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "1d3cf0730acb9d03f924689c9cde5f4f1afdc3d05cc6153a5e318299f8aa8db4",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
       "name": "deep-agents-memory",
       "root": "agents",
       "authorship": "third-party",
@@ -2323,6 +2679,25 @@
       "sha256": "4076824ca35e590c19524a51b28fa1c67ffc13e466d8a5d7549d5f6b9cbf0c95",
       "machines": [
         "dracievajko",
+        "randall"
+      ]
+    },
+    {
+      "name": "deprecation-and-migration",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/deprecation-and-migration"
+      },
+      "author": "",
+      "license": "",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "ba524b037560f03af732ee8ef3ea0bd803e9da68c6a1f22655c92bff41249f90",
+      "machines": [
         "randall"
       ]
     },
@@ -2505,6 +2880,44 @@
       ]
     },
     {
+      "name": "documentation-and-adrs",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/documentation-and-adrs"
+      },
+      "author": "",
+      "license": "",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "e346deb22a9aa12f1983663a8c36b463f6a3ab4281d9005f3a03f86b99e5cad9",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
+      "name": "doubt-driven-development",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/doubt-driven-development"
+      },
+      "author": "",
+      "license": "",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "f2f381941259630dde8163c7a1640b04b8a4675f0b25d3db3cf7e73abc4c64f8",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
       "name": "ds-note",
       "root": "opencode",
       "authorship": "unknown",
@@ -2581,6 +2994,177 @@
       "sha256": "6776d425dbb625b432c08fcc3768d974c415b91442d852626736861047e2dbcb",
       "machines": [
         "dracievajko",
+        "randall"
+      ]
+    },
+    {
+      "name": "egm",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/egm"
+      },
+      "author": "",
+      "license": "Apache-2.0",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "c80d4454315e6ef75d4225a0e1cf681435749e4e6344a419bb91fd9201a18bd7",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
+      "name": "egm-bootstrap",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/egm-bootstrap"
+      },
+      "author": "",
+      "license": "Apache-2.0",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "2e8c8c921a98baa46756e548fd7ad9f54089f078e25726526be0b95eb0b4d372",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
+      "name": "egm-brainstorm",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/egm-brainstorm"
+      },
+      "author": "",
+      "license": "Apache-2.0",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "871610858e25fdcedffd6ecc76e69eb843e26c13d69e73be95fa9a2f67fef303",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
+      "name": "egm-draft",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/egm-draft"
+      },
+      "author": "",
+      "license": "Apache-2.0",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "76fc0065b942f6b15275abbf91cf4ae72d7a08788c0278d1156dd33710bdb2af",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
+      "name": "egm-drift-report",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/egm-drift-report"
+      },
+      "author": "",
+      "license": "Apache-2.0",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "00f84597a71ce68c71abd101ae5b8e5d3e810f9f9c366657fea9c56e3b342eee",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
+      "name": "egm-lite",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/egm-lite"
+      },
+      "author": "",
+      "license": "Apache-2.0",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "1dff30a59c56933aeba6365bbae580a43f97ef2efbcd78fdc406be2bb9c87351",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
+      "name": "egm-resolve",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/egm-resolve"
+      },
+      "author": "",
+      "license": "Apache-2.0",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "f097338dfb7657ab799de095a3d478547785ec5b00e72fe756252f7980ae9261",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
+      "name": "egm-review",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/egm-review"
+      },
+      "author": "",
+      "license": "Apache-2.0",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "6ed7f3168f2dfadba661e9e60e4d85bf18a821be336e14185191d96055083a34",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
+      "name": "egm-review-loop",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/egm-review-loop"
+      },
+      "author": "",
+      "license": "Apache-2.0",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "27fde91a7fca97525847b5275af3a332cbfa450737c723b95ada7287563293bb",
+      "machines": [
         "randall"
       ]
     },
@@ -2843,6 +3427,25 @@
       ]
     },
     {
+      "name": "frontend-ui-engineering",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/frontend-ui-engineering"
+      },
+      "author": "",
+      "license": "",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "10ba3c1d75c9decbdfa08279ba9fee6e0262750475411b0b8130e84e6f7d4736",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
       "name": "generate-findings-report-from-pipeline-logs",
       "root": "opencode",
       "authorship": "original",
@@ -2943,6 +3546,25 @@
       ]
     },
     {
+      "name": "git-workflow-and-versioning",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/git-workflow-and-versioning"
+      },
+      "author": "",
+      "license": "",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "eda099c54b9fd33ae280b315dba346d6ef56f3cba93f5f1940b71888ef794dd1",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
       "name": "github-code-documentation",
       "root": "opencode",
       "authorship": "original",
@@ -2996,6 +3618,25 @@
       "sizeKB": 0,
       "needsNodeModules": false,
       "sha256": "528bd4654ac518b66ac8a89b7ad91f3d4e97046f444c732ac9e1236a7a39f097",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
+      "name": "graphify",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/graphify"
+      },
+      "author": "",
+      "license": "",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "1f6ebb5c412624a19b7447bed0c9d2ee4f29a104be307cb90819c8ffcc2bf902",
       "machines": [
         "randall"
       ]
@@ -3242,6 +3883,25 @@
       ]
     },
     {
+      "name": "idea-refine",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/idea-refine"
+      },
+      "author": "",
+      "license": "",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "c226c1cd369bef2671073f5fd1f4108731691f725ef28f8c8c01d247c214d0c3",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
       "name": "idea-to-plan",
       "root": "opencode",
       "authorship": "third-party",
@@ -3297,6 +3957,25 @@
       "sizeKB": 0,
       "needsNodeModules": false,
       "sha256": "632be90e04261192112571b05abd5708fbb846808a4a7780717ee206daa6c6f6",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
+      "name": "incremental-implementation",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/incremental-implementation"
+      },
+      "author": "",
+      "license": "",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "91364c5768309c0787a17f017de877cab40d199f1c2f320b007fc1f05188da72",
       "machines": [
         "randall"
       ]
@@ -3373,6 +4052,25 @@
       "sizeKB": 0,
       "needsNodeModules": false,
       "sha256": "57dbc1dae8b3386a4dbd8ff8b359af255af4b9d3abea905a8959544a10b8efea",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
+      "name": "interview-me",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/interview-me"
+      },
+      "author": "",
+      "license": "",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "ace4b675999bb504593d572e0f73f3d7e803ad6fddf318445598c82c11939db2",
       "machines": [
         "randall"
       ]
@@ -3922,6 +4620,25 @@
       ]
     },
     {
+      "name": "observability-and-instrumentation",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/observability-and-instrumentation"
+      },
+      "author": "",
+      "license": "",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "34a1c3889dfd2558692fcbf1ada020e71f41116722e30c1a7dbeb6268953d4cc",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
       "name": "orchestrate",
       "root": "agents",
       "authorship": "third-party",
@@ -4023,6 +4740,25 @@
       ]
     },
     {
+      "name": "performance-optimization",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/performance-optimization"
+      },
+      "author": "",
+      "license": "",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "4faf8222e2f1adf55458501bb3ab16fee81b229041421a8b733feb545af26853",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
       "name": "phone-number-verification",
       "root": "opencode",
       "authorship": "third-party",
@@ -4037,6 +4773,25 @@
       "sizeKB": 0,
       "needsNodeModules": false,
       "sha256": "298b8682d49c5123989737e1596e8b41a8615d330662a1899728489e881db920",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
+      "name": "planning-and-task-breakdown",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/planning-and-task-breakdown"
+      },
+      "author": "",
+      "license": "",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "79a81f25f4e32ad94fb654e6fa85f63cc69455f1ff2edc8704647d4e0d6c23e1",
       "machines": [
         "randall"
       ]
@@ -4096,6 +4851,139 @@
       "sha256": "6dc254f552392e1f5b8704434e982cd26375d04ebe815084d1b47af1ee2a971f",
       "machines": [
         "dracievajko",
+        "randall"
+      ]
+    },
+    {
+      "name": "ponytail",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/ponytail"
+      },
+      "author": "",
+      "license": "MIT",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "9badd22a32e19cb884e46dfa8d3aae82bb81dfa5484105b8b4f0262df823a509",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
+      "name": "ponytail-audit",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/ponytail-audit"
+      },
+      "author": "",
+      "license": "",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "2b3223a02c386d1263e1b08343cb8eb3a53e444cdafb1d79e26c8ec2a8fcad28",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
+      "name": "ponytail-debt",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/ponytail-debt"
+      },
+      "author": "",
+      "license": "",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "b5ec2762f6ba8c4af9ea7173aa6c9f91b88655a25e43f9de0264f6ce8722b25f",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
+      "name": "ponytail-gain",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/ponytail-gain"
+      },
+      "author": "",
+      "license": "",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "231034a896d6762e4b5c8468287083422c56b499119976ec9f76821f7d083090",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
+      "name": "ponytail-help",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/ponytail-help"
+      },
+      "author": "",
+      "license": "",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "0cabd35229312c8b19dcf1228ac83d33d6ee0f912ff560e4eea29b3d8d79a7c3",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
+      "name": "ponytail-review",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/ponytail-review"
+      },
+      "author": "",
+      "license": "",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "d8cd6b9566e0c92907a6fd9a503860a4e332548f4a2c078aba63ab213d5a89da",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
+      "name": "ponytail-task-to-pr",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/ponytail-task-to-pr"
+      },
+      "author": "",
+      "license": "",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "3ded8e0e8ae80be3cb0558adaeed836d41f807e3ead0fdc7aaeb0f7caec8a844",
+      "machines": [
         "randall"
       ]
     },
@@ -4559,6 +5447,25 @@
       ]
     },
     {
+      "name": "security-and-hardening",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/security-and-hardening"
+      },
+      "author": "",
+      "license": "",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "61eb8050566ffab5ab0f891c247cacae615f685b83f0d9e02283561761ea692b",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
       "name": "sendcutsend",
       "root": "agents",
       "authorship": "third-party",
@@ -4580,6 +5487,25 @@
       ]
     },
     {
+      "name": "shipping-and-launch",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/shipping-and-launch"
+      },
+      "author": "",
+      "license": "",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "ba569d7e9252c3c946794fd310dff3adc5361ba16e8062a03a8ae73a9fe84b08",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
       "name": "skill-creator",
       "root": "agents",
       "authorship": "third-party",
@@ -4596,6 +5522,44 @@
       "sha256": "dcd4803e61e913e6fc27294184cd3a71f09f5e924ff20c8a9a20173e7b3c2bcf",
       "machines": [
         "dracievajko",
+        "randall"
+      ]
+    },
+    {
+      "name": "source-driven-development",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/source-driven-development"
+      },
+      "author": "",
+      "license": "",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "36d95022095067b424c533041132e03577be99d4eb8165d30d76f1bb719e04c8",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
+      "name": "spec-driven-development",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/spec-driven-development"
+      },
+      "author": "",
+      "license": "",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "fe96f4a4bfe091f82572e8d89c218e02497a6cc0768aa2c1c178206e842ef054",
+      "machines": [
         "randall"
       ]
     },
@@ -4639,6 +5603,25 @@
       ]
     },
     {
+      "name": "synthtest",
+      "root": "opencode",
+      "authorship": "unknown",
+      "source": {
+        "type": "unresolved",
+        "repo": null,
+        "ref": null,
+        "path": null
+      },
+      "author": "",
+      "license": "",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "27a46d1b25a340889b727e525515fe29465b820c1c9c5f3de6ad959c27964839",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
       "name": "system-maintenance-repair",
       "root": "opencode",
       "authorship": "original",
@@ -4674,6 +5657,25 @@
       "sha256": "4dde5f76c1be1fa303299b7396dfe628ea91ed46e77287886894192647ef7ea8",
       "machines": [
         "dracievajko",
+        "randall"
+      ]
+    },
+    {
+      "name": "test-driven-development",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/test-driven-development"
+      },
+      "author": "",
+      "license": "",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "7e33f760594ae7e3488d83e294439338726e8b4612467e6a8fd31d34e1702cfb",
+      "machines": [
         "randall"
       ]
     },
@@ -5036,6 +6038,25 @@
       ]
     },
     {
+      "name": "ui-effects-prompts",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/ui-effects-prompts"
+      },
+      "author": "Mark Fulton (Reinventing.AI)",
+      "license": "Not stated - all rights remain with the author",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "14904756e86ae1a39e85180264913827bf0462274aaf6d02b1ebfd6ce42c4811",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
       "name": "ui-styling",
       "root": "agents",
       "authorship": "third-party",
@@ -5110,6 +6131,44 @@
       "sha256": "c35678c4b3c5f9c727e337ea2e8c7153440b73b0f74bc516bba9820cd18afd60",
       "machines": [
         "dracievajko",
+        "randall"
+      ]
+    },
+    {
+      "name": "unslop",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/unslop"
+      },
+      "author": "",
+      "license": "CC-BY-4.0",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "fba6d17aefcc4035d883821f02766e01063b46d40ac7e5a492c1d5e97c4e3daf",
+      "machines": [
+        "randall"
+      ]
+    },
+    {
+      "name": "using-agent-skills",
+      "root": "opencode",
+      "authorship": "third-party",
+      "source": {
+        "type": "repo",
+        "repo": "DracieVajko/Dracievajko-SkillsSet",
+        "ref": "master",
+        "path": "skills/third-party/using-agent-skills"
+      },
+      "author": "",
+      "license": "",
+      "sizeKB": 0,
+      "needsNodeModules": false,
+      "sha256": "64480af1093a735cc8844ffe6157295a7920c4d5e4160b7c1967098a4545c5f3",
+      "machines": [
         "randall"
       ]
     },
