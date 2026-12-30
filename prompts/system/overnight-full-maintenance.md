@@ -1,7 +1,7 @@
 ---
 name: overnight-full-maintenance
 description: Master prompt for one unattended run - cleanup, hygiene, desloppify, tests, the full UI testing strategy, security audit, tool usage and pentest playbook, plus this collection's skills.
-version: 6.0.0
+version: 6.1.0
 author: DracieVajko
 category: system-prompt
 ---
@@ -1305,7 +1305,33 @@ Do not just produce recommendations. Investigate and fix verified issues.
 
 Use the following projects as the primary technical references. Inspect their
 current documentation, installation instructions and supported functionality
-before using them.
+before using them. Use authoritative security sources by need; do not guess
+category names or requirement IDs from memory.
+
+#### 1.0 Authoritative security sources (select by need)
+
+Use primary, current sources. Cite the version/date you checked when it matters.
+
+| Need | Primary source | Use it for |
+|------|----------------|------------|
+| Web/app risk categories | OWASP Top 10:2025 (https://owasp.org/Top10/2025/) | Common risk language (A01 Broken Access Control ... A10 Mishandling of Exceptional Conditions). Not a complete test plan. |
+| Verifiable app security requirements | OWASP ASVS 5.0.0 (https://owasp.org/www-project-application-security-verification-standard/) | "What must hold"; map findings/controls to requirement IDs where possible. |
+| Web test methodology | OWASP WSTG stable (https://owasp.org/www-project-web-security-testing-guide/stable/) | "How to verify" a web control (test cases). |
+| Secure implementation/fix patterns | OWASP Cheat Sheet Series (https://cheatsheetseries.owasp.org/) | Concrete fix/implementation guidance by topic. |
+| API-specific risks | OWASP API Security Top 10 2023 (https://owasp.org/API-Security/editions/2023/en/0x11-t10/) | BOLA/auth/resource-consumption/SSRF/misconfig etc. for APIs. |
+| Mobile testing | OWASP MASVS/MASTG (https://mas.owasp.org/) | Mobile app verification/testing. |
+| Root-cause weakness taxonomy | MITRE CWE (https://cwe.mitre.org/, Top 25: https://cwe.mitre.org/top25/) | Root cause for every real finding (pick most specific CWE). |
+| Adversary behavior / threat context | MITRE ATT&CK (https://attack.mitre.org/) | Realistic tactics/techniques (e.g. T1190 Exploit Public-Facing Application, T1552 Unsecured Credentials). Complements AppSec, does not replace it. |
+| Attack patterns | MITRE CAPEC (https://capec.mitre.org/) | How weaknesses are exploited. |
+| Known exploited vulns (prioritization) | CISA KEV (https://www.cisa.gov/known-exploited-vulnerabilities-catalog) | Prioritize CVEs/affected products with active exploitation. |
+| Vulnerability records | CVE/NVD (https://www.cve.org/, https://nvd.nist.gov/) | Canonical vuln IDs/details/CVSS. |
+| Secure SDLC practices | NIST SSDF SP 800-218 (https://csrc.nist.gov/projects/ssdf) | Process/practice baseline; do not claim compliance without checking. |
+| Security maturity | OWASP SAMM (https://owaspsamm.org/model/) | Program maturity (governance/design/implementation/verification/operations). |
+| Severity scoring | FIRST CVSS v4.0 (https://www.first.org/cvss/v4.0/) | Score with vector + business context; scanner severity is not final.
+
+Mapping rule for findings: **CWE** = root cause; **OWASP Top 10/ASVS** = category/requirement; **WSTG** = verification; **ATT&CK/CAPEC** = threat/exploit context (only when relevant); **CVE/KEV** = dependency/product exposure.
+
+Self-lookup (when unsure): identify weakness type -> open matching primary source -> confirm current version/name -> use the specific page/ID -> record URL + date/version checked in the report.
 
 #### 1.1 Static Application Security Testing (SAST) - Semgrep
 
@@ -1848,8 +1874,10 @@ For each finding record:
 - Project
 - File and line
 - Vulnerability category
-- CWE where applicable
-- Relevant OWASP category where applicable
+- CWE (root cause, most specific) where applicable
+- OWASP Top 10:2025 category / ASVS requirement where applicable
+- ATT&CK technique / CAPEC pattern where relevant (threat context)
+- CVE/CISA KEV reference for dependency/product vulns where applicable
 - Severity
 - Confidence
 - Affected component
@@ -2133,7 +2161,7 @@ Tasks:
 1. Detect technologies, entry points, trust boundaries. Run available scanners locally
    (Semgrep, Trivy, Gitleaks, OSV-Scanner, SkillSpector/SkillEvaluator for agent skills).
 2. Perform manual security reasoning (auth, authz, input validation, injection, XSS, SSRF,
-   path traversal, crypto, secrets, config, CI/CD, business logic) using OWASP/STRIDE.
+   path traversal, crypto, secrets, config, CI/CD, business logic) using OWASP ASVS/WSTG/Cheat Sheets + STRIDE; map findings to CWE and OWASP Top 10:2025 (and ATT&CK/CAPEC when relevant).
 3. Produce persistent Markdown findings under docs/security/findings/ (or project's docs)
    with id SEC-YYYY-NNN, severity, confidence, status, affected path/lines, evidence,
    impact, remediation. Never print secret values.
