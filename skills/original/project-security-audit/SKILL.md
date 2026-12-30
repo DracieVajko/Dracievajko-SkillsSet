@@ -1,7 +1,7 @@
 ---
 name: project-security-audit
 description: "Security audit for repos: detect stack, run scanners, manual reasoning, structured findings. Read-only."
-version: 1.1.0
+version: 1.2.0
 author: DracieVajko
 tags: [security, audit, appsec, sast, sca, secrets, configuration, threat-modeling, owasp, cwe, asvs]
 category: security

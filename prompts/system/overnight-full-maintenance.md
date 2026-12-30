@@ -1,7 +1,7 @@
 ---
 name: overnight-full-maintenance
 description: Master prompt for one unattended run - cleanup, hygiene, desloppify, tests, the full UI testing strategy, security audit, tool usage and pentest playbook, plus this collection's skills.
-version: 6.1.0
+version: 6.2.0
 author: DracieVajko
 category: system-prompt
 ---
@@ -1312,26 +1312,57 @@ category names or requirement IDs from memory.
 
 Use primary, current sources. Cite the version/date you checked when it matters.
 
+**AppSec / web / API / mobile**
 | Need | Primary source | Use it for |
 |------|----------------|------------|
 | Web/app risk categories | OWASP Top 10:2025 (https://owasp.org/Top10/2025/) | Common risk language (A01 Broken Access Control ... A10 Mishandling of Exceptional Conditions). Not a complete test plan. |
-| Verifiable app security requirements | OWASP ASVS 5.0.0 (https://owasp.org/www-project-application-security-verification-standard/) | "What must hold"; map findings/controls to requirement IDs where possible. |
+| Verifiable security requirements | OWASP ASVS 5.0.0 (https://owasp.org/www-project-application-security-verification-standard/) | "What must hold"; map findings/controls to requirement IDs where possible. |
 | Web test methodology | OWASP WSTG stable (https://owasp.org/www-project-web-security-testing-guide/stable/) | "How to verify" a web control (test cases). |
 | Secure implementation/fix patterns | OWASP Cheat Sheet Series (https://cheatsheetseries.owasp.org/) | Concrete fix/implementation guidance by topic. |
 | API-specific risks | OWASP API Security Top 10 2023 (https://owasp.org/API-Security/editions/2023/en/0x11-t10/) | BOLA/auth/resource-consumption/SSRF/misconfig etc. for APIs. |
 | Mobile testing | OWASP MASVS/MASTG (https://mas.owasp.org/) | Mobile app verification/testing. |
-| Root-cause weakness taxonomy | MITRE CWE (https://cwe.mitre.org/, Top 25: https://cwe.mitre.org/top25/) | Root cause for every real finding (pick most specific CWE). |
-| Adversary behavior / threat context | MITRE ATT&CK (https://attack.mitre.org/) | Realistic tactics/techniques (e.g. T1190 Exploit Public-Facing Application, T1552 Unsecured Credentials). Complements AppSec, does not replace it. |
+| Client-side/browser risks | OWASP Client-Side Top 10 (https://owasp.org/www-project-top-10-client-side-security-risks/) | DOM XSS, client-side storage, supply-chain in browser. |
+| CI/CD pipeline risks | OWASP Top 10 CI/CD Security Risks (https://owasp.org/www-project-top-10-ci-cd-security-risks/) | Poisoned pipeline, insufficient flow control, artifact integrity. |
+| LLM/AI app risks | OWASP Top 10 for LLM Applications (https://owasp.org/www-project-top-10-for-large-language-model-applications/) | Prompt injection, insecure output handling, data poisoning. |
+| Proactive controls | OWASP Proactive Controls (https://top10proactive.owasp.org/) | Secure design/implementation control checklist. |
+| Threat modeling | OWASP Threat Modeling + STRIDE (https://owasp.org/www-community/Threat_Modeling) | Structured threat identification. |
+| Practical web testing reference | PortSwigger Web Security Academy (https://portswigger.net/web-security) | Hands-on testing concepts/payload classes (use ethically, in scope). |
+
+**Weakness / vulnerability / exploit intelligence**
+| Need | Primary source | Use it for |
+|------|----------------|------------|
+| Root-cause weakness taxonomy | MITRE CWE (https://cwe.mitre.org/, Top 25: https://cwe.mitre.org/top25/) | Root cause for every real finding (most specific CWE). |
 | Attack patterns | MITRE CAPEC (https://capec.mitre.org/) | How weaknesses are exploited. |
-| Known exploited vulns (prioritization) | CISA KEV (https://www.cisa.gov/known-exploited-vulnerabilities-catalog) | Prioritize CVEs/affected products with active exploitation. |
-| Vulnerability records | CVE/NVD (https://www.cve.org/, https://nvd.nist.gov/) | Canonical vuln IDs/details/CVSS. |
-| Secure SDLC practices | NIST SSDF SP 800-218 (https://csrc.nist.gov/projects/ssdf) | Process/practice baseline; do not claim compliance without checking. |
-| Security maturity | OWASP SAMM (https://owaspsamm.org/model/) | Program maturity (governance/design/implementation/verification/operations). |
-| Severity scoring | FIRST CVSS v4.0 (https://www.first.org/cvss/v4.0/) | Score with vector + business context; scanner severity is not final.
+| Adversary behavior / threat context | MITRE ATT&CK (https://attack.mitre.org/) | Tactics/techniques (e.g. T1190, T1059, T1552). Complements AppSec, does not replace it. |
+| Defensive countermeasures | MITRE D3FEND (https://d3fend.mitre.org/) | Defensive techniques mapped to ATT&CK. |
+| AI/ML threat behaviors | MITRE ATLAS (https://atlas.mitre.org/) | Adversarial ML/AI system threats. |
+| Embedded device threats | MITRE EMB3D (https://emb3d.mitre.org/) | Embedded/hardware threat model. |
+| Vulnerability records | CVE / NVD (https://www.cve.org/, https://nvd.nist.gov/) | Canonical vuln IDs, details, CVSS, CPE. |
+| Known exploited vulns | CISA KEV (https://www.cisa.gov/known-exploited-vulnerabilities-catalog) | Prioritize actively exploited CVEs/products. |
+| Exploit likelihood signal | FIRST EPSS (https://www.first.org/epss/) | Probabilistic exploitation prioritization (with KEV/CVSS/context). |
+| Severity scoring | FIRST CVSS v4.0 (https://www.first.org/cvss/v4.0/) | Score with vector + business context; scanner severity is not final. |
+| Advisories / vuln coordination | CERT/CC VINCE (https://kb.cert.org/vuls/) + CISA Advisories (https://www.cisa.gov/news-events/cybersecurity-advisories) | Coordinated vuln intel and advisories. |
 
-Mapping rule for findings: **CWE** = root cause; **OWASP Top 10/ASVS** = category/requirement; **WSTG** = verification; **ATT&CK/CAPEC** = threat/exploit context (only when relevant); **CVE/KEV** = dependency/product exposure.
+**Secure SDLC / governance / supply chain / hardening**
+| Need | Primary source | Use it for |
+|------|----------------|------------|
+| Secure SDLC practices | NIST SSDF SP 800-218 (https://csrc.nist.gov/projects/ssdf) | Secure development practice baseline. |
+| Cybersecurity framework | NIST CSF 2.0 (https://www.nist.gov/cyberframework) | Govern/identify/protect/detect/respond/recover. |
+| Security/privacy controls | NIST SP 800-53 (https://csrc.nist.gov/publications/sp800) | Control catalog (select by system/risk). |
+| Zero Trust | NIST SP 800-207 (https://csrc.nist.gov/pubs/sp/800/207/final) | ZTA principles. |
+| Incident response | NIST SP 800-61r2 (https://csrc.nist.gov/pubs/sp/800/61/r2/final) | IR handling lifecycle. |
+| App security maturity | OWASP SAMM (https://owaspsamm.org/model/) | Program maturity. |
+| Prioritized controls | CIS Critical Security Controls (https://www.cisecurity.org/controls) | Practical control prioritization. |
+| Hardening benchmarks | CIS Benchmarks (https://www.cisecurity.org/benchmarks) / DISA STIGs (https://public.cyber.mil/stigs/) | OS/app/container hardening baselines. |
+| K8s hardening | NSA/CISA Kubernetes Hardening Guide (https://media.defense.gov/2022/Aug/29/2003066362/-1/-1/0/CTR_KUBERNETES_HARDENING_GUIDANCE_1.2_20220829.PDF) | Cluster hardening. |
+| Supply chain / SBOM | SLSA (https://slsa.dev/), CycloneDX (https://cyclonedx.org/), SPDX (https://spdx.dev/), OpenSSF Scorecard (https://securityscorecards.dev/), OSV (https://osv.dev/), Sigstore (https://www.sigstore.dev/) | Provenance, SBOM, dependency risk, signing. |
+| Secure by Design | CISA Secure by Design (https://www.cisa.gov/securebydesign) | Vendor/principle baseline. |
+| Cloud controls | CSA CCM (https://cloudsecurityalliance.org/research/cloud-controls-matrix) | Cloud control mapping. |
+| Crypto/TLS references | NIST SP 800-57 (https://csrc.nist.gov/projects/key-management), RFC 8446 TLS 1.3 (https://www.rfc-editor.org/rfc/rfc8446), Mozilla SSL Config (https://ssl-config.mozilla.org/) | Key mgmt/TLS configuration. |
 
-Self-lookup (when unsure): identify weakness type -> open matching primary source -> confirm current version/name -> use the specific page/ID -> record URL + date/version checked in the report.
+Mapping rule for findings: **CWE** = root cause; **OWASP Top 10/ASVS** = category/requirement; **WSTG** = verification; **ATT&CK/CAPEC/ATLAS** = threat/exploit context (only when relevant); **D3FEND** = defensive countermeasure; **CVE/KEV/EPSS** = dependency/product exposure & prioritization.
+
+Self-lookup (when unsure): identify weakness type -> open matching primary source -> confirm current version/name -> use the specific page/ID -> record URL + date/version checked in the report. For drafts, never present as final.
 
 #### 1.1 Static Application Security Testing (SAST) - Semgrep
 
