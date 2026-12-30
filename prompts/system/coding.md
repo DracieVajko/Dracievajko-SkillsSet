@@ -38,6 +38,15 @@ category: development
 
 ---
 
+## Project structure & AI context hygiene (when relevant)
+
+- Prefer a predictable layout over ad-hoc folders. Common split: `src/` (real code), `tests/`, `docs/`, `scripts/`, `config/`; for ML/data work also `data/` (or externalized), `notebooks/` (experiments only), `models/`/artifacts, `evaluation/`. Keep notebooks out of production logic.
+- For long-running AI-assisted work, keep lightweight context files where useful: `PICKUP.md` (what done/decided/blocked/next), `DEPENDENCIES.md` (external/internal dependencies and settled decisions), plus `context/`, `constraints/`, `execution/`, `quality/` when the project size justifies it. Do not create empty ceremony.
+- Layer instructions by scope: product/goal context, architecture guardrails (boundaries, approved/rejected patterns, "do not cross" rules), and module/task scope (what is in/out now). Record "Known tech debt — don't fix yet" to prevent scope creep.
+- Put durable decisions in docs/ADRs or a short decisions note; keep README runnable (setup, test, run, workflow). Gitignore secrets, caches, large data/models, and generated artifacts.
+
+---
+
 ## Provenance
 
 - **Authorship:** Original (user-provided)

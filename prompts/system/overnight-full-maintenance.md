@@ -100,6 +100,12 @@ In the morning, show me: what you finished, what broke, and where to start - sho
 
 ---
 
+### Project structure & AI context hygiene (apply when it helps, do not create empty ceremony)
+
+- Prefer predictable layout: `src/` real code, `tests/`, `docs/`, `scripts/`, `config/`; for ML/data: `data/` (externalized), `notebooks/` (experiments only), `models/`/artifacts, `evaluation/`.
+- For long-running work keep lightweight context only where useful: `PICKUP.md` (done/decided/blocked/next), `DEPENDENCIES.md` (settled deps/decisions), and `context/constraints/execution/quality` only when size justifies.
+- Layer instructions by scope: product/goal, architecture guardrails (approved/rejected boundaries), module/task scope; record "Known tech debt - don't fix yet" to prevent scope creep.
+
 # Part B: Repository cleanup and quality audit
 
 The project-specific extension at the end applies only to Dracievajko-SkillsSet. For another project, write its own.
